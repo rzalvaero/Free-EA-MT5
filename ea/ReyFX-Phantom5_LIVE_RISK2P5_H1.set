@@ -1,0 +1,134 @@
+; ReyFX-Phantom5 v3.1 CHAMPION - LIVE SETTING (TF H1, Risk 2.5%, Tighten-Only Refresh, DailyGuard ON)
+;
+; === IDENTITY & EXECUTION ===
+InpMagicBase=990100||990100||1||9901000||N
+InpComment=ReyFX-Phantom5
+InpSlippagePoints=500||500||1||5000||N
+InpMaxSpreadPoints=800||800||1||8000||N
+InpEnforceXauSymbol=true||false||0||true||N
+InpBlockDuplicateXauEA=false||false||0||true||N
+InpCleanExpiredPendings=true||false||0||true||N
+InpDedupLevelUSD=0.5||0.5||0.050000||5.000000||N
+InpEnableAntiSlippage=true||false||0||true||N
+InpSlippageTriggerUSD=0.05||0.05||0.005000||0.500000||N
+; === POSITION SIZING ===
+InpSizing=1||0||0||1||N
+InpFixedLot=0.02||0.02||0.002000||0.200000||N
+InpRiskPercent=2.5||2.5||0.250000||25.000000||N
+InpMaxLot=200.0||200.0||20.000000||2000.000000||N
+InpMaxOpenPositions=8||8||1||80||N
+; === ENTRY FILTERS & ANTI-STACKING ===
+InpUseTrendFilter=false||false||0||true||N
+InpTrendTF=16385||0||0||49153||N
+InpTrendEmaPeriod=50||50||1||500||N
+InpMinRangePoints=5000.0||5000.0||500.000000||50000.000000||N
+InpMaxRangePoints=0.0||0.0||0.000000||0.000000||N
+InpCooldownMinutes=15||15||1||150||N
+InpMinSpacingUSD=0.0||0.0||0.000000||0.000000||N
+InpCompleteMissingLeg=true||false||0||true||N
+InpLogOneSidedBracket=true||false||0||true||N
+InpMaxBracketsPerDay=0||0||1||10||N
+InpEntryMode=1||0||0||2||N
+InpPivotStrength=3||3||1||30||N
+InpBufferPct=0.0||0.0||0.000000||0.000000||N
+InpUsePerModBuffer=true||false||0||true||N
+InpM1BufPct=-0.015||-0.015||-0.001500||-0.150000||N
+InpM2BufPct=-0.015||-0.015||-0.001500||-0.150000||N
+InpM3BufPct=-0.01||-0.01||-0.001000||-0.100000||N
+InpM4BufPct=-0.015||-0.015||-0.001500||-0.150000||N
+InpM5BufPct=-0.01||-0.01||-0.001000||-0.100000||N
+InpGlobalZoneCdMin=120||120||1||1200||N
+InpGlobalZoneRadiusUSD=3.0||3.0||0.300000||30.000000||N
+InpAdxMin=0.0||0.0||0.000000||0.000000||N
+InpMinAtrRatio=0.0||0.0||0.000000||0.000000||N
+InpSlAtrMult=0.0||0.0||0.000000||0.000000||N
+InpBlockHourStart=-1||-1||1||-10||N
+InpBlockHourEnd=-1||-1||1||-10||N
+InpRefreshMode=2||0||0||2||N
+InpRefreshMinShiftUSD=0.5||0.5||0.050000||5.000000||N
+InpRefreshSadewaOnly=false||false||0||true||N
+; === RISK GUARD ===
+InpUseDailyGuard=true||false||0||true||N
+InpMaxDailyLossPct=25.0||25.0||2.500000||250.000000||N
+InpCloseOnDailyLoss=true||false||0||true||N
+InpUseWeekendShield=true||false||0||true||N
+InpFridayStopHour=17||17||1||170||N
+InpFridayStopMin=55||55||1||550||N
+InpMondayResumeHour=1||1||1||10||N
+InpDailyGuardStartDate=1796169600||1796169600||1||17961696000||N
+; === NEWS SHIELD ===
+InpUseNewsFilter=false||false||0||true||N
+InpNewsCurrency=USD
+InpNewsHighImpact=true||false||0||true||N
+InpNewsModerate=false||false||0||true||N
+InpNewsMinBefore=60||60||1||600||N
+InpNewsMinAfter=30||30||1||300||N
+InpDeletePendingOnNews=true||false||0||true||N
+InpNewsFailSafe=false||false||0||true||N
+; === PROFIT LOCK ===
+InpUseProfitLock=true||false||0||true||N
+InpBepTriggerUSD=0.02||0.02||0.002000||0.200000||N
+InpBepLockUSD=0.01||0.01||0.001000||0.100000||N
+InpLockStartUSD=0.25||0.25||0.025000||2.500000||N
+InpLockTriggerPct=10.0||10.0||1.000000||100.000000||N
+InpLockKeepPct=65.0||65.0||6.500000||650.000000||N
+InpLockMaxGapUSD=0.0||0.0||0.000000||0.000000||N
+InpLockMinStepPoints=5.0||5.0||0.500000||50.000000||N
+; === MODULE 1 - YUDHISTIRA ===
+InpM1Enable=true||false||0||true||N
+InpM1TF=16385||0||0||49153||N
+InpM1StartHour=0||0||1||10||N
+InpM1EndHour=0||0||1||10||N
+InpM1RangeBars=36||36||1||360||N
+InpM1BufferPoints=0.0||0.0||0.000000||0.000000||N
+InpM1SlPoints=2000.0||2000.0||200.000000||20000.000000||N
+InpM1TpPoints=15000.0||15000.0||1500.000000||150000.000000||N
+InpM1LotMult=1.0||1.0||0.100000||10.000000||N
+InpM1ExpiryMin=1200||1200||1||12000||N
+; === MODULE 2 - BIMA ===
+InpM2Enable=true||false||0||true||N
+InpM2TF=16385||0||0||49153||N
+InpM2StartHour=0||0||1||10||N
+InpM2EndHour=0||0||1||10||N
+InpM2RangeBars=60||60||1||600||N
+InpM2BufferPoints=0.0||0.0||0.000000||0.000000||N
+InpM2SlPoints=2000.0||2000.0||200.000000||20000.000000||N
+InpM2TpPoints=14000.0||14000.0||1400.000000||140000.000000||N
+InpM2LotMult=1.0||1.0||0.100000||10.000000||N
+InpM2ExpiryMin=1440||1440||1||14400||N
+; === MODULE 3 - ARJUNA ===
+InpM3Enable=true||false||0||true||N
+InpM3TF=16385||0||0||49153||N
+InpM3StartHour=0||0||1||10||N
+InpM3EndHour=0||0||1||10||N
+InpM3RangeBars=84||84||1||840||N
+InpM3BufferPoints=0.0||0.0||0.000000||0.000000||N
+InpM3SlPoints=2000.0||2000.0||200.000000||20000.000000||N
+InpM3TpPoints=15000.0||15000.0||1500.000000||150000.000000||N
+InpM3LotMult=1.0||1.0||0.100000||10.000000||N
+InpM3ExpiryMin=1800||1800||1||18000||N
+; === MODULE 4 - NAKULA ===
+InpM4Enable=true||false||0||true||N
+InpM4TF=16388||0||0||49153||N
+InpM4StartHour=0||0||1||10||N
+InpM4EndHour=0||0||1||10||N
+InpM4RangeBars=36||36||1||360||N
+InpM4BufferPoints=0.0||0.0||0.000000||0.000000||N
+InpM4SlPoints=2000.0||2000.0||200.000000||20000.000000||N
+InpM4TpPoints=15000.0||15000.0||1500.000000||150000.000000||N
+InpM4LotMult=1.0||1.0||0.100000||10.000000||N
+InpM4ExpiryMin=1800||1800||1||18000||N
+; === MODULE 5 - SADEWA ===
+InpM5Enable=true||false||0||true||N
+InpM5TF=15||0||0||49153||N
+InpM5StartHour=0||0||1||10||N
+InpM5EndHour=0||0||1||10||N
+InpM5RangeBars=96||96||1||960||N
+InpM5BufferPoints=0.0||0.0||0.000000||0.000000||N
+InpM5SlPoints=2000.0||2000.0||200.000000||20000.000000||N
+InpM5TpPoints=15000.0||15000.0||1500.000000||150000.000000||N
+InpM5LotMult=1.0||1.0||0.100000||10.000000||N
+InpM5ExpiryMin=1200||1200||1||12000||N
+; === DISPLAY ===
+InpShowDashboard=true||false||0||true||N
+InpDashboardRefreshSec=2||2||1||20||N

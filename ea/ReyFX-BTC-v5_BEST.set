@@ -1,0 +1,66 @@
+; ReyFX-BTC-v5 — SET OPTIMAL (v5.01, diperbarui 2026-11-27)
+; Sumber: optimasi genetik 144 pass (pass 127), criterion balance_max
+; Uji: BTCUSDc / M15 / Model 1 (M1 OHLC) / 2026.01.01-2026.11.26 / deposit 10.000.000 IDC / leverage 500
+; Hasil: Net +12.291.407 IDC (ROI +122.9%) | PF 3.03 | 122 trade | WR 92.6%
+;        DD balance 14.3% | DD equity 20.9% | Sharpe 5.71 | Recovery 4.14
+; PERINGATAN: OOS 2025 = -0.4% (PF 0.90). Hasil terikat rezim tren 2026, BUKAN jaminan profit.
+; Catatan: filter rezim ADX SENGAJA OFF (varian ADX22 = +103.2% ROI, DD lebih kecil 12.8%).
+;
+; === IDENTITAS & EKSEKUSI ===
+InpEnableTrading=true||false||0||true||N
+InpMagicNumber=778900||778900||1||7789000||N
+InpComment=ReyFX-BTC-v5
+InpDirection=0||0||0||2||N
+InpLotSize=0.02||0.02||0.005000||0.500000||N
+InpUseRiskSizing=false||false||0||true||N
+InpRiskPercent=1.0||1.0||0.100000||10.000000||N
+InpMaxPositions=1||1||1||10||N
+InpMaxSpreadUSD=25.0||25.0||2.500000||250.000000||N
+InpSpreadInTester=true||false||0||true||N
+InpSlippagePoints=50||50||1||500||N
+; === SINYAL: PULLBACK EMA + MACRO ALIGN ===
+InpSignalTF=16385||0||0||49153||N
+InpEmaFast=20||20||1||200||N
+InpEmaSlow=50||50||1||500||N
+InpEmaH4Period=50||50||1||500||N
+InpEmaD1Period=50||50||1||500||N
+InpUseRsiFilter=true||false||0||true||N
+InpRsiPeriod=14||14||1||140||N
+InpRsiMaxBuy=65.0||65.0||6.500000||650.000000||N
+InpRsiMinSell=35.0||35.0||3.500000||350.000000||N
+InpRequireBody=true||false||0||true||N
+InpEntryWindowSec=300||300||1||3000||N
+InpMinBarsSignal=200||200||1||2000||N
+; === FILTER REZIM: ADX + SLOPE D1 (OFF pada set optimal) ===
+InpUseRegimeFilter=false||false||0||true||N
+InpRegimeTF=16385||16385||0||49153||N
+InpRegimeAdxPeriod=14||14||1||140||N
+InpRegimeAdxMin=20.0||0.0||4.0||40.0||N
+InpRegimeSlopeBars=5||5||1||20||N
+InpRegimeSlopeMin=0.0||0.0||10.0||200.0||N
+; === RISK: ATR SL / TP ===
+InpAtrTF=16385||0||0||49153||N
+InpAtrPeriod=14||14||1||140||N
+InpAtrSlMult=3.0||2.0||0.200000||20.000000||N
+InpAtrTpMult=5.0||5.0||0.500000||50.000000||N
+InpAtrFloor=175.0||175.0||17.500000||1750.000000||N
+InpMinSlUSD=350.0||350.0||35.000000||3500.000000||N
+InpMaxSlUSD=2500.0||2500.0||250.000000||25000.000000||N
+InpTpMinRR=2.0||2.0||0.200000||20.000000||N
+; === EXIT: TRAILING / BE / PARTIAL / TIME ===
+InpUseAtrTrailing=true||false||0||true||N
+InpTrailStartAtr=2.5||2.0||0.200000||20.000000||N
+InpTrailGapAtr=1.5||1.0||0.100000||10.000000||N
+InpTrailClosedBar=false||false||0||true||N
+InpUseBreakEven=true||false||0||true||N
+InpBreakevenRR=1.0||1.0||0.100000||10.000000||N
+InpBreakevenLockAtr=0.10||0.1||0.010000||1.000000||N
+InpUsePartialTP=false||false||0||true||N
+InpPartialRR=1.0||1.0||0.100000||10.000000||N
+InpPartialClosePct=50.0||50.0||5.000000||500.000000||N
+InpUseTimeExit=true||false||0||true||N
+InpMaxHoldBars=160||160||1||1600||N
+; === GUARD ORDER MANUAL (MAGIC 0) ===
+InpManageManual=false||false||0||true||N
+InpManualSlUSD=500.0||500.0||50.000000||5000.000000||N
+InpManualTpUSD=0.0||0.0||0.000000||0.000000||N
