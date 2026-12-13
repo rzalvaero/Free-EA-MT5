@@ -19,7 +19,7 @@
 
 ## 2. Verified Strategy Tester Benchmarks
 
-**XAUUSDc H1 (`2026.01.01 – 2026.12.01`, Deposit `$100,000 USD`, `Risk 5%`, `MaxLot 200`, `Model=1`):**
+**XAUUSD / XAUUSDm H1 (`2026.01.01 – 2026.12.01`, Deposit `$100,000 USD`, `Risk 5%`, `MaxLot 200`, `Model=1`):**
 
 | EA | Net Profit | Trades | Win Rate | Profit Factor | Bal DD Max | Eq DD Max | Sharpe |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -27,7 +27,7 @@
 | **ReyFX-Phantom5 v3.1** | **`+$792,106.80`** | `1,589` | `92.76%` | `18.22` | `0.22%` | `9.68%` | `27.88` |
 | **ReyFX-Delta2 v3.1** | **`+$790,260.40`** | `1,560` | `92.88%` | `18.80` | `0.22%` | `9.69%` | `28.04` |
 
-**BTCUSDc M15 (`1Y Real Ticks`, `Lot 0.02 Fixed`):**
+**BTCUSD / BTCUSDm M15 (`1Y Real Ticks`, `Lot 0.02 Fixed`):**
 - **ReyFX-BTC-v5 v5.03:** `+105.10%` (`+4.73M IDC`) | `PF 3.26` | `EqDD 21.08%`.
 
 ---
