@@ -82,9 +82,11 @@
     }
 
     .container {
+      width: 100%;
       max-width: 1140px;
       margin: 0 auto;
-      padding: 0 24px;
+      padding: 0 20px;
+      min-width: 0;
     }
 
     /* Top Nav */
@@ -606,8 +608,9 @@
     }
 
     @media (max-width: 560px) {
-      .hero { padding: 56px 0 40px; }
-      section { padding: 48px 0; }
+      .aurora-orb { width: 100vw; height: 340px; }
+      .hero { padding: 48px 0 36px; }
+      section { padding: 44px 0; }
       .stats-grid { grid-template-columns: 1fr; }
       .hero-actions .btn-primary,
       .hero-actions .btn-secondary,
@@ -618,7 +621,7 @@
       }
       .ea-tab { flex: 1 1 calc(50% - 10px); text-align: center; padding: 10px 10px; font-size: 0.78rem; }
       .ea-meta-list li { flex-direction: column; gap: 3px; }
-      .spotlight-card { padding: 18px; }
+      .spotlight-card { padding: 18px; min-width: 0; }
       .broker-chip { flex: 1 1 100%; text-align: center; }
       .shiny-pill { font-size: 0.7rem; padding: 6px 12px; max-width: 100%; flex-wrap: wrap; justify-content: center; }
     }
