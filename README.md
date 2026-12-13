@@ -1,8 +1,8 @@
 # ReyFX Quant Suite — Automated MT5 Expert Advisors
 
-> **Landing Page:** [https://rzalvaero.github.io/ReyFX/](https://rzalvaero.github.io/ReyFX/)  
+> **Landing Page:** [https://rzalvaero.github.io/Free-EA-MT5/](https://rzalvaero.github.io/Free-EA-MT5/)  
 > **Platform:** MetaTrader 5 (MT5) — Multi-Broker Auto-Detect (`XAU` / `GOLD` & `BTC`)  
-> **Distribution:** Compiled `.ex5` binaries + `.set` presets (Strategy Tester free, Live/Demo requires IB Referral Approval)
+> **Status Rilis:** Pre-Launch (File `.ex5` akan dibuka setelah sistem aktivasi database & referral selesai)
 
 ---
 
@@ -10,10 +10,10 @@
 
 | EA Binary | Target Pair & TF | Architecture | Magic Range | Default Risk |
 |---|---|---|---|---|
-| **[ReyFX-Griffin8.ex5](ea/ReyFX-Griffin8.ex5)** (`v1.00`) | `XAUUSD` / `GOLD` **H1** | 8-Engine Independent Breakout (`PINWHEEL..MAGELLANIC`, M15–H4) | `990201..990208` | `2.5%` |
-| **[ReyFX-Delta2.ex5](ea/ReyFX-Delta2.ex5)** (`v3.1`) | `XAUUSD` **H1** (+ optional `BTC`) | Dual-Engine Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `211201..211205`, `111202` | `2.5%` |
-| **[ReyFX-Phantom5.ex5](ea/ReyFX-Phantom5.ex5)** (`v3.1`) | `XAUUSD` **H1** | 5-Module Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `990101..990105` | `2.5%` |
-| **[ReyFX-BTC-v5.ex5](ea/ReyFX-BTC-v5.ex5)** (`v5.03`) | `BTCUSD` **M15** | Sniper Trend Pullback (`H1 EMA20` + `H4/D1` Align) + Anti-Slippage | `778900` | `0.02` Fixed |
+| **ReyFX-Griffin8** (`v1.00`) | `XAUUSD` / `GOLD` **H1** | 8-Engine Independent Breakout (`PINWHEEL..MAGELLANIC`, M15–H4) | `990201..990208` | `2.5%` |
+| **ReyFX-Delta2** (`v3.1`) | `XAUUSD` **H1** (+ optional `BTC`) | Dual-Engine Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `211201..211205`, `111202` | `2.5%` |
+| **ReyFX-Phantom5** (`v3.1`) | `XAUUSD` **H1** | 5-Module Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `990101..990105` | `2.5%` |
+| **ReyFX-BTC-v5** (`v5.03`) | `BTCUSD` **M15** | Sniper Trend Pullback (`H1 EMA20` + `H4/D1` Align) + Anti-Slippage | `778900` | `0.02` Fixed |
 
 ---
 
@@ -35,7 +35,7 @@
 ## 3. Cara Aktivasi & Penggunaan
 
 1. **Daftar Akun Broker via Referral Resmi:** Buka akun trading melalui link referral kami (Exness / JustMarkets / Vantage) yang tertera di landing page.
-2. **Download & Uji Backtest:** Unduh file `.ex5` (dan `.set` opsional) dari folder [`ea/`](ea/), lalu salin ke `MQL5\Experts\` & `MQL5\Presets\` di MT5 Anda. Strategy Tester dapat langsung dijalankan tanpa aktivasi.
+2. **Download & Uji Backtest:** File `.ex5` & preset `.set` akan segera tersedia setelah sistem aktivasi online aktif. Strategy Tester dapat langsung dijalankan tanpa aktivasi.
 3. **Kirim ID Akun MT5 untuk Approval Live/Demo:** Kirim nomor `ACCOUNT_LOGIN` MT5 Anda ke Admin via Telegram untuk didaftarkan ke whitelist database kami.
 4. **Tarik ke Chart:**
    - `ReyFX-Griffin8`, `ReyFX-Delta2`, `ReyFX-Phantom5` → Chart **H1** (`XAUUSD` / `GOLD`)

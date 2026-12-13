@@ -535,7 +535,7 @@
         <a href="#suite">EA Suite</a>
         <a href="#benchmarks">Backtest</a>
         <a href="#activation">Aktivasi Referral</a>
-        <a href="https://github.com/rzalvaero/ReyFX" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/rzalvaero/Free-EA-MT5" target="_blank" rel="noopener">GitHub</a>
         <a href="#activation" class="nav-cta">Klaim Lisensi Live</a>
       </nav>
     </div>
@@ -556,8 +556,8 @@
           4 Expert Advisor MetaTrader 5 teroptimasi (<code>ReyFX-Griffin8</code>, <code>ReyFX-Delta2</code>, <code>ReyFX-Phantom5</code>, dan <code>ReyFX-BTC-v5</code>). Bebas uji di Strategy Tester — penggunaan akun Live/Demo diaktifkan khusus member terdaftar via Referral IB.
         </p>
         <div class="hero-actions">
-          <a href="#suite" class="btn-primary">Download File .ex5</a>
-          <a href="#activation" class="btn-secondary">Daftar &amp; Aktivasi Akun</a>
+          <a href="#suite" class="btn-primary">Lihat Spesifikasi EA</a>
+          <a href="#activation" class="btn-secondary">Daftar &amp; Pre-Register Referral</a>
         </div>
 
         <div class="stats-grid">
@@ -842,9 +842,9 @@
       document.getElementById("ea-stats").innerHTML = d.stats
         .map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join("");
 
-      document.getElementById("ea-downloads").innerHTML = d.downloads
-        .map(btn => `<a class="${btn.primary ? 'btn-primary' : 'btn-secondary'}" href="${btn.href}" download>${btn.label}</a>`)
-        .join("");
+      document.getElementById("ea-downloads").innerHTML =
+        `<a class="btn-primary" href="https://t.me/reyFXbot" target="_blank" rel="noopener">Pre-Register &amp; Aktivasi (${d.title}) ↗</a>` +
+        `<span class="btn-secondary" style="opacity:0.75;cursor:default;">File .ex5 Segera Rilis</span>`;
     }
 
     document.querySelectorAll(".ea-tab").forEach(tab => {
