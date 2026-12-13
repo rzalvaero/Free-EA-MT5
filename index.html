@@ -519,6 +519,29 @@
       .steps-grid { grid-template-columns: 1fr; }
       .nav-links { display: none; }
     }
+
+    .mobile-cta { display: none; }
+
+    @media (max-width: 900px) {
+      .mobile-cta { display: inline-flex; }
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding: 56px 0 40px; }
+      section { padding: 48px 0; }
+      .stats-grid { grid-template-columns: 1fr; }
+      .hero-actions .btn-primary,
+      .hero-actions .btn-secondary,
+      .dl-group .btn-primary,
+      .dl-group .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+      .ea-tab { flex: 1 1 calc(50% - 10px); text-align: center; padding: 10px 10px; font-size: 0.78rem; }
+      .ea-meta-list li { flex-direction: column; gap: 3px; }
+      .spotlight-card { padding: 18px; }
+      .broker-chip { flex: 1 1 100%; text-align: center; }
+    }
   </style>
 </head>
 <body>
@@ -538,6 +561,7 @@
         <a href="https://github.com/rzalvaero/Free-EA-MT5" target="_blank" rel="noopener">GitHub</a>
         <a href="#activation" class="nav-cta">Klaim Lisensi Live</a>
       </nav>
+      <a href="#activation" class="nav-cta mobile-cta">Aktivasi</a>
     </div>
   </header>
 
@@ -701,11 +725,10 @@
           <div class="spotlight-card">
             <div class="step-num">01</div>
             <div class="step-title">Daftar Akun via Referral</div>
-            <p class="step-desc">Buat akun MT5 baru (atau pindahkan IB) menggunakan link referral resmi kami di salah satu broker berikut:</p>
+            <p class="step-desc">Pilih salah satu broker terverifikasi di bawah ini dan wajib daftar menggunakan link referral resmi kami:</p>
             <div class="broker-links">
-              <a class="broker-chip" href="https://one.exnessonelink.com/" target="_blank" rel="noopener">Exness IB ↗</a>
-              <a class="broker-chip" href="https://justmarkets.com/" target="_blank" rel="noopener">JustMarkets IB ↗</a>
-              <a class="broker-chip" href="https://www.vantagemarkets.com/" target="_blank" rel="noopener">Vantage IB ↗</a>
+              <a class="broker-chip" href="https://one.exnessonelink.com/a/px5bl8qtc6" target="_blank" rel="noopener">Daftar Exness (Verified IB) ↗</a>
+              <a class="broker-chip" href="https://one.justmarkets.link/a/tsany60an1/" target="_blank" rel="noopener">Daftar JustMarkets (Verified IB) ↗</a>
             </div>
           </div>
 
@@ -713,14 +736,17 @@
             <div class="step-num">02</div>
             <div class="step-title">Download &amp; Uji Backtest</div>
             <p class="step-desc">Salin file <code>.ex5</code> ke folder <code>MQL5\Experts\</code> di MT5 Anda. Uji performa EA langsung di Strategy Tester secara gratis sebelum live.</p>
-            <a class="btn-secondary" href="#suite" style="padding:9px 16px;font-size:0.84rem;">Pilih &amp; Download .ex5</a>
+            <a class="btn-secondary" href="#suite" style="padding:9px 16px;font-size:0.84rem;">Lihat Spesifikasi EA</a>
           </div>
 
           <div class="spotlight-card">
             <div class="step-num">03</div>
             <div class="step-title">Konfirmasi ID Akun MT5</div>
             <p class="step-desc">Kirim Nomor Akun MT5 Anda ke Admin untuk verifikasi referral &amp; aktivasi di database lisensi kami.</p>
-            <a class="btn-primary" href="https://t.me/reyFXbot" target="_blank" rel="noopener" style="padding:10px 18px;font-size:0.85rem;">Ajukan Approval via Telegram ↗</a>
+            <div class="broker-links">
+              <a class="btn-primary" href="https://t.me/xrey26" target="_blank" rel="noopener" style="padding:10px 16px;font-size:0.84rem;">Telegram @xrey26 ↗</a>
+              <a class="btn-secondary" href="https://www.instagram.com/rzalvaero/" target="_blank" rel="noopener" style="padding:10px 16px;font-size:0.84rem;">IG @rzalvaero ↗</a>
+            </div>
           </div>
         </div>
       </div>
@@ -729,7 +755,8 @@
 
   <footer>
     <div class="container">
-      <p>ReyFX Quant Suite • Beekeeper IT • Trading contains high risk. Past backtest performance does not guarantee future results.</p>
+      <p>ReyFX Quant Suite • Telegram <a href="https://t.me/xrey26" target="_blank" rel="noopener" style="color:var(--accent-bright);text-decoration:none;">@xrey26</a> • Instagram <a href="https://www.instagram.com/rzalvaero/" target="_blank" rel="noopener" style="color:var(--accent-bright);text-decoration:none;">@rzalvaero</a></p>
+      <p style="margin-top:6px;">Trading contains high risk. Past backtest performance does not guarantee future results.</p>
     </div>
   </footer>
 
@@ -843,7 +870,7 @@
         .map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join("");
 
       document.getElementById("ea-downloads").innerHTML =
-        `<a class="btn-primary" href="https://t.me/reyFXbot" target="_blank" rel="noopener">Pre-Register &amp; Aktivasi (${d.title}) ↗</a>` +
+        `<a class="btn-primary" href="https://t.me/xrey26" target="_blank" rel="noopener">Pre-Register via @xrey26 (${d.title}) ↗</a>` +
         `<span class="btn-secondary" style="opacity:0.75;cursor:default;">File .ex5 Segera Rilis</span>`;
     }
 

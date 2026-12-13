@@ -34,9 +34,11 @@
 
 ## 3. Cara Aktivasi & Penggunaan
 
-1. **Daftar Akun Broker via Referral Resmi:** Buka akun trading melalui link referral kami (Exness / JustMarkets / Vantage) yang tertera di landing page.
+1. **Daftar Akun Broker via Referral Resmi (Pilih Salah Satu):**
+   - **Exness:** https://one.exnessonelink.com/a/px5bl8qtc6
+   - **JustMarkets:** https://one.justmarkets.link/a/tsany60an1/
 2. **Download & Uji Backtest:** File `.ex5` & preset `.set` akan segera tersedia setelah sistem aktivasi online aktif. Strategy Tester dapat langsung dijalankan tanpa aktivasi.
-3. **Kirim ID Akun MT5 untuk Approval Live/Demo:** Kirim nomor `ACCOUNT_LOGIN` MT5 Anda ke Admin via Telegram untuk didaftarkan ke whitelist database kami.
+3. **Kirim ID Akun MT5 untuk Approval Live/Demo:** Hubungi Admin di Telegram **[@xrey26](https://t.me/xrey26)** atau Instagram **[@rzalvaero](https://www.instagram.com/rzalvaero/)** untuk didaftarkan ke whitelist database kami.
 4. **Tarik ke Chart:**
    - `ReyFX-Griffin8`, `ReyFX-Delta2`, `ReyFX-Phantom5` → Chart **H1** (`XAUUSD` / `GOLD`)
    - `ReyFX-BTC-v5` → Chart **M15** (`BTCUSD`) + load `ReyFX-BTC-v5_BEST.set`
