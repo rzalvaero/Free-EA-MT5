@@ -1,13 +1,17 @@
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ReyFX Quant Suite — Automated MT5 Expert Advisors</title>
-  <meta name="description" content="ReyFX Quant Suite: 4 Expert Advisor MT5 teroptimasi untuk XAUUSD & BTCUSD. Gratis uji Strategy Tester, aktivasi Live via IB Referral." />
+  <meta name="description"
+    content="ReyFX Quant Suite: 4 Expert Advisor MT5 teroptimasi untuk XAUUSD & BTCUSD. Gratis uji Strategy Tester, aktivasi Live via IB Referral." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
   <style>
     :root {
       --bg-void: #060010;
@@ -27,9 +31,13 @@
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    body {
+    html, body {
       background-color: var(--bg-void);
       color: var(--text-main);
       font-family: var(--font-sans);
@@ -64,8 +72,13 @@
     }
 
     @keyframes auroraFloat {
-      0% { transform: translateX(-52%) translateY(0) scale(1); }
-      100% { transform: translateX(-48%) translateY(22px) scale(1.06); }
+      0% {
+        transform: translateX(-52%) translateY(0) scale(1);
+      }
+
+      100% {
+        transform: translateX(-48%) translateY(22px) scale(1.06);
+      }
     }
 
     .container {
@@ -131,7 +144,9 @@
       transition: color 0.2s;
     }
 
-    .nav-links a:hover { color: var(--text-main); }
+    .nav-links a:hover {
+      color: var(--text-main);
+    }
 
     .nav-cta {
       display: inline-flex;
@@ -185,7 +200,9 @@
     }
 
     @keyframes shimmer {
-      100% { transform: translateX(100%); }
+      100% {
+        transform: translateX(100%);
+      }
     }
 
     .dot-live {
@@ -285,18 +302,21 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(
-        420px circle at var(--mx, 50%) var(--my, 50%),
-        rgba(139, 92, 246, 0.16),
-        transparent 60%
-      );
+      background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%),
+          rgba(139, 92, 246, 0.16),
+          transparent 60%);
       opacity: 0;
       transition: opacity 0.3s;
       pointer-events: none;
     }
 
-    .spotlight-card:hover::before { opacity: 1; }
-    .spotlight-card:hover { border-color: rgba(139, 92, 246, 0.38); }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+
+    .spotlight-card:hover {
+      border-color: rgba(139, 92, 246, 0.38);
+    }
 
     /* Hero Stats Strip */
     .stats-grid {
@@ -322,11 +342,20 @@
       color: var(--text-main);
     }
 
-    .stat-val.green { color: var(--emerald); }
-    .stat-sub { font-size: 0.78rem; color: var(--text-muted); margin-top: 4px; }
+    .stat-val.green {
+      color: var(--emerald);
+    }
+
+    .stat-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
 
     /* Section Headers */
-    section { padding: 72px 0; }
+    section {
+      padding: 72px 0;
+    }
 
     .sec-tag {
       font-family: var(--font-mono);
@@ -372,7 +401,10 @@
       transition: all 0.2s;
     }
 
-    .ea-tab:hover { color: var(--text-main); border-color: rgba(255, 255, 255, 0.18); }
+    .ea-tab:hover {
+      color: var(--text-main);
+      border-color: rgba(255, 255, 255, 0.18);
+    }
 
     .ea-tab.active {
       background: rgba(139, 92, 246, 0.18);
@@ -415,10 +447,21 @@
       font-size: 0.9rem;
     }
 
-    .ea-meta-list span:first-child { color: var(--text-muted); }
-    .ea-meta-list span:last-child { font-family: var(--font-mono); font-weight: 600; color: var(--text-main); }
+    .ea-meta-list span:first-child {
+      color: var(--text-muted);
+    }
 
-    .dl-group { display: flex; flex-wrap: wrap; gap: 10px; }
+    .ea-meta-list span:last-child {
+      font-family: var(--font-mono);
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .dl-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
 
     /* Benchmark Table */
     .table-wrap {
@@ -435,7 +478,8 @@
       text-align: left;
     }
 
-    th, td {
+    th,
+    td {
       padding: 15px 18px;
       border-bottom: 1px solid var(--border-subtle);
       white-space: nowrap;
@@ -450,12 +494,27 @@
       background: rgba(255, 255, 255, 0.02);
     }
 
-    td { font-family: var(--font-mono); }
-    td.name-col { font-family: var(--font-sans); font-weight: 700; }
-    tr:last-child td { border-bottom: none; }
-    tr:hover td { background: rgba(139, 92, 246, 0.05); }
+    td {
+      font-family: var(--font-mono);
+    }
 
-    .pos { color: var(--emerald); font-weight: 700; }
+    td.name-col {
+      font-family: var(--font-sans);
+      font-weight: 700;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    tr:hover td {
+      background: rgba(139, 92, 246, 0.05);
+    }
+
+    .pos {
+      color: var(--emerald);
+      font-weight: 700;
+    }
 
     /* 3-Step Referral Activation */
     .steps-grid {
@@ -479,8 +538,17 @@
       font-weight: 700;
     }
 
-    .step-title { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; }
-    .step-desc { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px; }
+    .step-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .step-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
 
     .broker-links {
       display: flex;
@@ -514,10 +582,21 @@
     }
 
     @media (max-width: 900px) {
-      .stats-grid { grid-template-columns: repeat(2, 1fr); }
-      .ea-panel { grid-template-columns: 1fr; }
-      .steps-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .ea-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
     }
 
     .mobile-cta { display: none; }
@@ -541,9 +620,11 @@
       .ea-meta-list li { flex-direction: column; gap: 3px; }
       .spotlight-card { padding: 18px; }
       .broker-chip { flex: 1 1 100%; text-align: center; }
+      .shiny-pill { font-size: 0.7rem; padding: 6px 12px; max-width: 100%; flex-wrap: wrap; justify-content: center; }
     }
   </style>
 </head>
+
 <body>
   <div class="bg-grid"></div>
   <div class="aurora-orb"></div>
@@ -577,7 +658,9 @@
           Engineered for Consistency.
         </h1>
         <p class="hero-sub">
-          4 Expert Advisor MetaTrader 5 teroptimasi (<code>ReyFX-Griffin8</code>, <code>ReyFX-Delta2</code>, <code>ReyFX-Phantom5</code>, dan <code>ReyFX-BTC-v5</code>). Bebas uji di Strategy Tester — penggunaan akun Live/Demo diaktifkan khusus member terdaftar via Referral IB.
+          4 Expert Advisor MetaTrader 5 teroptimasi (<code>ReyFX-Griffin8</code>, <code>ReyFX-Delta2</code>,
+          <code>ReyFX-Phantom5</code>, dan <code>ReyFX-BTC-v5</code>). Bebas uji di Strategy Tester — penggunaan akun
+          Live/Demo diaktifkan khusus member terdaftar via Referral IB.
         </p>
         <div class="hero-actions">
           <a href="#suite" class="btn-primary">Lihat Spesifikasi EA</a>
@@ -613,7 +696,9 @@
       <div class="container">
         <span class="sec-tag">// Interactive Suite Explorer</span>
         <h2 class="sec-title">Pilih Expert Advisor</h2>
-        <p class="sec-desc">Klik tab di bawah untuk melihat spesifikasi teknis, Magic Number, dan mengunduh binary <code>.ex5</code> serta preset resmi.</p>
+        <p class="sec-desc">Klik tab di bawah untuk melihat spesifikasi teknis, Magic Number, dan mengunduh binary
+          <code>.ex5</code> serta preset resmi.
+        </p>
 
         <div class="ea-tabs" role="tablist">
           <button class="ea-tab active" data-ea="griffin8">ReyFX-Griffin8 (v1.00)</button>
@@ -627,7 +712,9 @@
             <span class="ea-badge" id="ea-badge">8-Engine Auto-Digit XAU/GOLD</span>
             <h3 id="ea-title" style="font-size:1.5rem;font-weight:800;margin-bottom:8px;">ReyFX-Griffin8</h3>
             <p id="ea-summary" style="color:var(--text-muted);font-size:0.94rem;">
-              8 modul independen (PINWHEEL hingga MAGELLANIC) lintas M15–H4 dalam satu chart H1. Dilengkapi auto-detect simbol XAU/GOLD, skala digit 2/3 desimal otomatis, Tighten-Only Pending Refresh, Loss Zone Cooldown, dan Daily Equity Guard.
+              8 modul independen (PINWHEEL hingga MAGELLANIC) lintas M15–H4 dalam satu chart H1. Dilengkapi auto-detect
+              simbol XAU/GOLD, skala digit 2/3 desimal otomatis, Tighten-Only Pending Refresh, Loss Zone Cooldown, dan
+              Daily Equity Guard.
             </p>
             <ul class="ea-meta-list" id="ea-meta"></ul>
             <div class="dl-group" id="ea-downloads"></div>
@@ -640,8 +727,10 @@
               <div class="stat-sub" id="ea-period">XAUUSDc H1 • 2026.01.01–2026.12.01 • $100k Risk 5%</div>
               <ul class="ea-meta-list" id="ea-stats" style="margin-top:20px;"></ul>
             </div>
-            <div style="font-size:0.8rem;color:var(--text-dim);border-top:1px solid var(--border-subtle);padding-top:14px;">
-              Default live direkomendasikan pada <strong>Risk 2.5%</strong> (atau <strong>Lot 0.02</strong> bila menjalankan beberapa EA paralel).
+            <div
+              style="font-size:0.8rem;color:var(--text-dim);border-top:1px solid var(--border-subtle);padding-top:14px;">
+              Default live direkomendasikan pada <strong>Risk 2.5%</strong> (atau <strong>Lot 0.02</strong> bila
+              menjalankan beberapa EA paralel).
             </div>
           </div>
         </div>
@@ -652,7 +741,9 @@
       <div class="container">
         <span class="sec-tag">// Strategy Tester Verification</span>
         <h2 class="sec-title">Perbandingan Performa 1 Tahun</h2>
-        <p class="sec-desc">Hasil pengujian pada <code>XAUUSDc H1</code> (<code>2026.01.01 – 2026.12.01</code>, Deposit <code>$100,000 USD</code>, <code>Risk 5%</code>, <code>MaxLot 200</code>, <code>Model=1</code>).</p>
+        <p class="sec-desc">Hasil pengujian pada <code>XAUUSDc H1</code> (<code>2026.01.01 – 2026.12.01</code>, Deposit
+          <code>$100,000 USD</code>, <code>Risk 5%</code>, <code>MaxLot 200</code>, <code>Model=1</code>).
+        </p>
 
         <div class="table-wrap">
           <table>
@@ -719,7 +810,8 @@
       <div class="container">
         <span class="sec-tag">// Referral &amp; Access Policy</span>
         <h2 class="sec-title">Cara Aktivasi Akun Live / Demo</h2>
-        <p class="sec-desc">Strategy Tester terbuka bebas untuk semua trader. Untuk menjalankan di akun Live/Demo, akun MT5 wajib terdaftar di bawah IB Referral resmi kami.</p>
+        <p class="sec-desc">Strategy Tester terbuka bebas untuk semua trader. Untuk menjalankan di akun Live/Demo, akun
+          MT5 wajib terdaftar di bawah IB Referral resmi kami.</p>
 
         <div class="steps-grid">
           <div class="spotlight-card">
@@ -894,4 +986,5 @@
     renderEA("griffin8");
   </script>
 </body>
+
 </html>
