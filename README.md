@@ -1,6 +1,7 @@
 # ReyFX Quant Suite — Automated MT5 Expert Advisors
 
-> **Landing Page:** [https://rzalvaero.github.io/Free-EA-MT5/](https://rzalvaero.github.io/Free-EA-MT5/)  
+> **Landing Page EA:** [https://robot.mt5.web.id/](https://robot.mt5.web.id/)  
+> **Portal Aktivasi Lisensi Live:** [https://mt5.web.id/](https://mt5.web.id/)
 > **Platform:** MetaTrader 5 (MT5) — Multi-Broker Auto-Detect (`XAU` / `GOLD` & `BTC`)  
 > **Status Rilis:** Pre-Launch (File `.ex5` akan dibuka setelah sistem aktivasi database & referral selesai)
 

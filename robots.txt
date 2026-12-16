@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rzalvaero.github.io/Free-EA-MT5/sitemap.xml
+Sitemap: https://robot.mt5.web.id/sitemap.xml
