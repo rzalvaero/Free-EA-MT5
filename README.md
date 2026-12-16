@@ -1,50 +1,84 @@
-# ReyFX Quant Suite — Automated MT5 Expert Advisors
+<div align="center">
 
-> **Landing Page EA:** [https://robot.mt5.web.id/](https://robot.mt5.web.id/)  
-> **Portal Aktivasi Lisensi Live:** [https://mt5.web.id/](https://mt5.web.id/)
-> **Platform:** MetaTrader 5 (MT5) — Multi-Broker Auto-Detect (`XAU` / `GOLD` & `BTC`)  
-> **Status Rilis:** Pre-Launch (File `.ex5` akan dibuka setelah sistem aktivasi database & referral selesai)
+<img src="logo.png" alt="FREE EA MT5 Logo" width="110" />
 
----
+# FREE EA MT5 — `mt5.web.id` by ReyFX
 
-## 1. Suite Overview
+**Automated MetaTrader 5 Expert Advisors for XAUUSD (Gold) & BTCUSD**
 
-| EA Binary | Target Pair & TF | Architecture | Magic Range | Default Risk |
-|---|---|---|---|---|
-| **ReyFX-Griffin8** (`v1.00`) | `XAUUSD` / `GOLD` **H1** | 8-Engine Independent Breakout (`PINWHEEL..MAGELLANIC`, M15–H4) | `990201..990208` | `2.5%` |
-| **ReyFX-Delta2** (`v3.1`) | `XAUUSD` **H1** (+ optional `BTC`) | Dual-Engine Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `211201..211205`, `111202` | `2.5%` |
-| **ReyFX-Phantom5** (`v3.1`) | `XAUUSD` **H1** | 5-Module Pivot Front-Run + ZoneGuard + Tighten-Only Refresh | `990101..990105` | `2.5%` |
-| **ReyFX-BTC-v5** (`v5.03`) | `BTCUSD` **M15** | Sniper Trend Pullback (`H1 EMA20` + `H4/D1` Align) + Anti-Slippage | `778900` | `0.02` Fixed |
+[![Portal Resmi](https://img.shields.io/badge/Portal_Lisensi-mt5.web.id-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mt5.web.id/)
+[![Landing Page](https://img.shields.io/badge/Download_EA-robot.mt5.web.id-0891b2?style=for-the-badge&logo=githubpages&logoColor=white)](https://robot.mt5.web.id/)
+[![Telegram Bot](https://img.shields.io/badge/Bot_Aktivasi-%40mt5webidbot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/mt5webidbot)
+[![GitHub Stars](https://img.shields.io/github/stars/rzalvaero/Free-EA-MT5?style=for-the-badge&color=f59e0b)](https://github.com/rzalvaero/Free-EA-MT5/stargazers)
 
----
+<br />
 
-## 2. Verified Strategy Tester Benchmarks
+<img src="og-preview.png" alt="FREE EA MT5 Preview" width="820" />
 
-**XAUUSD / XAUUSDm H1 (`2026.01.01 – 2026.12.01`, Deposit `$100,000 USD`, `Risk 5%`, `MaxLot 200`, `Model=1`):**
-
-| EA | Net Profit | Trades | Win Rate | Profit Factor | Bal DD Max | Eq DD Max | Sharpe |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| **ReyFX-Griffin8 v1.00** | **`+$1,550,868.20`** | `3,457` | `92.13%` | `15.25` | `0.20%` | `15.19%` | `25.16` |
-| **ReyFX-Phantom5 v3.1** | **`+$792,106.80`** | `1,589` | `92.76%` | `18.22` | `0.22%` | `9.68%` | `27.88` |
-| **ReyFX-Delta2 v3.1** | **`+$790,260.40`** | `1,560` | `92.88%` | `18.80` | `0.22%` | `9.69%` | `28.04` |
-
-**BTCUSD / BTCUSDm M15 (`1Y Real Ticks`, `Lot 0.02 Fixed`):**
-- **ReyFX-BTC-v5 v5.03:** `+105.10%` (`+4.73M IDC`) | `PF 3.26` | `EqDD 21.08%`.
+</div>
 
 ---
 
-## 3. Cara Aktivasi & Penggunaan
+> [!TIP]
+> **Gratis 100% untuk Strategy Tester (Backtest) & Akun Demo!**  
+> Anda bebas mengunduh file `.ex5` di repo ini dan langsung mengujinya di Strategy Tester atau akun Demo tanpa perlu aktivasi. Untuk pemakaian **Akun Live (Real)**, aktifkan lisensi **1 Tahun** di **[mt5.web.id](https://mt5.web.id/#activate)** atau lewat bot **[@mt5webidbot](https://t.me/mt5webidbot)**.
 
-1. **Daftar Akun Broker via Referral Resmi (Pilih Salah Satu):**
+---
+
+## 📦 Download Binary Resmi (`.ex5`)
+
+| Expert Advisor | Pair & Timeframe | Arsitektur | Download |
+| :--- | :---: | :--- | :---: |
+| **ReyFX-Griffin8** (`v2.20`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout + Hybrid Virtual Peak Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
+| **ReyFX-Phantom5** (`v3.10`) | `XAUUSD / GOLD` **H1** | 5-Module Conservative Swing (Low DD, High RF) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
+| **ReyFX-Delta2** (`v4.10`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
+| **ReyFX-BTC-v5** (`v5.03`) | `BTCUSD` **M15** | Momentum & Volatility Breakout (Crypto CFD) | *Coming Soon* |
+
+---
+
+## 📊 Ringkasan Benchmark (Deposit `$1,000` • Fixed `0.01` Lot • Delay `250ms`)
+
+### 1. Real Ticks Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
+| EA | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **ReyFX-Griffin8** | **`+$360.33`** (`+36.03%`) | **`84.27%`** | **`6.66`** | `2.53%` | `11.88` |
+| **ReyFX-Phantom5** | **`+$230.37`** (`+23.04%`) | **`83.06%`** | **`5.78`** | **`1.57%`** | `11.75` |
+| **ReyFX-Delta2** | **`+$229.50`** (`+22.95%`) | **`82.64%`** | **`5.95`** | `1.60%` | **`12.82`** |
+
+### 2. Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick)
+| EA | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **ReyFX-Griffin8** | **`+$4,692.03`** (`+469.20%`) | `70.47%` | `3.67` | `$57.46 (3.46%)` | **`81.66`** |
+| **ReyFX-Phantom5** | **`+$3,261.33`** (`+326.13%`) | `69.99%` | **`3.80`** | **`$43.58 (2.96%)`** | `74.84` |
+| **ReyFX-Delta2** | **`+$3,071.87`** (`+307.19%`) | `69.82%` | `3.52` | `$46.65 (4.66%)` | `65.85` |
+
+---
+
+## 🚀 Cara Aktivasi Akun Live (1 Tahun)
+
+1. **Daftar Akun Broker via Partner IB Resmi:**
    - **Exness:** https://one.exnessonelink.com/a/px5bl8qtc6
    - **JustMarkets:** https://one.justmarkets.link/a/tsany60an1/
-2. **Download & Uji Backtest:** File `.ex5` & preset `.set` akan segera tersedia setelah sistem aktivasi online aktif. Strategy Tester dapat langsung dijalankan tanpa aktivasi.
-3. **Aktivasi Lisensi Akun Live (1 Tahun):** Daftarkan ID Login MT5 Anda melalui portal **[https://mt5.web.id/#activate](https://mt5.web.id/#activate)** atau Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)** (`/daftar <ID_MT5> <Nama> all`). Setelah di-approve Admin **[@xrey26](https://t.me/xrey26)**, Anda akan menerima `License Key` (`RFX-...`) yang bisa langsung ditempel ke `InpLicenseKey` di MT5 (atau aktifkan `Allow WebRequest` ke `https://mt5.web.id`). *(Strategy Tester & Akun Demo bebas tanpa aktivasi.)*
-4. **Tarik ke Chart:**
-   - `ReyFX-Griffin8`, `ReyFX-Delta2`, `ReyFX-Phantom5` → Chart **H1** (`XAUUSD` / `GOLD`)
-   - `ReyFX-BTC-v5` → Chart **M15** (`BTCUSD`) + load `ReyFX-BTC-v5_BEST.set`
+2. **Ajukan ID Login MT5 Anda:**
+   - Via Web: **[https://mt5.web.id/#activate](https://mt5.web.id/#activate)** *(isi ID Login MT5, Nama, No. WA Aktif, & ID/Username Telegram)*
+   - Via Telegram Bot: **[@mt5webidbot](https://t.me/mt5webidbot)** → ketik `/daftar <ID_MT5> <Nama> all`
+3. **Jalankan di Chart MT5 (`XAUUSD` / `XAUUSDm` Timeframe `H1`):**
+   - Setelah di-approve Admin **[@xrey26](https://t.me/xrey26)**, Anda otomatis mendapat **`License Key` (`RFX-...`)** berlaku **1 Tahun**.
+   - Tempel `License Key` ke kolom **`InpLicenseKey`** di *Inputs* EA **atau** tambahkan `https://mt5.web.id` di `Tools → Options → Expert Advisors → Allow WebRequest`.
+
+<details>
+<summary><b>Tips Pengaturan Tambahan di GitHub Repo</b> (agar makin menarik di mata pengunjung)</summary>
+
+1. Di halaman repo `github.com/rzalvaero/Free-EA-MT5`, klik ikon roda gigi (**About** di kanan atas) → isi **Website** dengan `https://robot.mt5.web.id/` dan tambahkan **Topics**: `metatrader5`, `mql5`, `expert-advisor`, `xauusd`, `trading-bot`, `algorithmic-trading`.
+2. Tambahkan juga **Social Preview** (`Settings → General → Social preview`) menggunakan file `og-preview.png` atau `logo.png`.
+
+</details>
 
 ---
 
-## Disclaimer
-Trading forex, emas, dan kripto memiliki risiko tinggi. Hasil backtest historis tidak menjamin profit masa depan. Gunakan manajemen risiko yang bijak (`Risk 2.5%` atau `Lot 0.02` saat menjalankan beberapa EA sekaligus).
+## ⚠️ Disclaimer
+Trading forex, emas, dan kripto memiliki risiko tinggi. Hasil backtest historis tidak menjamin profit di masa depan. Gunakan manajemen risiko yang bijak (`Lot 0.01` / `Risk 2.5%`).
+
+<div align="center">
+  <b>FREE EA MT5 — mt5.web.id by ReyFX</b> • Telegram <a href="https://t.me/xrey26">@xrey26</a> • Instagram <a href="https://www.instagram.com/rzalvaero/">@rzalvaero</a>
+</div>
