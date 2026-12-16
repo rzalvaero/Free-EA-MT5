@@ -39,7 +39,7 @@
    - **Exness:** https://one.exnessonelink.com/a/px5bl8qtc6
    - **JustMarkets:** https://one.justmarkets.link/a/tsany60an1/
 2. **Download & Uji Backtest:** File `.ex5` & preset `.set` akan segera tersedia setelah sistem aktivasi online aktif. Strategy Tester dapat langsung dijalankan tanpa aktivasi.
-3. **Kirim ID Akun MT5 untuk Approval Live/Demo:** Hubungi Admin di Telegram **[@xrey26](https://t.me/xrey26)** atau Instagram **[@rzalvaero](https://www.instagram.com/rzalvaero/)** untuk didaftarkan ke whitelist database kami.
+3. **Aktivasi Lisensi Akun Live (1 Tahun):** Daftarkan ID Login MT5 Anda melalui portal **[https://mt5.web.id/#activate](https://mt5.web.id/#activate)** atau Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)** (`/daftar <ID_MT5> <Nama> all`). Setelah di-approve Admin **[@xrey26](https://t.me/xrey26)**, Anda akan menerima `License Key` (`RFX-...`) yang bisa langsung ditempel ke `InpLicenseKey` di MT5 (atau aktifkan `Allow WebRequest` ke `https://mt5.web.id`). *(Strategy Tester & Akun Demo bebas tanpa aktivasi.)*
 4. **Tarik ke Chart:**
    - `ReyFX-Griffin8`, `ReyFX-Delta2`, `ReyFX-Phantom5` → Chart **H1** (`XAUUSD` / `GOLD`)
    - `ReyFX-BTC-v5` → Chart **M15** (`BTCUSD`) + load `ReyFX-BTC-v5_BEST.set`
