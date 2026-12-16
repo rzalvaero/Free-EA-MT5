@@ -1085,9 +1085,18 @@
       document.getElementById("ea-stats").innerHTML = d.stats
         .map(([k, v]) => `<li><span>${k}</span><span>${v}</span></li>`).join("");
 
+      if (key === "btc") {
+        document.getElementById("ea-downloads").innerHTML =
+          `<a class="btn-primary" href="https://t.me/xrey26" target="_blank" rel="noopener">Pre-Register via @xrey26 (${d.title}) ↗</a>` +
+          `<span class="btn-secondary" style="opacity:0.75;cursor:default;">File .ex5 Segera Rilis</span>`;
+        return;
+      }
+
+      const mainDl = d.downloads[0];
       document.getElementById("ea-downloads").innerHTML =
-        `<a class="btn-primary" href="https://t.me/xrey26" target="_blank" rel="noopener">Pre-Register via @xrey26 (${d.title}) ↗</a>` +
-        `<span class="btn-secondary" style="opacity:0.75;cursor:default;">File .ex5 Segera Rilis</span>`;
+        `<a class="btn-primary" href="${mainDl.href}" download>⬇ ${mainDl.label}</a>` +
+        `<a class="btn-secondary" href="https://mt5.web.id/${mainDl.href}" target="_blank" rel="noopener">Mirror mt5.web.id ↗</a>` +
+        `<a class="btn-secondary" href="https://mt5.web.id/#activate" target="_blank" rel="noopener">Aktivasi Live ↗</a>`;
     }
 
     document.querySelectorAll(".ea-tab").forEach(tab => {
