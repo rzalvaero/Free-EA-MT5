@@ -21,7 +21,7 @@
 
 > [!TIP]
 > **Gratis 100% untuk Strategy Tester (Backtest) & Akun Demo!**  
-> Anda bebas mengunduh file `.ex5` di repo ini dan langsung mengujinya di Strategy Tester atau akun Demo tanpa perlu aktivasi. Untuk pemakaian **Akun Live (Real)**, aktifkan lisensi **1 Tahun** di **[mt5.web.id](https://mt5.web.id/#activate)** atau lewat bot **[@mt5webidbot](https://t.me/mt5webidbot)**.
+> Anda bebas mengunduh file `.ex5` di repo ini dan langsung mengujinya di Strategy Tester atau akun Demo tanpa perlu aktivasi. Untuk pemakaian **Akun Live (Real)**, aktifkan lisensi **1 Tahun** di **[mt5.web.id/aktivasi](https://mt5.web.id/aktivasi)**, pilih paket di **[mt5.web.id/plans](https://mt5.web.id/plans)**, atau gabung channel **[t.me/eafreemt5](https://t.me/eafreemt5)** & bot **[@mt5webidbot](https://t.me/mt5webidbot)**.
 
 ---
 
@@ -29,10 +29,10 @@
 
 | Expert Advisor | Pair & Timeframe | Arsitektur | Download |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-Griffin8** (`v2.20`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout + Hybrid Virtual Peak Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
-| **ReyFX-Phantom5** (`v3.10`) | `XAUUSD / GOLD` **H1** | 5-Module Conservative Swing (Low DD, High RF) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
-| **ReyFX-Delta2** (`v4.10`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
-| **ReyFX-BTC-v5** (`v5.03`) | `BTCUSD` **M15** | Momentum & Volatility Breakout (Crypto CFD) | *Coming Soon* |
+| [**ReyFX-Griffin8**](https://mt5.web.id/ea/griffin8) (`v2.20`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout + Hybrid Virtual Peak Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
+| [**ReyFX-Phantom5**](https://mt5.web.id/ea/phantom5) (`v3.10`) | `XAUUSD / GOLD` **H1** | 5-Module Conservative Swing (Low DD, High RF) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
+| [**ReyFX-Delta2**](https://mt5.web.id/ea/delta2) (`v4.10`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
+| [**ReyFX-BTC-v5**](https://mt5.web.id/ea/btc-v5) (`v5.03`) | `BTCUSD` **M15** | Momentum & Volatility Breakout (Crypto CFD) | [Detail](https://mt5.web.id/ea/btc-v5) |
 
 ---
 
