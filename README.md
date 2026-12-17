@@ -29,9 +29,10 @@
 
 | Expert Advisor | Pair & Timeframe | Arsitektur | Download |
 | :--- | :---: | :--- | :---: |
-| [**ReyFX-Griffin8**](https://mt5.web.id/ea/griffin8) (`v2.20`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout + Hybrid Virtual Peak Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
-| [**ReyFX-Phantom5**](https://mt5.web.id/ea/phantom5) (`v3.10`) | `XAUUSD / GOLD` **H1** | 5-Module Conservative Swing (Low DD, High RF) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
-| [**ReyFX-Delta2**](https://mt5.web.id/ea/delta2) (`v4.20`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
+| [**ReyFX-QianNuyou**](https://mt5.web.id/ea/qiannuyou) (`v3.30`) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP & 3-Tier Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QianNuyou.ex5) |
+| [**ReyFX-Griffin8**](https://mt5.web.id/ea/griffin8) (`v2.30`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP & 3-Tier Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
+| [**ReyFX-Phantom5**](https://mt5.web.id/ea/phantom5) (`v3.20`) | `XAUUSD / GOLD` **H1** | 5-Engine Multi-Horizon (`WRAITH..MIRAGE`) + Stage-0 BEP | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
+| [**ReyFX-Delta2**](https://mt5.web.id/ea/delta2) (`v4.30`) | `XAUUSD` **H1** (+ `BTC`) | 5-Engine Gold (`VECTOR..NEXUS`) + Weekend BTC (`Max EqDD 0.36%`) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
 | [**ReyFX-BTC-v5**](https://mt5.web.id/ea/btc-v5) (`v5.03`) | `BTCUSD` **M15** | Momentum & Volatility Breakout (Crypto CFD) | [Detail](https://mt5.web.id/ea/btc-v5) |
 
 > 📜 **Riwayat Pembaruan & Arsip Versi Lama:** Lihat catatan perubahan lengkap dari versi awal hingga sekarang di **[CHANGELOG.md](CHANGELOG.md)** dan arsip binary `.ex5` per rilis di folder **[`ea/archive/`](ea/archive/)**.
@@ -40,19 +41,21 @@
 
 ## 📊 Ringkasan Benchmark (Deposit `$1,000` • Fixed `0.01` Lot • Delay `250ms`)
 
-### 1. Real Ticks Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
+### 1. Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, `156,057,968` Ticks)
 | EA | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **ReyFX-Griffin8** | **`+$360.33`** (`+36.03%`) | **`84.27%`** | **`6.66`** | `2.53%` | `11.88` |
-| **ReyFX-Phantom5** | **`+$230.37`** (`+23.04%`) | **`83.06%`** | **`5.78`** | **`1.57%`** | `11.75` |
-| **ReyFX-Delta2** | **`+$229.50`** (`+22.95%`) | **`82.64%`** | **`5.95`** | `1.60%` | **`12.82`** |
+| **ReyFX-QianNuyou v3.30** | **`+$7,350.36`** (`+735.04%`) | **`84.25%`** | **`7.07`** | `$42.53 (0.53%)` | `172.83` |
+| **ReyFX-Griffin8 v2.30** | **`+$5,444.01`** (`+544.40%`) | **`83.27%`** | **`6.23`** | `$31.70 (0.52%)` | `171.74` |
+| **ReyFX-Phantom5 v3.20** | **`+$5,350.63`** (`+535.06%`) | **`81.40%`** | **`5.75`** | `$54.04 (4.42%)` | `99.01` |
+| **ReyFX-Delta2 v4.30** | **`+$4,643.46`** (`+464.35%`) | **`81.07%`** | **`5.69`** | **`$20.56 (0.36%)`** | **`225.85`** |
 
-### 2. Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick)
+### 2. Real Ticks Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`, `12,415,171` Ticks)
 | EA | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **ReyFX-Griffin8** | **`+$4,692.03`** (`+469.20%`) | `70.47%` | `3.67` | `$57.46 (3.46%)` | **`81.66`** |
-| **ReyFX-Phantom5** | **`+$3,261.33`** (`+326.13%`) | `69.99%` | **`3.80`** | **`$43.58 (2.96%)`** | `74.84` |
-| **ReyFX-Delta2** | **`+$3,071.87`** (`+307.19%`) | `69.82%` | `3.52` | `$46.65 (4.66%)` | `65.85` |
+| **ReyFX-Griffin8 v2.30** | **`+$296.19`** (`+29.62%`) | `79.64%` | `4.87` | `$28.89 (2.27%)` | `10.25` |
+| **ReyFX-QianNuyou v3.30** | **`+$284.48`** (`+28.45%`) | **`81.71%`** | `3.51` | `$37.19 (3.56%)` | `7.65` |
+| **ReyFX-Delta2 v4.30** | **`+$225.87`** (`+22.59%`) | **`84.06%`** | **`5.03`** | **`$13.98 (1.17%)`** | **`16.16`** |
+| **ReyFX-Phantom5 v3.20** | **`+$205.22`** (`+20.52%`) | `78.46%` | `4.30` | `$21.04 (2.09%)` | `9.75` |
 
 ---
 
