@@ -31,8 +31,10 @@
 | :--- | :---: | :--- | :---: |
 | [**ReyFX-Griffin8**](https://mt5.web.id/ea/griffin8) (`v2.20`) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout + Hybrid Virtual Peak Lock | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) |
 | [**ReyFX-Phantom5**](https://mt5.web.id/ea/phantom5) (`v3.10`) | `XAUUSD / GOLD` **H1** | 5-Module Conservative Swing (Low DD, High RF) | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) |
-| [**ReyFX-Delta2**](https://mt5.web.id/ea/delta2) (`v4.10`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
+| [**ReyFX-Delta2**](https://mt5.web.id/ea/delta2) (`v4.20`) | `XAUUSD` **H1** (+ `BTC`) | Dual-Engine Breakout + 5-Tier Slippage Guard | [Download `.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) |
 | [**ReyFX-BTC-v5**](https://mt5.web.id/ea/btc-v5) (`v5.03`) | `BTCUSD` **M15** | Momentum & Volatility Breakout (Crypto CFD) | [Detail](https://mt5.web.id/ea/btc-v5) |
+
+> 📜 **Riwayat Pembaruan & Arsip Versi Lama:** Lihat catatan perubahan lengkap dari versi awal hingga sekarang di **[CHANGELOG.md](CHANGELOG.md)** dan arsip binary `.ex5` per rilis di folder **[`ea/archive/`](ea/archive/)**.
 
 ---
 
