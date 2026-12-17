@@ -1,0 +1,101 @@
+# 📊 Laporan Resmi Backtest 5-Skenario — FREE EA MT5 (`Build v7.85`)
+
+Seluruh pengujian dijalankan secara **Apple-to-Apple** pada MetaTrader 5 Strategy Tester (`Exness-MT5Real24`, simbol `XAUUSDm`, Timeframe `H1`, Leverage `1:3000`, tanpa rekayasa parameter dan tanpa menyembunyikan biaya komisi/swap).
+
+> 🔒 **Keamanan Kekayaan Intelektual:** Untuk mencegah pencurian parameter & urutan sinyal EA, repositori ini menyediakan **seluruh grafik PNG asli Strategy Tester** (Kurva Ekuitas, MFE/MAE, Distribusi Jam/Hari, & Durasi Tahan) beserta rekapitulasi metrik JSON di [`backtest_metrics_v785.json`](backtest_metrics_v785.json) tanpa mengekspos file log `.htm` mentah.
+
+---
+
+## 1. Mengapa `Build v7.85` Lebih Optimal dari `Build v7.84` & Versi Sebelumnya?
+
+Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`)** yang mendeteksi zona waktu server broker (`UTC+0` Exness vs `GMT+2/+3` JustMarkets) dan pergantian musim *US Daylight Saving Time* secara otomatis:
+1. **Melindungi presisi saat penutupan pasar harian:** Saat musim panas (*US-DST*, Maret–November), jendela rollover pada server `UTC+0` otomatis bergeser ke `20:50–22:02 UTC` (`03:50–05:02 WIB`), memangkas kerugian akibat pelebaran spread penutupan pasar.
+2. **Membuka peluang profit sesi Asia awal:** Tidak lagi memblokir/membatalkan order valid pada pukul `22:02–23:02 UTC` ketika pasar emas sudah kembali bergerak aktif.
+
+**Hasil Nyata:**
+- Total Net Profit gabungan 4 EA (`BT-1`: 22 Bulan `Model=0` Every Tick, Fixed `0.01` lot) naik dari `+$22,788.46` (`v7.84`) menjadi **`+$23,159.79` (`v7.85`)**, sementara gabungan Max Equity Drawdown **turun `-21,2%` lebih aman** (`$148.83 → $117.21`)!
+- Pada **`BT-2` (`Model=4` Real Ticks Asli Broker Exness — `12.415.171` Real Ticks)**, Total Net Profit gabungan 4 EA **melonjak `+37,3%`** dari `+$1,011.76` (`v7.84`) menjadi **`+$1,389.35` (`v7.85`)**!
+
+---
+
+## 2. Tabel Evolusi Versi & Perbandingan vs Kompetitor (`BT-1` — 22 Bulan `Model=0` Every Tick)
+**Setting Identik:** `2025.01.01 – 2026.10.31` (`22 Bulan` / `156.057.968` Ticks), Deposit `$1,000`, **Fixed `0.01` Lot**, Execution Delay `250ms`.
+
+| Peringkat | Expert Advisor | Build / Kategori | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | Trades |
+| :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **#1** | **ReyFX-QianNuyou v3.30** | **`Build v7.85`** | **`+$7,390.20` (`+739.02%`)** | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** | **`209.12`** | `3,864` |
+| *(ref)* | *ReyFX-QianNuyou v3.30* | *Build v7.84* | *`+$7,350.36` (`+735.04%`)* | *`84.25%`* | *`7.07`* | *`$42.53 (0.53%)`* | *`172.83`* | *`3,879`* |
+| **#2** | **ReyFX-Griffin8 v2.30** | **`Build v7.85`** | **`+$5,601.00` (`+560.10%`)** | **`83.01%`** | **`6.32`** | **`$35.47 (2.72%)`** | **`157.91`** | `3,138` |
+| *(ref)* | *ReyFX-Griffin8 v2.30* | *Build v7.84* | *`+$5,444.01` (`+544.40%`)* | *`83.27%`* | *`6.23`* | *`$31.70 (0.52%)`* | *`171.74`* | *`3,139`* |
+| *(ref)* | *ReyFX-Griffin8 v2.20* | *Build v7.82* | *`+$4,692.03` (`+469.20%`)* | *`70.47%`* | *`3.67`* | *`$57.46 (3.46%)`* | *`81.66`* | *`2,902`* |
+| **#3** | **ReyFX-Phantom5 v3.20** | **`Build v7.85`** | **`+$5,461.35` (`+546.14%`)** | **`81.51%`** | **`6.02`** | **`$26.54 (0.42%)`** | **`205.78`** | `2,893` |
+| *(ref)* | *ReyFX-Phantom5 v3.20* | *Build v7.84* | *`+$5,350.63` (`+535.06%`)* | *`81.40%`* | *`5.75`* | *`$54.04 (4.42%)`* | *`99.01`* | *`2,904`* |
+| *(ref)* | *ReyFX-Phantom5 v3.10* | *Build v7.82* | *`+$3,261.33` (`+326.13%`)* | *`69.99%`* | *`3.80`* | *`$43.58 (2.96%)`* | *`74.84`* | *`1,893`* |
+| *(vendor)* | *FomoFX Galaxius v1.5* | *Vendor Benchmark* | *`+$5,138.89` (`+513.89%`)* | *`74.48%`* | *`5.22`* | *`$84.90 (4.94%)`* | *`60.53`* | *`2,233`* |
+| **#4** | **ReyFX-Delta2 v4.30** | **`Build v7.85`** | **`+$4,707.24` (`+470.72%`)** | **`81.31%`** | **`5.84`** | **`$19.86 (0.36%)`** | **`237.02`** | `2,563` |
+| *(ref)* | *ReyFX-Delta2 v4.30* | *Build v7.84* | *`+$4,643.46` (`+464.35%`)* | *`81.07%`* | *`5.69`* | *`$20.56 (0.36%)`* | *`225.85`* | *`2,573`* |
+| *(ref)* | *ReyFX-Delta2 v4.20* | *Build v7.82* | *`+$3,071.87` (`+307.19%`)* | *`69.82%`* | *`3.52`* | *`$46.65 (4.66%)`* | *`65.85`* | *`1,968`* |
+| *(vendor)* | *FomoFX Pandawa v1.7* | *Vendor Benchmark* | *`+$3,216.69` (`+321.67%`)* | *`69.75%`* | *`3.32`* | *`$51.21 (3.11%)`* | *`62.81`* | *`2,208`* |
+| *(vendor)* | *FomoFX Dualtron v2.20* | *Vendor Benchmark* | *`+$3,174.71` (`+317.47%`)* | *`69.66%`* | *`3.31`* | *`$53.17 (3.58%)`* | *`59.71`* | *`2,185`* |
+
+---
+
+## 3. Validasi `BT-2` — `Model=4` Real Ticks Asli Broker Exness (`12.415.171` Real Ticks)
+**Setting Identik:** `2026.11.01 – 2026.12.13` (`42 Hari`), Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`, **100% Real Recorded Broker Spread & Tick Stream**.
+
+| Expert Advisor | Net Profit `v7.84` | **Net Profit `Build v7.85`** | Lonjakan | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **ReyFX-Griffin8 v2.30** | `+$296.19` | **`+$414.54`** | **`+40.0%`** | `79.22%` | **`6.40`** | `$28.89 (2.08%)` | **`14.35`** |
+| **ReyFX-QianNuyou v3.30** | `+$284.48` | **`+$400.27`** | **`+40.7%`** | **`82.32%`** | **`4.41`** | `$34.80 (3.33%)` | **`11.50`** |
+| **ReyFX-Delta2 v4.30** | `+$225.87` | **`+$296.84`** | **`+31.4%`** | **`84.11%`** | **`5.91`** | **`$13.98 (1.11%)`** | **`21.23`** |
+| **ReyFX-Phantom5 v3.20** | `+$205.22` | **`+$277.70`** | **`+35.3%`** | **`79.34%`** | `3.60` | `$23.19 (2.31%)` | **`11.97`** |
+| *(Vendor: FomoFX Galaxius v1.5)* | — | *`+$349.27`* | — | *`76.63%`* | *`4.57`* | *`$39.84 (2.87%)`* | *`8.77`* |
+| *(Vendor: FomoFX Pandawa v1.7)* | — | *`+$208.59`* | — | *`74.14%`* | *`3.99`* | *`$17.89 (1.46%)`* | *`11.66`* |
+| *(Vendor: FomoFX Dualtron v2.20)* | — | *`+$169.95`* | — | *`75.00%`* | *`3.68`* | *`$30.89 (2.99%)`* | *`5.50`* |
+
+---
+
+## 4. Ringkasan Skenario Ketahanan (`BT-3`, `BT-4` Stress Modal `$100`, & `BT-5` 3,5 Bulan Terbaru)
+
+| Expert Advisor (`Build v7.85`) | `BT-3`: `1m-OHLC` 22 Bulan (`$1,000`) | `BT-4`: Stress Modal `$100` (`Random Delay`) | `BT-5`: `3.5 Bulan Terbaru` (`$1,000`, `250ms`) |
+| :--- | :---: | :---: | :---: |
+| **ReyFX-QianNuyou v3.30** | **`+$6,175.91`** (`WR 84.64%`, `PF 6.20`) | **`+$878.38`** (`+878% ROI`, `WR 71.54%`) | **`+$1,502.94`** (`WR 85.55%`, `PF 6.94`) |
+| **ReyFX-Griffin8 v2.30** | **`+$4,707.10`** (`WR 84.14%`, `PF 5.73`) | **`+$974.27`** (`+974% ROI`, `PF 4.51`) | **`+$1,450.11`** (`WR 85.43%`, **`PF 9.36`**) |
+| **ReyFX-Phantom5 v3.20** | **`+$4,469.48`** (`WR 81.84%`, `PF 5.25`) | **`+$676.33`** (`+676% ROI`, `EqDD 16.36%`) | **`+$1,165.00`** (`WR 83.18%`, `PF 6.16`) |
+| **ReyFX-Delta2 v4.30** | **`+$3,816.40`** (`WR 81.47%`, `PF 5.02`) | **`+$613.52`** (`+614% ROI`, `WR 74.62%`) | **`+$1,093.52`** (`WR 84.40%`, **`PF 7.32`**) |
+
+---
+
+## 5. Galeri Grafik Resmi MT5 Strategy Tester (`Build v7.85`)
+
+### A. ReyFX-QianNuyou v3.30 (`+$7,390.20` • `WR 84.19%` • `EqDD 0.44%` • `RF 209.12`)
+<p align="center">
+  <img src="charts/QianNuyou_V33_M0.png" alt="QianNuyou v3.30 M0 Equity Curve" width="820" />
+  <br />
+  <img src="charts/QianNuyou_V33_M0-mfemae.png" alt="QianNuyou MFE MAE" width="405" />
+  <img src="charts/QianNuyou_V33_M0-hst.png" alt="QianNuyou Distribution" width="405" />
+</p>
+
+### B. ReyFX-Griffin8 v2.30 (`+$5,601.00` M0 • `+$414.54` Real Ticks `PF 6.40` • `WR 83.01%`)
+<p align="center">
+  <img src="charts/Griffin8_V23_M0.png" alt="Griffin8 v2.30 M0 Equity Curve" width="820" />
+  <br />
+  <img src="charts/Griffin8_V23_M0-mfemae.png" alt="Griffin8 MFE MAE" width="405" />
+  <img src="charts/Griffin8_V23_M0-hst.png" alt="Griffin8 Distribution" width="405" />
+</p>
+
+### C. ReyFX-Phantom5 v3.20 (`+$5,461.35` • `WR 81.51%` • `EqDD 0.42%` • `RF 205.78`)
+<p align="center">
+  <img src="charts/Phantom5_V32_M0.png" alt="Phantom5 v3.20 M0 Equity Curve" width="820" />
+  <br />
+  <img src="charts/Phantom5_V32_M0-mfemae.png" alt="Phantom5 MFE MAE" width="405" />
+  <img src="charts/Phantom5_V32_M0-hst.png" alt="Phantom5 Distribution" width="405" />
+</p>
+
+### D. ReyFX-Delta2 v4.30 (`+$4,707.24` • `WR 81.31%` • `Max EqDD $19.86 / 0.36%` • `RF 237.02`)
+<p align="center">
+  <img src="charts/Delta2_V43_M0.png" alt="Delta2 v4.30 M0 Equity Curve" width="820" />
+  <br />
+  <img src="charts/Delta2_V43_M0-mfemae.png" alt="Delta2 MFE MAE" width="405" />
+  <img src="charts/Delta2_V43_M0-hst.png" alt="Delta2 Distribution" width="405" />
+</p>

@@ -1,0 +1,7 @@
+; ReyFX-QianNuyou v3.30 (Build v7.85) — Akun Cent ($100+) Dynamic Risk 2.5%
+InpSizingMode=1
+InpFixedLot=0.02
+InpRiskPercent=2.50
+InpMaxDailyLossPct=25.0
+InpUseNewsFilter=true
+InpShowDashboard=true

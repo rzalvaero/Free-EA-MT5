@@ -7,19 +7,23 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.84`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.85`)
 
-| Expert Advisor | Versi Aktif | Arsip Binary (`ea/archive/`) | Status |
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & Arsip (`ea/archive/`) | Status |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-QianNuyou** | `v3.30` | [`ReyFX-QianNuyou_v3.30_build7.84.ex5`](ea/archive/ReyFX-QianNuyou_v3.30_build7.84.ex5) | ✅ Aktif (NEW) |
-| **ReyFX-Griffin8** | `v2.30` | [`ReyFX-Griffin8_v2.30_build7.84.ex5`](ea/archive/ReyFX-Griffin8_v2.30_build7.84.ex5) *(+ arsip `v2.20` `build7.83`)* | ✅ Aktif |
-| **ReyFX-Phantom5** | `v3.20` | [`ReyFX-Phantom5_v3.20_build7.84.ex5`](ea/archive/ReyFX-Phantom5_v3.20_build7.84.ex5) *(+ arsip `v3.10` `build7.83`)* | ✅ Aktif |
-| **ReyFX-Delta2** | `v4.30` | [`ReyFX-Delta2_v4.30_build7.84.ex5`](ea/archive/ReyFX-Delta2_v4.30_build7.84.ex5) *(+ arsip `v4.20` `build7.83`)* | ✅ Aktif |
+| **ReyFX-QianNuyou** | `v3.30` | [`ReyFX-QianNuyou_v3.30_build7.85.ex5`](ea/archive/ReyFX-QianNuyou_v3.30_build7.85.ex5) *(+ arsip `build7.84`)* | ✅ Aktif |
+| **ReyFX-Griffin8** | `v2.30` | [`ReyFX-Griffin8_v2.30_build7.85.ex5`](ea/archive/ReyFX-Griffin8_v2.30_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
+| **ReyFX-Phantom5** | `v3.20` | [`ReyFX-Phantom5_v3.20_build7.85.ex5`](ea/archive/ReyFX-Phantom5_v3.20_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
+| **ReyFX-Delta2** | `v4.30` | [`ReyFX-Delta2_v4.30_build7.85.ex5`](ea/archive/ReyFX-Delta2_v4.30_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
 | **ReyFX-BTC-v5** | `v5.03` | — *(tersedia via Admin `@xrey26`)* | ✅ Aktif |
 
 ---
 
 ## 👑 ReyFX-QianNuyou (`XAUUSD` • `H1`)
+
+- **`v3.30` (Build `v7.85` — 18 Des 2026):**
+  - Integrasi **`Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`)** yang menyesuaikan jendela proteksi rollover harian & akhir pekan secara otomatis di Exness (`UTC+0`), JustMarkets (`GMT+2/+3`), dan broker lainnya.
+  - Hasil OOS 22 bulan (`Model=0` Every Tick, `156M` ticks): **`+$7,390.20`** (naik dari `+$7,350.36`), WR **`84.19%`**, PF **`6.96`**, Max EqDD turun ke **`$35.34 (0.44%)`**, RF melonjak ke **`209.12`**; Real Ticks 42 hari (`Model=4`): **`+$400.27` (+40.7%)**, WR **`82.32%`**, PF **`4.41`**.
 
 - **`v3.30` (Build `v7.84` — 18 Des 2026):**
   - Rilis resmi flagship tertinggi 8-Engine Multi-Horizon (`M1-Furnia`, `M2-Ayu`, `M3-Indri`, `M4-Nandiasta`, `M5-Annisa`, `M6-Ajeng`, `M7-Ghea`, `M8-Alya`) dengan Stage-0 Instant Physical BEP Shield, Commission-Aware 3-Tier Virtual Lock, F7 Minimalist Inputs, serta auto-detect multi-broker (`USD`, `USC`, `IDC`).
@@ -28,6 +32,10 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 ---
 
 ## 🦅 ReyFX-Griffin8 (`XAUUSD` • `H1`)
+
+- **`v2.30` (Build `v7.85` — 18 Des 2026):**
+  - Integrasi `Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`).
+  - Hasil OOS 22 bulan (`Model=0`): **`+$5,601.00`** (naik `+$156.99`), PF **`6.32`**, WR **`83.01%`**; Real Ticks 42 hari (`Model=4`): **`+$414.54` (+40.0%)**, PF **`6.40`**, EqDD **`2.08%`**; Stress `$100` Random Delay: **`+$974.27` (+42.4%)**.
 
 - **`v2.30` (Build `v7.84` — 18 Des 2026):**
   - Rebranding penuh 8 engine (`TALON`, `WING`, `CREST`, `AETHER`, `SOLAR`, `STORM`, `VORTEX`, `CROWN`), Stage-0 Instant BEP Shield, Rollover Shield, normalisasi multi-currency (`USD`/`USC`/`IDC`), dan F7 Minimalist Anti-Clone Inputs.
@@ -51,6 +59,10 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ## 🛡️ ReyFX-Phantom5 (`XAUUSD` • `H1`)
 
+- **`v3.20` (Build `v7.85` — 18 Des 2026):**
+  - Integrasi `Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`).
+  - Hasil OOS 22 bulan (`Model=0`): **`+$5,461.35`** (naik `+$110.72`), WR **`81.51%`**, PF **`6.02`**, Max EqDD terpangkas separuh ke **`$26.54 (0.42%)`**, RF melonjak ke **`205.78`**; Real Ticks 42 hari (`Model=4`): **`+$277.70` (+35.3%)**, WR **`79.34%`**.
+
 - **`v3.20` (Build `v7.84` — 18 Des 2026):**
   - Rebranding 5 engine (`WRAITH`, `SHADOW`, `SPECTRE`, `ECLIPSE`, `MIRAGE`), arsitektur Multi-Horizon (`2×H1 + 2×M30 + 1×M15`), Stage-0 Instant BEP Shield, dan F7 Minimalist Anti-Clone Inputs.
   - Hasil OOS 22 bulan (`Model=0`): **`+$5,350.63`** (+64% vs `v3.10`), PF **`5.75`**, WR **`81.40%`**, Max EqDD **`$54.04 (4.42%)`**, RF **`99.01`** (`2,904` trades).
@@ -67,6 +79,10 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 ---
 
 ## ⚡ ReyFX-Delta2 (`XAUUSD` H1 + `BTCUSD` Weekend)
+
+- **`v4.30` (Build `v7.85` — 18 Des 2026):**
+  - Integrasi `Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`).
+  - Hasil OOS 22 bulan (`Model=0`): **`+$4,707.24`**, WR **`81.31%`**, PF **`5.84`**, Max EqDD rekor terendah **`$19.86 (0.36%)`**, RF **`237.02`**; Real Ticks 42 hari (`Model=4`): **`+$296.84` (+31.4%)**, WR **`84.11%`**, PF **`5.91`**, EqDD **`1.11%`**.
 
 - **`v4.30` (Build `v7.84` — 18 Des 2026):**
   - Rebranding 5 engine XAU (`VECTOR`, `PULSE`, `SURGE`, `FLUX`, `NEXUS`) + `CRYPTO` BTC Engine, Stage-0 Instant BEP Shield, auto-detect simbol `.c`/`.m`/`c`/`m`, dan F7 Minimalist Anti-Clone Inputs.
@@ -96,6 +112,7 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 | Build | Tanggal | Ringkasan Perubahan |
 | :---: | :---: | :--- |
+| **`v7.85`** | 18 Des 2026 | Upgrade `Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`), restrukturisasi GitHub (`ea/`, `presets/`, `backtest/`, `docs/`), & validasi 20-Backtest Suite (`+$23,159.79` M0, `+37.3%` M4 Real Ticks) |
 | **`v7.84`** | 18 Des 2026 | Rilis `ReyFX-QianNuyou v3.30`, upgrade `Griffin8 v2.30`, `Phantom5 v3.20`, `Delta2 v4.30`, Stage-0 BEP Shield, Rebranding Engine, F7 Minimalist Anti-Clone & Multi-Broker Parity |
 | **`v7.83`** | 17 Des 2026 | Integrasi Lisensi Hybrid 1 Tahun (`mt5.web.id` + `InpLicenseKey`), publikasi multi-page portal & dokumentasi lengkap |
 | **`v7.82`** | 16 Des 2026 | Sync Trio Juara `Model=0` Every Tick 22 Bulan (`Griffin8 BS100`, `Phantom5 v3.10`, `Delta2 BS100`) |

@@ -1,0 +1,9 @@
+; ReyFX-Delta2 v4.30 (Build v7.85) — Akun Standard ($1,000+) Fixed 0.01 Lot
+XAULotMode=0
+XAUFixedLot=0.01
+XAUCustomRiskPercent=2.50
+InpDailyLossLimitPct=25.0
+EnableNewsFilter=true
+DashboardShow=true
+EnableBTC=false
+S2InitialLot=0.01
