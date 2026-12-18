@@ -7,15 +7,15 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.89`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.90`)
 
 | Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & Arsip (`ea/archive/`) | Status |
 | :--- | :---: | :--- | :---: |
 | **ReyFX-QianNuyou** | `v3.30` | [`ReyFX-QianNuyou_v3.30_build7.85.ex5`](ea/archive/ReyFX-QianNuyou_v3.30_build7.85.ex5) *(+ arsip `build7.84`)* | ✅ Aktif |
 | **ReyFX-Griffin8** | `v2.30` | [`ReyFX-Griffin8_v2.30_build7.85.ex5`](ea/archive/ReyFX-Griffin8_v2.30_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
 | **ReyFX-Phantom5** | `v3.20` | [`ReyFX-Phantom5_v3.20_build7.85.ex5`](ea/archive/ReyFX-Phantom5_v3.20_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
-| **ReyFX-Delta2** | `v4.40` | [`ReyFX-Delta2_v4.40_build7.88.ex5`](ea/archive/ReyFX-Delta2_v4.40_build7.88.ex5) *(+ arsip `build7.85`, `build7.84`, `build7.83`)* | ✅ Aktif |
-| **ReyFX-Satoshi8** | `v1.00` | [`ReyFX-Satoshi8_v1.00_build7.89.ex5`](ea/archive/ReyFX-Satoshi8_v1.00_build7.89.ex5) | ✅ Aktif |
+| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) *(+ arsip `build7.89`, `build7.88`, `build7.85`, `build7.84`, `build7.83`)* | ✅ Aktif |
+| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) *(+ arsip [`build7.89`](ea/archive/ReyFX-Satoshi8_v1.00_build7.89.ex5))* | ✅ Aktif |
 
 ---
 
@@ -80,6 +80,10 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ## ⚡ ReyFX-Delta2 (`XAUUSD` H1 + `BTCUSD` Weekend)
 
+- **`v4.50` (Build `v7.90` — 18 Des 2026):**
+  - Upgrade mesin Weekend BTC generasi kedua (Recent Unbroken Pivots `H4/H2/H1` pada ke-8 modul + **Tighten-Only Pending Refresh** `$42` + Dynamic Price-Scaled Reference `$90k` + Hard SL `$230` + **3-Tier U-Shape Breather Trail** `$140` + Adaptive Weekend Risk Scaling) tanpa menyentuh ke-5 engine Gold.
+  - Hasil resmi `Build v7.90`: `BT-1` Every Tick 22 bulan naik ke **`+$5,514.59`** (`WR 83.48%`, `EqDD` turun ke `2.91%`, `BalDD 0.64%`), `BT-2` Real Ticks naik ke **`+$344.79`** (`WR 84.11%`, `PF 5.13`, `EqDD` turun separuh ke `1.09%`, `RF 24.32`), `BT-3` naik ke **`+$4,726.36`**, `BT-4` Stress `$100` mencetak rekor **`+$2,532.52` (+2,532.5% ROI, `PF 7.35`)**, dan `BT-5` naik ke **`+$1,202.74`**.
+
 - **`v4.40` (Build `v7.89` — 18 Des 2026):**
   - Upgrade sub-engine Bitcoin Sabtu–Minggu menjadi **8-Engine Multi-Macro Structural Confluence (`BTC_VECTOR..BTC_CROWN` lintas `H1–H4`, Magic `111201..111208`)** dengan Stage-0 Physical BEP (`$44 -> +$22/BTC`), 3-Tier Server-Side Progressive Trailing (`54%/68%/82%`), dan Cross-Module Loss-Zone Cooldown (`90m / $280`) — **0% regresi pada 5 engine Gold (`VECTOR..NEXUS`)**.
   - Performa Weekend BTC (`23.5` bulan): **`636` transaksi**, Win Rate **`91.82%`**, Net Profit **`+$744.68`**, Profit Factor **`4.58`**.
@@ -107,6 +111,10 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 ---
 
 ## ₿ ReyFX-Satoshi8 (`BTCUSD` • `H1` 24/7 — Evolusi `ReyFX-BTC-v5`)
+
+- **`v1.10` (Build `v7.90` — 18 Des 2026):**
+  - Mengaktifkan Recent Unbroken Structural Pivots pada seluruh 8 modul `H4/H2/H1` (`M1-SATOSHI..M8-GENESIS`), **Tighten-Only Pending Refresh** (`$42` scaled) setiap pergantian bar, Dynamic Price-Scaled Reference (`$90,000`), Hard SL `$230/BTC`, Stage-0 Physical BEP (`$36 -> +$19`), **3-Tier U-Shape Breather Trail** (`$140 -> Keep 70%/58%/82%` + Per-Module Stagger), dan **Cluster-Normalized Dynamic Risk `2.50%`** (Plug & Play tanpa `.set`).
+  - Lulus mutlak di 5 skenario resmi: `BT-1` Every Tick 22 bulan (`178.8M` ticks) melonjak **`+117.0%` ke `+$3,302.05`** (`0.01` lot, `WR 87.76%`, `PF 2.91`, `EqDD` turun ke `5.58%`, `RF` naik `3.3×` ke `43.47`), `BT-2` Real Ticks naik **`2.50×` ke `+$204.96`** (`WR 90.19%`, `PF 4.65`, `Sharpe 147.78`), `BT-3` naik ke **`+$3,632.43`** (`22m`) / **`+$4,002.11`** (`23.5m`), `BT-4` Stress `$100` melonjak ke **`+$906.87` (+906.9% ROI, `EqDD 11.53%`)**, dan `BT-5` naik **`+78.5%` ke `+$673.14`** (`EqDD 3.20%`).
 
 - **`v1.00` (Build `v7.89` — 18 Des 2026):**
   - Rilis publik perdana binary `.ex5` **8-Engine 24/7 Multi-Macro Bitcoin Champion (`M1-SATOSHI`, `M2-HALVING`, `M3-CIPHER`, `M4-LIGHTNING`, `M5-HASHRATE`, `M6-TAPROOT`, `M7-MEMPOOL`, `M8-GENESIS`, Magic `778901..778908`)** dengan integrasi `ReyFXLicense.mqh` (`OnInit()` 1× `0ms` overhead) dan input F7 Minimalist Plug & Play (default konservatif `Lot 0.02`).
