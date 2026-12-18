@@ -1,0 +1,183 @@
+{
+  "suite_build": "v7.89",
+  "updated_at": "2026-12-18 21:30 WIB",
+  "oos_period": "2025.01.01–2026.10.31",
+  "oos_months": 22,
+  "oos_ticks": "156,057,968 (XAU) + 178,801,262 (BTC)",
+  "m4_period": "2026.11.01–2026.12.13",
+  "m4_days": 42,
+  "m4_ticks": "12,415,171 (XAU) + 9,412,350 (BTC)",
+  "delay_ms": 250,
+  "deposit_usd": 1000,
+  "test_lot": 0.01,
+  "sl_usd_per_001": 2.0,
+  "symbol": "XAUUSDm & BTCUSDm (H1)",
+  "broker_feed": "Exness-MT5Real24",
+  "eas": {
+    "qiannuyou": {
+      "key": "qiannuyou",
+      "name": "ReyFX-QianNuyou",
+      "version": "v3.30",
+      "build": "v7.89",
+      "profile": "8-Engine Multi-Horizon (M1-Furnia..M8-Alya) • Stage-0 BEP + 3-Tier Lock",
+      "note": "Engine tertinggi Gold H1 (8 modul M1-Furnia s/d M8-Alya lintas M15–H4 + Auto-Session Rollover) — Net Profit tertinggi (+$7,390.20 / +739% ROI pada Fixed 0.01 lot), Win Rate 84.19%, Max EqDD hanya 0.44% ($35.34), Recovery Factor 209.12, dan Real Ticks +$400.27 (+40.7%).",
+      "base": "/reports/QianNuyou_V33_M0",
+      "ex5": "/ea/ReyFX-QianNuyou.ex5",
+      "detail_url": "/ea/qiannuyou",
+      "sha256_short": "6ED1F270",
+      "default_sizing": "Dynamic Risk 2.50% (Fallback 0.02 lot)",
+      "m0": {
+        "net": 7390.2,
+        "pf": 6.96,
+        "wr": 84.19,
+        "trades": 3864,
+        "eqdd_usd": 35.34,
+        "eqdd_pct": 0.44,
+        "eqdd_rel_pct": 0.44,
+        "rf": 209.12,
+        "sharpe": 30.74
+      },
+      "m4": {
+        "net": 400.27,
+        "pf": 4.41,
+        "wr": 82.32,
+        "trades": 362,
+        "eqdd_usd": 34.8,
+        "eqdd_pct": 3.33,
+        "rf": 11.5
+      }
+    },
+    "griffin8": {
+      "key": "griffin8",
+      "name": "ReyFX-Griffin8",
+      "version": "v2.30",
+      "build": "v7.89",
+      "profile": "8-Engine Breakout (TALON..CROWN) • Stage-0 BEP + 3-Tier Lock",
+      "note": "Engine flagship XAUUSD H1 (8 engine TALON..CROWN + Auto-Session Rollover) — Net Profit +$5,601.00, Win Rate 83.01%, PF 6.32, serta juara #1 Real Ticks Gold (+$414.54, PF 6.40, EqDD 2.08%).",
+      "base": "/reports/Griffin8_V23_M0",
+      "ex5": "/ea/ReyFX-Griffin8.ex5",
+      "detail_url": "/ea/griffin8",
+      "sha256_short": "8DDC8049",
+      "default_sizing": "Dynamic Risk 2.50% (Fallback 0.02 lot)",
+      "m0": {
+        "net": 5601.0,
+        "pf": 6.32,
+        "wr": 83.01,
+        "trades": 3138,
+        "eqdd_usd": 35.47,
+        "eqdd_pct": 2.72,
+        "eqdd_rel_pct": 2.72,
+        "rf": 157.91,
+        "sharpe": 31.66
+      },
+      "m4": {
+        "net": 414.54,
+        "pf": 6.4,
+        "wr": 79.22,
+        "trades": 231,
+        "eqdd_usd": 28.89,
+        "eqdd_pct": 2.08,
+        "rf": 14.35
+      }
+    },
+    "phantom5": {
+      "key": "phantom5",
+      "name": "ReyFX-Phantom5",
+      "version": "v3.20",
+      "build": "v7.89",
+      "profile": "5-Engine Multi-Horizon (WRAITH..MIRAGE) • Stage-0 BEP + 3-Tier Lock",
+      "note": "5 engine presisi Gold H1 (WRAITH..MIRAGE + Auto-Session Rollover) — Net Profit +$5,461.35, Win Rate 81.51%, PF 6.02, Max EqDD hanya $26.54 (0.42%), dan Recovery Factor 205.78.",
+      "base": "/reports/Phantom5_V32_M0",
+      "ex5": "/ea/ReyFX-Phantom5.ex5",
+      "detail_url": "/ea/phantom5",
+      "sha256_short": "7F3345EC",
+      "default_sizing": "Dynamic Risk 2.50% (Fallback 0.02 lot)",
+      "m0": {
+        "net": 5461.35,
+        "pf": 6.02,
+        "wr": 81.51,
+        "trades": 2893,
+        "eqdd_usd": 26.54,
+        "eqdd_pct": 0.42,
+        "eqdd_rel_pct": 0.42,
+        "rf": 205.78,
+        "sharpe": 31.4
+      },
+      "m4": {
+        "net": 277.7,
+        "pf": 3.6,
+        "wr": 79.34,
+        "trades": 271,
+        "eqdd_usd": 23.19,
+        "eqdd_pct": 2.31,
+        "rf": 11.97
+      }
+    },
+    "delta2": {
+      "key": "delta2",
+      "name": "ReyFX-Delta2",
+      "version": "v4.40",
+      "build": "v7.89",
+      "profile": "5-Engine Gold (VECTOR..NEXUS) + 8-Engine Weekend BTC (BTC_VECTOR..BTC_CROWN)",
+      "note": "Dual-Asset Champion Build v7.89: 5 engine Gold (rekor XAU-Only EqDD $19.86 / 0.36%, RF 237.02) + 8 engine Multi-Macro Weekend BTC (WR 91.82%, PF 4.58) — mendongkrak Net Profit gabungan ke +$5,129.83 (WR 82.92%), Real Ticks +$319.17 (WR 83.47%), dan Juara #1 Stress Test $100 (+$1,644.12 / +1,644% ROI).",
+      "base": "/reports/Delta2_V44_M0",
+      "ex5": "/ea/ReyFX-Delta2.ex5",
+      "detail_url": "/ea/delta2",
+      "sha256_short": "6D813969",
+      "default_sizing": "XAU Risk 2.50% (Fallback 0.02) • BTC Fixed 0.02/0.01",
+      "m0": {
+        "net": 5129.83,
+        "pf": 5.64,
+        "wr": 82.92,
+        "trades": 2997,
+        "eqdd_usd": 36.84,
+        "eqdd_pct": 3.67,
+        "eqdd_rel_pct": 3.67,
+        "rf": 139.25,
+        "sharpe": 30.62
+      },
+      "m4": {
+        "net": 319.17,
+        "pf": 4.77,
+        "wr": 83.47,
+        "trades": 242,
+        "eqdd_usd": 27.82,
+        "eqdd_pct": 2.16,
+        "rf": 11.47
+      }
+    },
+    "satoshi8": {
+      "key": "satoshi8",
+      "name": "ReyFX-Satoshi8",
+      "version": "v1.00",
+      "build": "v7.89",
+      "profile": "8-Engine 24/7 Multi-Macro BTC (M1-SATOSHI..M8-GENESIS) • Stage-0 BEP + 3-Tier Trail",
+      "note": "Arsitektur baru 24/7 Bitcoin CFD Build v7.89 (8 modul struktural H1–H4 M1-SATOSHI s/d M8-GENESIS) — Win Rate 90.49% pada 22 bulan Every Tick (+$1,521.57 di 0.01 lot / +$3,734.95 pada default 0.02 lot), 95.25% WR & PF 6.52 pada 3.5 bulan terbaru, serta +290.55% ROI (WR 93.52%, PF 4.44) pada Stress Test $100.",
+      "base": "/reports/Satoshi8_V10_M0",
+      "ex5": "/ea/ReyFX-Satoshi8.ex5",
+      "detail_url": "/ea/satoshi8",
+      "sha256_short": "5CC21C79",
+      "default_sizing": "Fixed Lot 0.02 (atau Dynamic Risk %)",
+      "m0": {
+        "net": 1521.57,
+        "pf": 2.67,
+        "wr": 90.49,
+        "trades": 2397,
+        "eqdd_usd": 116.04,
+        "eqdd_pct": 7.81,
+        "eqdd_rel_pct": 7.81,
+        "rf": 13.11,
+        "sharpe": 18.48
+      },
+      "m4": {
+        "net": 82.15,
+        "pf": 2.46,
+        "wr": 89.23,
+        "trades": 130,
+        "eqdd_usd": 20.69,
+        "eqdd_pct": 1.98,
+        "rf": 3.97
+      }
+    }
+  }
+}

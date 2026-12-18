@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="FREE EA MT5 Logo" width="108" />
 
-# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.88`)
+# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.89`)
 
 **Free Institutional MetaTrader 5 Expert Advisors for Gold (`XAUUSD`) & Bitcoin (`BTCUSD`)**
 
@@ -31,21 +31,21 @@ Agar Anda tidak bingung mencari file, repositori ini disusun ke dalam **4 folder
 
 ```text
 Free-EA-MT5/
-├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.88 Terbaru)
+├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.89 Terbaru)
 │   ├── ReyFX-QianNuyou.ex5         #   • Flagship #1: 8-Engine Multi-Horizon Gold H1 (v3.30)
 │   ├── ReyFX-Griffin8.ex5          #   • Flagship #2: 8-Engine Breakout Gold H1 (v2.30)
 │   ├── ReyFX-Phantom5.ex5          #   • Flagship #3: 5-Engine Precision Gold H1 (v3.20)
 │   ├── ReyFX-Delta2.ex5            #   • Flagship #4: 5-Engine Gold H1 + 8-Engine Weekend BTC (v4.40)
-│   ├── ReyFX-BTC-v5.ex5            #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v5.10)
+│   ├── ReyFX-Satoshi8.ex5            #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v5.10)
 │   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85, build7.88)
 │
 ├── ⚙️ presets/                     # OPSIONAL: PRESET (.set) BANTUAN (EA SUDAH PLUG & PLAY TANPA .SET!)
 │   ├── *_STANDARD_001.set          #   • Opsional pengunci Fixed Lot 0.01 (Non-Compounding)
 │   └── *_CENT_RISK2P5.set          #   • Opsional Dynamic Risk 2.50% + News Filter ON
 │
-├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.88)
+├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.89)
 │   ├── README.md                   #   • Perbandingan v7.88 vs versi lama & vs kompetitor
-│   ├── backtest_metrics_v788.json  #   • Data metrik lengkap 25 pengujian Strategy Tester (5 EA × 5 Skenario)
+│   ├── backtest_metrics_v789.json  #   • Data metrik lengkap 25 pengujian Strategy Tester (5 EA × 5 Skenario)
 │   └── charts/                     #   • Grafik PNG kurva ekuitas, MFE/MAE, & distribusi trade
 │
 ├── 📖 docs/                        # PANDUAN PEMASANGAN & AKTIVASI PEMULA (3 MENIT)
@@ -56,9 +56,9 @@ Free-EA-MT5/
 
 ---
 
-## 📦 Katalog Binary Resmi `Build v7.88` (`.ex5`)
+## 📦 Katalog Binary Resmi `Build v7.89` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.88`?** Rilis publik perdana **`ReyFX-BTC-v5 v5.10`** (8-Engine 24/7 Multi-Macro Bitcoin H1 dengan Win Rate `90.49%–95.25%`) serta upgrade **`ReyFX-Delta2 v4.40`** (8-Engine Multi-Macro Weekend BTC `WR 91.82%`, PF `4.58`) yang mendongkrak profit gabungan ke **`+$5,129.83`** dan Juara #1 Stress Test `$100` (**`+$1,644.12`**) tanpa meregresi 5 engine Gold (`XAU-Only EqDD $19.86 / 0.36%`).
+> **Apa yang Baru di `Build v7.89`?** Rilis publik perdana **`ReyFX-Satoshi8 v1.00`** (8-Engine 24/7 Multi-Macro Bitcoin H1 dengan Win Rate `90.49%–95.25%`) serta upgrade **`ReyFX-Delta2 v4.40`** (8-Engine Multi-Macro Weekend BTC `WR 91.82%`, PF `4.58`) yang mendongkrak profit gabungan ke **`+$5,129.83`** dan Juara #1 Stress Test `$100` (**`+$1,644.12`**) tanpa meregresi 5 engine Gold (`XAU-Only EqDD $19.86 / 0.36%`).
 
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
@@ -66,33 +66,33 @@ Free-EA-MT5/
 | [**ReyFX-Griffin8 v2.30**](https://mt5.web.id/ea/griffin8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=griffin8) |
 | [**ReyFX-Phantom5 v3.20**](https://mt5.web.id/ea/phantom5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=phantom5) |
 | [**ReyFX-Delta2 v4.40**](https://mt5.web.id/ea/delta2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + 8-Engine Weekend BTC (`WR 91.82%`, `PF 4.58`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=delta2) |
-| [**ReyFX-BTC-v5 v5.10**](https://mt5.web.id/ea/btc-v5) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-SATOSHI..M8-GENESIS`, `WR 90.49%–95.25%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-BTC-v5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=btc-v5) |
+| [**ReyFX-Satoshi8 v1.00**](https://mt5.web.id/ea/satoshi8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-SATOSHI..M8-GENESIS`, `WR 90.49%–95.25%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Satoshi8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=satoshi8) |
 
 ---
 
-## 📊 Bukti Backtest Terbaru `Build v7.88` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
+## 📊 Bukti Backtest Terbaru `Build v7.89` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
 
 Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis lama (`v7.82`, `v7.84`, `v7.85`) maupun EA kompetitor dapat dilihat di **[`backtest/README.md`](backtest/README.md)** serta simulator interaktif **[mt5.web.id/backtest](https://mt5.web.id/backtest)**.
 
 ### 1. `BT-1`: Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`)
-| EA (`Build v7.88`) | Net Profit (ROI `0.01` Lot) | vs Versi Sebelumnya | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
+| EA (`Build v7.89`) | Net Profit (ROI `0.01` Lot) | vs Versi Sebelumnya | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **[ReyFX-QianNuyou v3.30](https://mt5.web.id/ea/qiannuyou)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `6ED1F270` |
 | **[ReyFX-Griffin8 v2.30](https://mt5.web.id/ea/griffin8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `8DDC8049` |
 | **[ReyFX-Phantom5 v3.20](https://mt5.web.id/ea/phantom5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `7F3345EC` |
 | **[ReyFX-Delta2 v4.40](https://mt5.web.id/ea/delta2)** | **`+$5,129.83`** (`+512.98%`) | **`+$422.59` ↑** *(vs v4.30)* | **`82.92%`** ↑ | **`5.64`** | `$36.84` *(XAU: `$19.86 / 0.36%`)* | `139.25` *(XAU: `237.02`)* | `6D813969` |
-| **[ReyFX-BTC-v5 v5.10](https://mt5.web.id/ea/btc-v5)** | **`+$1,521.57`** (`+152.16%`) *(0.02: `+$3,735`)* | **`+1,069%` ↑** *(vs v5.03)* | **`90.49%`** ↑↑ | **`2.67`** *(3.5m: `6.52`)* | `$116.04 (7.81%)` ↓ | `13.11` | `72FF27D3` |
+| **[ReyFX-Satoshi8 v1.00](https://mt5.web.id/ea/satoshi8)** | **`+$1,521.57`** (`+152.16%`) *(0.02: `+$3,735`)* | **`+1,069%` ↑** *(vs v5.03)* | **`90.49%`** ↑↑ | **`2.67`** *(3.5m: `6.52`)* | `$116.04 (7.81%)` ↓ | `13.11` | `5CC21C79` |
 
 ### 2. `BT-2`: Real Ticks Asli Broker Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
-| EA (`Build v7.88`) | Net Profit (ROI) | Lonjakan | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| EA (`Build v7.89`) | Net Profit (ROI) | Lonjakan | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **ReyFX-Griffin8 v2.30** | **`+$414.54`** (`+41.45%`) | **`+40.0%` ↑** | `79.22%` | **`6.40`** | `$28.89 (2.08%)` | **`14.35`** |
 | **ReyFX-QianNuyou v3.30** | **`+$400.27`** (`+40.03%`) | **`+40.7%` ↑** | **`82.32%`** | **`4.41`** | `$34.80 (3.33%)` | **`11.50`** |
 | **ReyFX-Delta2 v4.40** | **`+$319.17`** (`+31.92%`) | **`+41.3%` ↑** *(vs v7.84)* | **`83.47%`** | **`4.77`** | **`$27.82 (2.16%)`** | **`11.47`** |
 | **ReyFX-Phantom5 v3.20** | **`+$277.70`** (`+27.77%`) | **`+35.3%` ↑** | **`79.34%`** | `3.60` | `$23.19 (2.31%)` | **`11.97`** |
-| **ReyFX-BTC-v5 v5.10** *(BTC Real Ticks)* | **`+$82.15`** (`+8.21%`) | **`Sharpe 86.53` ↑** | **`89.23%`** | **`2.46`** | **`$20.69 (1.98%)`** | **`3.97`** |
+| **ReyFX-Satoshi8 v1.00** *(BTC Real Ticks)* | **`+$82.15`** (`+8.21%`) | **`Sharpe 86.53` ↑** | **`89.23%`** | **`2.46`** | **`$20.69 (1.98%)`** | **`3.97`** |
 
-### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.88`)
+### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.89`)
 <p align="center">
   <img src="backtest/charts/QianNuyou_V33_M0.png" alt="ReyFX-QianNuyou v3.30 Equity Curve" width="415" />
   <img src="backtest/charts/Griffin8_V23_M0.png" alt="ReyFX-Griffin8 v2.30 Equity Curve" width="415" />
@@ -100,7 +100,7 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis la
   <img src="backtest/charts/Phantom5_V32_M0.png" alt="ReyFX-Phantom5 v3.20 Equity Curve" width="415" />
   <img src="backtest/charts/Delta2_V44_M0.png" alt="ReyFX-Delta2 v4.40 Equity Curve" width="415" />
   <br />
-  <img src="backtest/charts/BTCv5_V51_M0.png" alt="ReyFX-BTC-v5 v5.10 Equity Curve" width="415" />
+  <img src="backtest/charts/Satoshi8_V10_M0.png" alt="ReyFX-Satoshi8 v1.00 Equity Curve" width="415" />
 </p>
 
 ---
