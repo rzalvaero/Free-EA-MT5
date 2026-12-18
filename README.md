@@ -38,9 +38,9 @@ Free-EA-MT5/
 │   ├── ReyFX-Delta2.ex5            #   • Flagship #4: 5-Engine Gold H1 + Weekend BTC (v4.30)
 │   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85)
 │
-├── ⚙️ presets/                     # UNDUH SETTINGAN (.set) SIAP PAKAI DI SINI
-│   ├── *_STANDARD_001.set          #   • Untuk Akun Standard (Mulai $100+ USD / Fixed 0.01 Lot)
-│   └── *_CENT_RISK2P5.set          #   • Untuk Akun Cent (Mulai $100+ / Dynamic Risk 2.50%)
+├── ⚙️ presets/                     # OPSIONAL: PRESET (.set) BANTUAN (EA SUDAH PLUG & PLAY TANPA .SET!)
+│   ├── *_STANDARD_001.set          #   • Opsional pengunci Fixed Lot 0.01 (Non-Compounding)
+│   └── *_CENT_RISK2P5.set          #   • Opsional Dynamic Risk 2.50% + News Filter ON
 │
 ├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.85)
 │   ├── README.md                   #   • Perbandingan v7.85 vs versi lama & vs kompetitor
@@ -59,13 +59,13 @@ Free-EA-MT5/
 
 > **Apa yang Baru di `Build v7.85`?** Seluruh EA Gold kini dilengkapi **`Auto-Detect Multi-Broker Rollover & US-DST Session`** — mendeteksi zona waktu server broker (**JustMarkets `GMT+2/+3`**, **Exness `UTC+0`**, dll.) secara otomatis sehingga proteksi spread rollover dini hari presisi 100% sepanjang tahun tanpa membatalkan order di jam aktif.
 
-| Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi | Download & Preset |
+| Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
-| [**ReyFX-QianNuyou v3.30**](https://mt5.web.id/ea/qiannuyou) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QianNuyou.ex5) · [`.set`](presets/) |
-| [**ReyFX-Griffin8 v2.30**](https://mt5.web.id/ea/griffin8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) · [`.set`](presets/) |
-| [**ReyFX-Phantom5 v3.20**](https://mt5.web.id/ea/phantom5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) · [`.set`](presets/) |
-| [**ReyFX-Delta2 v4.30**](https://mt5.web.id/ea/delta2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + Weekend `CRYPTO` BTC (`EqDD 0.36%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) · [`.set`](presets/) |
-| [**ReyFX-BTC-v5 v5.03**](https://mt5.web.id/ea/btc-v5) | `BTCUSD` **M15** | 24/7 Bitcoin CFD ATR Momentum & Adaptive Trailing | [Detail](https://mt5.web.id/ea/btc-v5) |
+| [**ReyFX-QianNuyou v3.30**](https://mt5.web.id/ea/qiannuyou) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QianNuyou.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=qiannuyou) |
+| [**ReyFX-Griffin8 v2.30**](https://mt5.web.id/ea/griffin8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=griffin8) |
+| [**ReyFX-Phantom5 v3.20**](https://mt5.web.id/ea/phantom5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=phantom5) |
+| [**ReyFX-Delta2 v4.30**](https://mt5.web.id/ea/delta2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + Weekend `CRYPTO` BTC (`EqDD 0.36%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=delta2) |
+| [**ReyFX-BTC-v5 v5.03**](https://mt5.web.id/ea/btc-v5) | `BTCUSD` **M15** | 24/7 Bitcoin CFD ATR Momentum & Adaptive Trailing | [Detail](https://mt5.web.id/ea/btc-v5) · [`Changelog`](https://mt5.web.id/changelog?ea=btc-v5) |
 
 ---
 
@@ -113,7 +113,7 @@ Panduan lengkap langkah-demi-langkah tersedia di **[`docs/PANDUAN_INSTALASI_DAN_
 
 ## 🔗 Navigasi Ekosistem Resmi
 - **Beranda Portal:** [https://mt5.web.id/](https://mt5.web.id/) · **Release Hub:** [https://robot.mt5.web.id/](https://robot.mt5.web.id/)
-- **Download Binary `.ex5`:** [https://mt5.web.id/download](https://mt5.web.id/download) · **Backtest & Simulator (Standard & Cent):** [https://mt5.web.id/backtest](https://mt5.web.id/backtest)
+- **Download Binary `.ex5`:** [https://mt5.web.id/download](https://mt5.web.id/download) · **Backtest & Simulator:** [https://mt5.web.id/backtest](https://mt5.web.id/backtest) · **Changelog EA:** [https://mt5.web.id/changelog](https://mt5.web.id/changelog)
 - **Register Akun:** [https://mt5.web.id/register](https://mt5.web.id/register) · **Cek Aktivasi:** [https://mt5.web.id/aktivasi](https://mt5.web.id/aktivasi)
 - **Channel Telegram:** [`@eafreemt5`](https://t.me/eafreemt5) · **Bot Aktivasi:** [`@mt5webidbot`](https://t.me/mt5webidbot) · **Admin:** [`@xrey26`](https://t.me/xrey26)
 

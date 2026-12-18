@@ -5,10 +5,10 @@ Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalanka
 ---
 
 ## 1. Pahami Struktur Folder Repositori Ini
-- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.85`).
-- **[`presets/`](../presets/)** → Tempat mengunduh settingan **`.set`** siap pakai untuk **Akun Standard (mulai `$100+` Fixed `0.01` lot)** dan **Akun Cent (mulai `$100+` Dynamic Risk `2.50%`)**.
+- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.85`) — **sudah Plug & Play Default tanpa perlu `.set`!**
+- **[`presets/`](../presets/)** → *(Opsional)* Preset bantuan `.set` jika ingin mengunci `Fixed Lot 0.01` non-compounding atau mengaktifkan `News Filter` dalam 1 klik.
 - **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester `Build v7.85` vs versi sebelumnya dan EA kompetitor.
-- **[`CHANGELOG.md`](../CHANGELOG.md)** → Catatan riwayat pembaruan dari versi awal hingga `Build v7.85`.
+- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.85`.
 
 ---
 
@@ -38,8 +38,8 @@ Untuk **Akun Real (Akun Standard maupun Akun Cent)**:
 
 ### Langkah C — Tarik EA ke Chart `H1`
 1. Buka chart Emas di broker Anda (`XAUUSD`, `XAUUSD.c`, `XAUUSDm`, atau `GOLD`) — EA sudah dilengkapi **Auto-Detect Symbol, Digit (`2` / `3` desimal), & Mata Uang (`USD`, `USC`, `IDC`)**.
-2. **Wajib ubah Timeframe chart ke `H1` (1 Hour)**. Untuk modal mulai **`$100 USD` di Akun Standard**, gunakan preset `*_STANDARD_001.set` (`Fixed Lot 0.01`); untuk **Akun Cent**, gunakan bawaan default atau `*_CENT_RISK2P5.set`.
-3. Pastikan tombol **Algo Trading** di toolbar atas MT5 berwarna **Hijau**, lalu tarik EA pilihan Anda ke chart `H1` dan klik **OK**.
+2. **Wajib ubah Timeframe chart ke `H1` (1 Hour)**. **Tidak perlu load file `.set`** karena pengaturan default (`Dynamic Risk 2.50%`) sudah otomatis membuka `0.01 lot` pada Akun Standard `$100 USD` maupun menyesuaikan lot otomatis pada Akun Cent `$100`.
+3. Pastikan tombol **Algo Trading** di toolbar atas MT5 berwarna **Hijau**, lalu tarik EA pilihan Anda ke chart `H1` dan langsung klik **OK**.
 
 ---
 

@@ -1,8 +1,11 @@
-# ⚙️ Direktori Preset Resmi (`.set`) — Build `v7.85`
+# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.85`
 
- Seluruh EA pada **Build `v7.85`** sebenarnya **sudah terkalibrasi otomatis sejak awal** (*Plug & Play* — tanpa load `.set` pun sudah langsung memakai pengaturan optimal `Dynamic Risk 2.50%` dengan fallback konservatif `0.02` lot).
+> ✅ **PENTING — TIDAK WAJIB DOWNLOAD `.SET`!**
+> Seluruh EA pada **Build `v7.85`** sudah **100% Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set` sama sekali*:
+> - Seluruh **190+ parameter strategi internal** sudah otomatis aktif pada titik optimalnya.
+> - Mode default **`Dynamic Risk 2.50%`** otomatis membuka **`0.01 lot`** pada **Akun Standard modal `$100 USD`** (dan baru naik ke `0.02 lot` saat ekuitas mencapai `$160 USD`), serta otomatis menyesuaikan ukuran lot pada **Akun Cent `$100` (`10,000 USC`)**.
 
-Namun, untuk memudahkan Anda menyesuaikan profil modal dengan 1 klik pada tombol **Load** di jendela input EA (`F7`), gunakan file preset resmi berikut:
+File `.set` di folder ini **100% bersifat opsional** sebagai jalan pintas 1 klik di menu **Load (`F7`)** hanya jika Anda ingin mengunci `Fixed Lot 0.01` statis (tanpa compounding) atau langsung mengaktifkan `News Filter = ON`:
 
 ---
 
