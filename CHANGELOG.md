@@ -13,11 +13,11 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 | Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.91`) | Status |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-QianNuyou** | `v3.30` | [`ea/ReyFX-QianNuyou.ex5`](ea/ReyFX-QianNuyou.ex5) (`898906A4`) | ✅ Aktif |
-| **ReyFX-Griffin8** | `v2.30` | [`ea/ReyFX-Griffin8.ex5`](ea/ReyFX-Griffin8.ex5) (`A32FF7C8`) | ✅ Aktif |
-| **ReyFX-Phantom5** | `v3.20` | [`ea/ReyFX-Phantom5.ex5`](ea/ReyFX-Phantom5.ex5) (`38DC1A0F`) | ✅ Aktif |
-| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) (`ADF90E5A`) | ✅ Aktif |
-| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) (`2D46C9A8`) | ✅ Aktif |
+| **ReyFX-QianNuyou** | `v3.30` | [`ea/ReyFX-QianNuyou.ex5`](ea/ReyFX-QianNuyou.ex5) (`1297D656`) | ✅ Aktif |
+| **ReyFX-Griffin8** | `v2.30` | [`ea/ReyFX-Griffin8.ex5`](ea/ReyFX-Griffin8.ex5) (`E08605F7`) | ✅ Aktif |
+| **ReyFX-Phantom5** | `v3.20` | [`ea/ReyFX-Phantom5.ex5`](ea/ReyFX-Phantom5.ex5) (`7B8AA698`) | ✅ Aktif |
+| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) (`A31C8C4E`) | ✅ Aktif |
+| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) (`29ED254A`) | ✅ Aktif |
 
 ---
 
