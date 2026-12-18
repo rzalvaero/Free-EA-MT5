@@ -1,13 +1,13 @@
 # 📖 Panduan Cepat Instalasi, Multi-Broker & Aktivasi Lisensi (`Build v7.85`)
 
-Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalankan keempat Expert Advisor **FREE EA MT5 (`mt5.web.id` by ReyFX)** dalam waktu kurang dari 3 menit.
+Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalankan Expert Advisor **FREE EA MT5 (`mt5.web.id` by ReyFX)** di **Akun Standard maupun Akun Cent** dalam waktu kurang dari 3 menit.
 
 ---
 
 ## 1. Pahami Struktur Folder Repositori Ini
 - **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.85`).
-- **[`presets/`](../presets/)** → Tempat mengunduh settingan **`.set`** untuk **Akun Cent (`$100+`)** atau **Akun Standard (`$1,000+`)**.
-- **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester `Build v7.85` vs versi sebelumnya.
+- **[`presets/`](../presets/)** → Tempat mengunduh settingan **`.set`** siap pakai untuk **Akun Standard (mulai `$100+` Fixed `0.01` lot)** dan **Akun Cent (mulai `$100+` Dynamic Risk `2.50%`)**.
+- **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester `Build v7.85` vs versi sebelumnya dan EA kompetitor.
 - **[`CHANGELOG.md`](../CHANGELOG.md)** → Catatan riwayat pembaruan dari versi awal hingga `Build v7.85`.
 
 ---
@@ -23,27 +23,28 @@ Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalanka
 ### Langkah B — Izinkan `WebRequest` (Khusus Akun Live / Real)
 > *Catatan: Untuk **Strategy Tester (Backtest)** dan **Akun Demo**, EA langsung berjalan **100% GRATIS** tanpa perlu langkah ini!*
 
-Untuk **Akun Real (Cent maupun Standard)**:
-1. Pastikan nomor Login MT5 Anda sudah didaftarkan & berstatus **`ACTIVE`** di **[mt5.web.id/register](https://mt5.web.id/register)** atau via Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)** *(cek status kapan saja di **[mt5.web.id/aktivasi](https://mt5.web.id/aktivasi)**)*.
-2. Di MetaTrader 5, klik menu **Tools → Options → tab Expert Advisors**.
-3. Centang:
+Untuk **Akun Real (Akun Standard maupun Akun Cent)**:
+1. Buka akun trading melalui **Partner IB Utama JustMarkets** (https://one.justmarkets.link/a/tsany60an1/) atau Partner IB Exness (https://one.exnessonelink.com/a/px5bl8qtc6).
+2. Pastikan nomor Login MT5 Anda sudah didaftarkan & berstatus **`ACTIVE`** di **[mt5.web.id/register](https://mt5.web.id/register)** atau via Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)** *(cek status kapan saja di **[mt5.web.id/aktivasi](https://mt5.web.id/aktivasi)**)*.
+3. Di MetaTrader 5, klik menu **Tools → Options → tab Expert Advisors**.
+4. Centang:
    - ✅ **Allow algorithmic trading**
    - ✅ **Allow WebRequest for listed URL**
-4. Tambahkan URL resmi berikut ke daftar:
+5. Tambahkan URL resmi berikut ke daftar:
    ```text
    https://mt5.web.id
    ```
-5. Klik **OK**. *(Verifikasi lisensi hanya berjalan **1 kali** saat `OnInit()`, sehingga beban CPU saat trading `OnTick()` adalah **`0ms`**).*
+6. Klik **OK**. *(Verifikasi lisensi hanya berjalan **1 kali** saat `OnInit()`, sehingga beban CPU saat trading `OnTick()` adalah **`0ms`**).*
 
 ### Langkah C — Tarik EA ke Chart `H1`
-1. Buka chart Emas di broker Anda (`XAUUSD`, `XAUUSDm`, `XAUUSDc`, atau `GOLD`) — EA sudah dilengkapi **Auto-Detect Symbol, Digit (`2` / `3` desimal), & Mata Uang (`USD`, `USC`, `IDC`)**.
-2. **Wajib ubah Timeframe chart ke `H1` (1 Hour)**. *(Jika ingin menjalankan lebih dari 1 EA dalam 1 akun MT5, buka **1 tab chart `H1` terpisah untuk masing-masing EA** — setiap EA sudah memiliki Magic Number berbeda sehingga tidak pernah bentrok).*
-3. Pastikan tombol **Algo Trading** di toolbar atas MT5 berwarna **Hijau**, lalu tarik EA ke chart `H1` dan klik **OK**.
+1. Buka chart Emas di broker Anda (`XAUUSD`, `XAUUSD.c`, `XAUUSDm`, atau `GOLD`) — EA sudah dilengkapi **Auto-Detect Symbol, Digit (`2` / `3` desimal), & Mata Uang (`USD`, `USC`, `IDC`)**.
+2. **Wajib ubah Timeframe chart ke `H1` (1 Hour)**. Untuk modal mulai **`$100 USD` di Akun Standard**, gunakan preset `*_STANDARD_001.set` (`Fixed Lot 0.01`); untuk **Akun Cent**, gunakan bawaan default atau `*_CENT_RISK2P5.set`.
+3. Pastikan tombol **Algo Trading** di toolbar atas MT5 berwarna **Hijau**, lalu tarik EA pilihan Anda ke chart `H1` dan klik **OK**.
 
 ---
 
 ## 3. Keunggulan Baru `Build v7.85`: Auto-Detect Multi-Broker Rollover Session
-Setiap broker memiliki zona waktu server yang berbeda (misal **Exness** memakai `UTC+0` tetap, sedangkan **JustMarkets / Vantage / IC Markets** memakai `GMT+2` Winter / `GMT+3` Summer mengikuti US-DST).
+Setiap broker memiliki zona waktu server yang berbeda (misal **JustMarkets** memakai `GMT+2` Winter / `GMT+3` Summer mengikuti US-DST, sedangkan **Exness** memakai `UTC+0` tetap).
 
 Mulai **Build `v7.85`**, keempat EA Gold mendeteksi zona waktu server broker & jadwal US Daylight Saving Time secara **otomatis (`Auto-Session`)**:
 - Mengaktifkan **Rollover Shield** tepat hanya pada jendela penutupan pasar harian emas (`04:50 – 06:02 WIB` Winter / `03:50 – 05:02 WIB` Summer), melindungi akun dari lonjakan spread dini hari tanpa pernah membatalkan order di jam pasar aktif.

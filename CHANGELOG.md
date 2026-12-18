@@ -53,7 +53,7 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 - **`v2.01` (Build `v7.74–v7.80` — 15–16 Des 2026):**
   - Perbaikan bug anti-stacking (`InpMinSpacingUSD = 2.5`), `InpMaxOpenPositions` `10 → 6`, kalibrasi `SL 2000`, serta BEP/Trail presisi (`0.80 / 0.20`, `LockStart 1.80`).
 - **`v1.00` (Build `v7.72–v7.73` — 14 Des 2026):**
-  - Rilis perdana hasil rebranding resmi dari prototipe awal (`ReyFX-Galaxius v1.00`) menjadi **ReyFX-Griffin8**.
+  - Rilis perdana arsitektur 8-Engine Breakout Gold H1 **ReyFX-Griffin8**.
 
 ---
 
@@ -74,7 +74,7 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
   - Hasil OOS 22 bulan (`Model=0`): **`+$3,261.33`**, **PF `3.80`**, WR `69.99%`, **Max EqDD `$43.58 (2.96%)`**, RF `74.84` (`1,893` trades).
   - Hasil 42 hari (`Model=4` Real Ticks): **`+$230.37`**, PF `5.78`, WR `83.06%`, EqDD `1.57%`.
 - **`v2.21` (Build `v7.73–v7.78` — 14–16 Des 2026):**
-  - Rebranding resmi dari seri **Pandawa**, penerapan 5 bugfixes inti (guard spread, daily reset, trailing tighten-only), serta proteksi Margin/Spacing.
+  - Rilis generasi kedua **ReyFX-Phantom5**, penerapan 5 bugfixes inti (guard spread, daily reset, trailing tighten-only), serta proteksi Margin/Spacing.
 
 ---
 
@@ -97,7 +97,7 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 - **`v4.00` (Build `v7.80–v7.81` — 16 Des 2026):**
   - Penerapan `Lock80` (`BEP 1.00/0.80`, `Trail Keep 80%`) dan `Flat82` yang memangkas EqDD stress test 3 bulan dari `16.32% → 11.34%`.
 - **`v3.00 / v3.10` (Build `v7.73–v7.76` — 14–15 Des 2026):**
-  - Rebranding resmi dari seri **Dualtron**, perbaikan bug Slippage Guard, serta penambahan mode **BTCUSD Weekend-Only (Sabtu–Minggu, Fixed 0.01)**.
+  - Rilis arsitektur Dual-Asset **ReyFX-Delta2**, perbaikan Slippage Guard, serta penambahan mode **BTCUSD Weekend-Only (Sabtu–Minggu, Fixed 0.01)**.
 
 ---
 

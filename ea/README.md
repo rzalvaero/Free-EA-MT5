@@ -21,5 +21,5 @@ Folder ini menyimpan file binary **`.ex5` MetaTrader 5** siap pakai untuk rilis 
 
 Sesuai kebijakan transparansi rilis kami, setiap pembaruan versi **tidak pernah menghapus versi lama**. Salinan binary dari build terdahulu (`build7.83`, `build7.84`, hingga `build7.85`) diarsipkan lengkap di [`ea/archive/`](archive/) agar pengguna dapat membandingkan progres peningkatan performa dari waktu ke waktu.
 
-- Preset rekomendasi (`.set`) untuk Akun Cent `$100+` dan Akun Standard `$1,000+` tersedia di folder **[`../presets/`](../presets/)**.
+- Preset rekomendasi (`.set`) untuk **Akun Standard (mulai `$100+` Fixed `0.01` lot)** dan **Akun Cent (`$100+` Dynamic Risk `2.50%`)** tersedia di folder **[`../presets/`](../presets/)**.
 - Grafik hasil Strategy Tester terbaru (`Build v7.85`) tersedia di folder **[`../backtest/`](../backtest/)**.

@@ -39,8 +39,8 @@ Free-EA-MT5/
 │   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85)
 │
 ├── ⚙️ presets/                     # UNDUH SETTINGAN (.set) SIAP PAKAI DI SINI
-│   ├── *_CENT_RISK2P5.set          #   • Untuk Akun Cent ($100+ / Dynamic Risk 2.50%)
-│   └── *_STANDARD_001.set          #   • Untuk Akun Standard ($1,000+ / Fixed 0.01 Lot)
+│   ├── *_STANDARD_001.set          #   • Untuk Akun Standard (Mulai $100+ USD / Fixed 0.01 Lot)
+│   └── *_CENT_RISK2P5.set          #   • Untuk Akun Cent (Mulai $100+ / Dynamic Risk 2.50%)
 │
 ├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.85)
 │   ├── README.md                   #   • Perbandingan v7.85 vs versi lama & vs kompetitor
@@ -57,7 +57,7 @@ Free-EA-MT5/
 
 ## 📦 Katalog Binary Resmi `Build v7.85` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.85`?** Seluruh EA Gold kini dilengkapi **`Auto-Detect Multi-Broker Rollover & US-DST Session`** — mendeteksi zona waktu server broker (**Exness `UTC+0`**, **JustMarkets `GMT+2/+3`**, dll.) secara otomatis sehingga proteksi spread rollover dini hari presisi 100% sepanjang tahun tanpa membatalkan order di jam aktif.
+> **Apa yang Baru di `Build v7.85`?** Seluruh EA Gold kini dilengkapi **`Auto-Detect Multi-Broker Rollover & US-DST Session`** — mendeteksi zona waktu server broker (**JustMarkets `GMT+2/+3`**, **Exness `UTC+0`**, dll.) secara otomatis sehingga proteksi spread rollover dini hari presisi 100% sepanjang tahun tanpa membatalkan order di jam aktif.
 
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi | Download & Preset |
 | :--- | :---: | :--- | :---: |
@@ -103,17 +103,17 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis la
 ## 🚀 Panduan Cepat Registrasi & Aktivasi Akun Live (1 Tahun)
 
 Panduan lengkap langkah-demi-langkah tersedia di **[`docs/PANDUAN_INSTALASI_DAN_AKTIVASI.md`](docs/PANDUAN_INSTALASI_DAN_AKTIVASI.md)** atau **[mt5.web.id/panduan](https://mt5.web.id/panduan)**:
-1. **Buka Akun Broker Partner IB (atau Pilih [Paket Sewa Non-IB](https://mt5.web.id/plans)):**
+1. **Buka Akun Broker Partner IB (Akun Standard maupun Akun Cent mulai `$100 USD`, atau Pilih [Paket Sewa Non-IB](https://mt5.web.id/plans)):**
+   - ⭐ **JustMarkets Partner IB (Partner Utama):** https://one.justmarkets.link/a/tsany60an1/
    - **Exness Partner IB:** https://one.exnessonelink.com/a/px5bl8qtc6 *(atau Change Partner ke kode `px5bl8qtc6`)*
-   - **JustMarkets Partner IB:** https://one.justmarkets.link/a/tsany60an1/
 2. **Register Nomor Login MT5:** Daftarkan di **[mt5.web.id/register](https://mt5.web.id/register)** atau via Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)**.
-3. **Tambahkan `https://mt5.web.id` di Allow WebRequest MT5** (*Tools → Options → Expert Advisors*), lalu tarik masing-masing EA ke 1 tab chart **`H1`** terpisah.
+3. **Tambahkan `https://mt5.web.id` di Allow WebRequest MT5** (*Tools → Options → Expert Advisors*), lalu tarik EA pilihan Anda ke chart Gold Timeframe **`H1`**.
 
 ---
 
 ## 🔗 Navigasi Ekosistem Resmi
 - **Beranda Portal:** [https://mt5.web.id/](https://mt5.web.id/) · **Release Hub:** [https://robot.mt5.web.id/](https://robot.mt5.web.id/)
-- **Download Binary `.ex5`:** [https://mt5.web.id/download](https://mt5.web.id/download) · **Backtest & Simulator Cent:** [https://mt5.web.id/backtest](https://mt5.web.id/backtest)
+- **Download Binary `.ex5`:** [https://mt5.web.id/download](https://mt5.web.id/download) · **Backtest & Simulator (Standard & Cent):** [https://mt5.web.id/backtest](https://mt5.web.id/backtest)
 - **Register Akun:** [https://mt5.web.id/register](https://mt5.web.id/register) · **Cek Aktivasi:** [https://mt5.web.id/aktivasi](https://mt5.web.id/aktivasi)
 - **Channel Telegram:** [`@eafreemt5`](https://t.me/eafreemt5) · **Bot Aktivasi:** [`@mt5webidbot`](https://t.me/mt5webidbot) · **Admin:** [`@xrey26`](https://t.me/xrey26)
 
