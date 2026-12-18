@@ -60,6 +60,10 @@ Free-EA-MT5/
 
 > **Apa yang Baru di `Build v7.91`?** Upgrade visual **Obsidian Bento Quant HUD v3.0** (selaras penuh dengan `mt5.web.id` — **Embedded HD 24-bit Hero Artwork** di dalam tiap `.ex5` tanpa file gambar eksternal, **2-Column Per-Engine Bento Matrix** dengan *real fill slippage*, jumlah transaksi & P/L per engine, *VPS Latency Ping (`ms`)*, *Countdown Lisensi*, serta tombol lipat `[-]/[+]` dengan `0ms` overhead Strategy Tester & **100.00% non-regresi** di atas performa `Build v7.90`: **`ReyFX-Satoshi8 v1.10` `+$3,302.05`** dan **`ReyFX-Delta2 v4.50` `+$5,514.59`** / Stress `$100` **`+$2,532.52`**).
 
+<p align="center">
+  <img src="hud-bento-v791.png" alt="Obsidian Bento Quant HUD v3.0 Build v7.91 di MetaTrader 5" width="840" />
+</p>
+
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
 | [**ReyFX-QianNuyou v3.30**](https://mt5.web.id/ea/qiannuyou) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QianNuyou.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=qiannuyou) |
@@ -109,8 +113,10 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis la
 
 Panduan lengkap langkah-demi-langkah tersedia di **[`docs/PANDUAN_INSTALASI_DAN_AKTIVASI.md`](docs/PANDUAN_INSTALASI_DAN_AKTIVASI.md)** atau **[mt5.web.id/panduan](https://mt5.web.id/panduan)**:
 1. **Buka Akun Broker Partner IB (Akun Standard maupun Akun Cent mulai `$100 USD`, atau Pilih [Paket Sewa Non-IB](https://mt5.web.id/plans)):**
-   - ⭐ **JustMarkets Partner IB (Partner Utama):** https://one.justmarkets.link/a/tsany60an1/
-   - **Exness Partner IB:** https://one.exnessonelink.com/a/px5bl8qtc6 *(atau Change Partner ke kode `px5bl8qtc6`)*
+   - ⭐ **JustMarkets Partner IB (Partner Utama):** https://one.justmarkets.link/a/tsany60an1/ *(Kode IB: `tsany60an1`)*
+   - 🔵 **Versus Trade Partner IB:** https://one.versustrade.link/links/go/101875?pid=229458 *(Kode IB / Partner ID: `229458`)*
+   - 🟢 **Exness Partner IB:** https://one.exnessonelink.com/a/px5bl8qtc6 *(Kode IB: `px5bl8qtc6`)*
+   - 🔄 **Sudah Punya Akun Broker? (Cara Pindah IB Tanpa KTP Baru):** Lihat panduan langkah demi langkah resmi untuk JustMarkets, Versus Trade, dan Exness di **[mt5.web.id/register#panduan-pindah-ib](https://mt5.web.id/register#panduan-pindah-ib)**.
 2. **Register Nomor Login MT5:** Daftarkan di **[mt5.web.id/register](https://mt5.web.id/register)** atau via Bot Telegram **[@mt5webidbot](https://t.me/mt5webidbot)**.
 3. **Tambahkan `https://mt5.web.id` di Allow WebRequest MT5** (*Tools → Options → Expert Advisors*), lalu tarik EA pilihan Anda ke chart Gold Timeframe **`H1`**.
 
