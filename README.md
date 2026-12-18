@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="FREE EA MT5 Logo" width="108" />
 
-# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.90`)
+# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.91`)
 
 **Free Institutional MetaTrader 5 Expert Advisors for Gold (`XAUUSD`) & Bitcoin (`BTCUSD`)**
 
@@ -31,7 +31,7 @@ Agar Anda tidak bingung mencari file, repositori ini disusun ke dalam **4 folder
 
 ```text
 Free-EA-MT5/
-├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.90 Terbaru)
+├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.91 Terbaru)
 │   ├── ReyFX-QianNuyou.ex5         #   • Flagship #1: 8-Engine Multi-Horizon Gold H1 (v3.30)
 │   ├── ReyFX-Griffin8.ex5          #   • Flagship #2: 8-Engine Breakout Gold H1 (v2.30)
 │   ├── ReyFX-Phantom5.ex5          #   • Flagship #3: 5-Engine Precision Gold H1 (v3.20)
@@ -51,14 +51,14 @@ Free-EA-MT5/
 ├── 📖 docs/                        # PANDUAN PEMASANGAN & AKTIVASI PEMULA (3 MENIT)
 │   └── PANDUAN_INSTALASI_DAN_AKTIVASI.md
 │
-└── 📜 CHANGELOG.md                 # RIWAYAT LENGKAP PEMBARUAN DARI VERSI AWAL HINGGA v7.90
+└── 📜 CHANGELOG.md                 # RIWAYAT LENGKAP PEMBARUAN DARI VERSI AWAL HINGGA v7.91
 ```
 
 ---
 
-## 📦 Katalog Binary Resmi `Build v7.90` (`.ex5`)
+## 📦 Katalog Binary Resmi `Build v7.91` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.90`?** Lonjakan performa generasi kedua pada kedua mesin Bitcoin (Tighten-Only Pending Refresh + Recent Unbroken Pivots H1–H4 + Price-Scaled `$90k` + 3-Tier U-Breather Trail): **`ReyFX-Satoshi8 v1.10`** naik **`+117%` ke `+$3,302.05`** (`0.01` lot, `RF 43.47`, Real Ticks `+$204.96` `WR 90.19%` `PF 4.65`, Stress `$100` **`+$906.87`**) dan **`ReyFX-Delta2 v4.50`** mencetak rekor **`+$5,514.59`** (`WR 83.48%`, `EqDD 2.91%`) serta Juara #1 Stress Test `$100` (**`+$2,532.52` / `+2,532.5%` ROI**).
+> **Apa yang Baru di `Build v7.91`?** Upgrade visual **Obsidian Bento Quant HUD v3.0** (selaras penuh dengan `mt5.web.id` — **Embedded HD 24-bit Hero Artwork** di dalam tiap `.ex5` tanpa file gambar eksternal, **2-Column Per-Engine Bento Matrix** dengan *real fill slippage*, jumlah transaksi & P/L per engine, *VPS Latency Ping (`ms`)*, *Countdown Lisensi*, serta tombol lipat `[-]/[+]` dengan `0ms` overhead Strategy Tester & **100.00% non-regresi** di atas performa `Build v7.90`: **`ReyFX-Satoshi8 v1.10` `+$3,302.05`** dan **`ReyFX-Delta2 v4.50` `+$5,514.59`** / Stress `$100` **`+$2,532.52`**).
 
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
@@ -75,13 +75,13 @@ Free-EA-MT5/
 Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis lama (`v7.82`, `v7.84`, `v7.85`) maupun EA kompetitor dapat dilihat di **[`backtest/README.md`](backtest/README.md)** serta simulator interaktif **[mt5.web.id/backtest](https://mt5.web.id/backtest)**.
 
 ### 1. `BT-1`: Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`)
-| EA (`Build v7.90`) | Net Profit (ROI `0.01` Lot) | vs Versi Sebelumnya | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
+| EA (`Build v7.91`) | Net Profit (ROI `0.01` Lot) | vs Versi Sebelumnya | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[ReyFX-QianNuyou v3.30](https://mt5.web.id/ea/qiannuyou)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `6ED1F270` |
-| **[ReyFX-Griffin8 v2.30](https://mt5.web.id/ea/griffin8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `8DDC8049` |
-| **[ReyFX-Phantom5 v3.20](https://mt5.web.id/ea/phantom5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `7F3345EC` |
-| **[ReyFX-Delta2 v4.50](https://mt5.web.id/ea/delta2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `9B5D4F18` |
-| **[ReyFX-Satoshi8 v1.10](https://mt5.web.id/ea/satoshi8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `50741E8F` |
+| **[ReyFX-QianNuyou v3.30](https://mt5.web.id/ea/qiannuyou)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `898906A4` |
+| **[ReyFX-Griffin8 v2.30](https://mt5.web.id/ea/griffin8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `A32FF7C8` |
+| **[ReyFX-Phantom5 v3.20](https://mt5.web.id/ea/phantom5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `38DC1A0F` |
+| **[ReyFX-Delta2 v4.50](https://mt5.web.id/ea/delta2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `ADF90E5A` |
+| **[ReyFX-Satoshi8 v1.10](https://mt5.web.id/ea/satoshi8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `2D46C9A8` |
 
 ### 2. `BT-2`: Real Ticks Asli Broker Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
 | EA (`Build v7.90`) | Net Profit (ROI) | Lonjakan | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |

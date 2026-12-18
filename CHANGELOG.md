@@ -7,15 +7,17 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.90`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.91`)
 
-| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & Arsip (`ea/archive/`) | Status |
+> **`Build v7.91` (19 Des 2026) — Obsidian Bento Quant HUD v3.0:** Seluruh 5 EA kini memuat **Embedded HD 24-bit Hero Artwork** langsung di dalam binary `.ex5` (`#resource` tanpa file eksternal), **2-Column Per-Engine Bento Matrix** (status live, jumlah transaksi, *real fill slippage*, & P/L tiap engine), indikator ping VPS (`ms`), *countdown* masa aktif lisensi, dan tombol lipat `[-]/[+]` (`0ms` Strategy Tester overhead, `100.00%` non-regresi).
+
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.91`) | Status |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-QianNuyou** | `v3.30` | [`ReyFX-QianNuyou_v3.30_build7.85.ex5`](ea/archive/ReyFX-QianNuyou_v3.30_build7.85.ex5) *(+ arsip `build7.84`)* | ✅ Aktif |
-| **ReyFX-Griffin8** | `v2.30` | [`ReyFX-Griffin8_v2.30_build7.85.ex5`](ea/archive/ReyFX-Griffin8_v2.30_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
-| **ReyFX-Phantom5** | `v3.20` | [`ReyFX-Phantom5_v3.20_build7.85.ex5`](ea/archive/ReyFX-Phantom5_v3.20_build7.85.ex5) *(+ arsip `build7.84`, `build7.83`)* | ✅ Aktif |
-| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) *(+ arsip `build7.89`, `build7.88`, `build7.85`, `build7.84`, `build7.83`)* | ✅ Aktif |
-| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) *(+ arsip [`build7.89`](ea/archive/ReyFX-Satoshi8_v1.00_build7.89.ex5))* | ✅ Aktif |
+| **ReyFX-QianNuyou** | `v3.30` | [`ea/ReyFX-QianNuyou.ex5`](ea/ReyFX-QianNuyou.ex5) (`898906A4`) | ✅ Aktif |
+| **ReyFX-Griffin8** | `v2.30` | [`ea/ReyFX-Griffin8.ex5`](ea/ReyFX-Griffin8.ex5) (`A32FF7C8`) | ✅ Aktif |
+| **ReyFX-Phantom5** | `v3.20` | [`ea/ReyFX-Phantom5.ex5`](ea/ReyFX-Phantom5.ex5) (`38DC1A0F`) | ✅ Aktif |
+| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) (`ADF90E5A`) | ✅ Aktif |
+| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) (`2D46C9A8`) | ✅ Aktif |
 
 ---
 
