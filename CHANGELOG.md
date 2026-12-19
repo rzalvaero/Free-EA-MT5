@@ -7,13 +7,14 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.91`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.92`)
 
-> **`Build v7.91` (19 Des 2026) — Obsidian Bento Quant HUD v3.0:** Seluruh 5 EA kini memuat **Embedded HD 24-bit Hero Artwork** langsung di dalam binary `.ex5` (`#resource` tanpa file eksternal), **2-Column Per-Engine Bento Matrix** (status live, jumlah transaksi, *real fill slippage*, & P/L tiap engine), indikator ping VPS (`ms`), *countdown* masa aktif lisensi, dan tombol lipat `[-]/[+]` (`0ms` Strategy Tester overhead, `100.00%` non-regresi).
+> **`Build v7.92` (19 Des 2026) — Rilis EA Inti Ke-6 `ReyFX-Javelin8 v1.00` & Obsidian Bento Quant HUD v3.0:** Menambahkan **`ReyFX-Javelin8 v1.00`** (*8-Engine Tactical Hybrid Gold Suite*: `4×M30 SEEKER..FALCON` + `4×H1/H4 BALLISTA..SOVEREIGN`, Magic `990801..990808`) yang mencetak peringkat **#1 Real Ticks Exness (`+$437.93`, `WR 87.23%`, `PF 7.85`)** dan **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Embedded HD 24-bit Hero Artwork** (`#resource`), **2-Column Per-Engine Bento Matrix**, indikator ping VPS (`ms`), *countdown* lisensi, dan `0ms` overhead Strategy Tester.
 
-| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.91`) | Status |
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.92`) | Status |
 | :--- | :---: | :--- | :---: |
 | **ReyFX-QianNuyou** | `v3.30` | [`ea/ReyFX-QianNuyou.ex5`](ea/ReyFX-QianNuyou.ex5) (`1297D656`) | ✅ Aktif |
+| **ReyFX-Javelin8** | `v1.00` | [`ea/ReyFX-Javelin8.ex5`](ea/ReyFX-Javelin8.ex5) (`DBB28CD1`) | 🆕 Aktif |
 | **ReyFX-Griffin8** | `v2.30` | [`ea/ReyFX-Griffin8.ex5`](ea/ReyFX-Griffin8.ex5) (`E08605F7`) | ✅ Aktif |
 | **ReyFX-Phantom5** | `v3.20` | [`ea/ReyFX-Phantom5.ex5`](ea/ReyFX-Phantom5.ex5) (`7B8AA698`) | ✅ Aktif |
 | **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) (`A31C8C4E`) | ✅ Aktif |
@@ -30,6 +31,15 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 - **`v3.30` (Build `v7.84` — 18 Des 2026):**
   - Rilis resmi flagship tertinggi 8-Engine Multi-Horizon (`M1-Furnia`, `M2-Ayu`, `M3-Indri`, `M4-Nandiasta`, `M5-Annisa`, `M6-Ajeng`, `M7-Ghea`, `M8-Alya`) dengan Stage-0 Instant Physical BEP Shield, Commission-Aware 3-Tier Virtual Lock, F7 Minimalist Inputs, serta auto-detect multi-broker (`USD`, `USC`, `IDC`).
   - Hasil OOS 22 bulan (`Model=0` Every Tick, `$1,000`, `0.01` lot, `250ms`): **`+$7,350.36`**, PF **`7.07`**, WR **`84.25%`**, Max EqDD **`$42.53 (0.53%)`**, RF **`172.83`** (`3,879` trades).
+
+---
+
+## 🎯 ReyFX-Javelin8 (`XAUUSD` • `H1`)
+
+- **`v1.00` (Build `v7.92` — 19 Des 2026):**
+  - Rilis perdana arsitektur **8-Engine Tactical Hybrid Gold Breakout** yang menggabungkan klaster cepat `4×M30` (`SEEKER`, `LANCE`, `STRIKER`, `FALCON`) dan klaster makro `4×H1/H4` (`BALLISTA`, `BASTION`, `FORTRESS`, `SOVEREIGN`) pada satu chart `H1` (`Magic 990801..990808`).
+  - Dilengkapi **Stage-0 Positive Physical BEP (`$0.45 -> +$0.18`)**, **Latency-Aware Virtual Rescue**, **Parallel Async 3-Tier U-Shape Breather Lock** (`74%/58%/82%` + Per-Module Stagger), **2-Level Adverse Slippage Guard**, `Auto-Detect Multi-Broker Rollover & Virtual GTC Expiry`, serta **Obsidian Bento Quant HUD v3.0** (`Embedded HD 24-bit Hero Artwork`).
+  - Hasil 5-Skenario Strategy Tester (`Exness-MT5Real24`, `0.01` lot, `250ms`): `BT-1` OOS 22 bulan (`Model=0`, `156M` ticks) **`+$6,286.12`** (`WR 85.47%`, `PF 8.26`, `Max EqDD $43.50 / 0.63%`, `RF 144.51`), `BT-2` Real Ticks 42 hari (`Model=4`) **Rank #1 `+$437.93`** (`WR 87.23%`, `PF 7.85`, `Sharpe 200.48`), `BT-3` 1-Min OHLC **`+$5,234.18`**, `BT-4` Stress `$100` **`+$953.63` (`+953.6% ROI`)**, dan `BT-5` 3.5 bulan terbaru **`+$1,428.87`** (`WR 89.31%`, `PF 11.03`).
 
 ---
 
@@ -131,6 +141,9 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 | Build | Tanggal | Ringkasan Perubahan |
 | :---: | :---: | :--- |
+| **`v7.92`** | 19 Des 2026 | Rilis resmi EA Inti Ke-6 `ReyFX-Javelin8 v1.00` (8-Engine Tactical Hybrid Gold `SEEKER..SOVEREIGN`, Rank #1 Real Ticks `+$437.93` `WR 87.23%`, OOS 22m `+$6,286.12` `PF 8.26`) + Preset `.set` & Grafik Tester |
+| **`v7.91`** | 19 Des 2026 | Upgrade `Obsidian Bento Quant HUD v3.0` (`Embedded HD 24-bit Hero Artwork` `#resource` + 2-Column Per-Engine Bento Matrix + Real Fill Slippage & VPS Ping + `0ms` Strategy Tester Exit) |
+| **`v7.90`** | 18 Des 2026 | Upgrade `ReyFX-Satoshi8 v1.10` (`+117%` BTC ROI `+$3,302.05`, Real Ticks `WR 90.19%` `PF 4.65`) & `ReyFX-Delta2 v4.50` (`+$5,514.59`, Stress `$100` #1 `+$2,532.52`) |
 | **`v7.89`** | 18 Des 2026 | Rilis publik `ReyFX-Satoshi8 v1.00` (8-Engine 24/7 Multi-Macro BTC, WR `90.49%–95.25%`) & upgrade `ReyFX-Delta2 v4.40` (8-Engine Weekend BTC WR `91.82%`, Net gabungan `+$5,129.83`, Stress `$100` #1 `+$1,644.12`) |
 | **`v7.85`** | 18 Des 2026 | Upgrade `Auto-Detect Multi-Broker Rollover & US-DST Session` (`ReyFXSession.mqh`), restrukturisasi GitHub (`ea/`, `presets/`, `backtest/`, `docs/`), & validasi 20-Backtest Suite (`+$23,159.79` M0, `+37.3%` M4 Real Ticks) |
 | **`v7.84`** | 18 Des 2026 | Rilis `ReyFX-QianNuyou v3.30`, upgrade `Griffin8 v2.30`, `Phantom5 v3.20`, `Delta2 v4.30`, Stage-0 BEP Shield, Rebranding Engine, F7 Minimalist Anti-Clone & Multi-Broker Parity |

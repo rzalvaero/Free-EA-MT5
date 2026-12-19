@@ -1,8 +1,8 @@
-# 📊 Laporan Resmi Backtest 5-Skenario — FREE EA MT5 (`Build v7.90`)
+# 📊 Laporan Resmi Backtest 5-Skenario — FREE EA MT5 (`Build v7.92`)
 
 Seluruh pengujian dijalankan secara **Apple-to-Apple** pada MetaTrader 5 Strategy Tester (`Exness-MT5Real24`, simbol `XAUUSDm` & `BTCUSDm`, Timeframe `H1`, Leverage `1:3000`, tanpa rekayasa parameter dan tanpa menyembunyikan biaya komisi/swap).
 
-> 🔒 **Keamanan Kekayaan Intelektual:** Untuk mencegah pencurian parameter & urutan sinyal EA, repositori ini menyediakan **seluruh grafik PNG asli Strategy Tester** (Kurva Ekuitas, MFE/MAE, Distribusi Jam/Hari, & Durasi Tahan) beserta rekapitulasi metrik JSON di [`backtest_metrics_v790.json`](backtest_metrics_v790.json) tanpa mengekspos file log `.htm` mentah.
+> 🔒 **Keamanan Kekayaan Intelektual:** Untuk mencegah pencurian parameter & urutan sinyal EA, repositori ini menyediakan **seluruh grafik PNG asli Strategy Tester** (Kurva Ekuitas, MFE/MAE, Distribusi Jam/Hari, & Durasi Tahan) beserta rekapitulasi metrik JSON di [`backtest_metrics_v792.json`](backtest_metrics_v792.json) tanpa mengekspos file log `.htm` mentah.
 
 ---
 
@@ -23,18 +23,19 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
 
 | Peringkat | Expert Advisor | Build / Kategori | Net Profit (`0.01` Lot) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | Trades |
 | :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **#1** | **ReyFX-QianNuyou v3.30** | **`Build v7.85`** | **`+$7,390.20`** | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** | **`209.12`** | `3,864` |
+| **#1** | **ReyFX-QianNuyou v3.30** | **`Build v7.92`** | **`+$7,390.20`** | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** | **`209.12`** | `3,864` |
 | *(ref)* | *ReyFX-QianNuyou v3.30* | *Build v7.84* | *`+$7,350.36`* | *`84.25%`* | *`7.07`* | *`$42.53 (0.53%)`* | *`172.83`* | *`3,879`* |
-| **#2** | **ReyFX-Griffin8 v2.30** | **`Build v7.85`** | **`+$5,601.00`** | **`83.01%`** | **`6.32`** | **`$35.47 (2.72%)`** | **`157.91`** | `3,138` |
+| **#2** | **ReyFX-Javelin8 v1.00** *(Hybrid 4×M30 + 4×H1/H4)* | **`Build v7.92`** | **`+$6,286.12`** | **`85.47%`** | **`8.26`** | **`$43.50 (0.63%)`** | **`144.51`** | `2,939` |
+| **#3** | **ReyFX-Griffin8 v2.30** | **`Build v7.92`** | **`+$5,601.00`** | **`83.01%`** | **`6.32`** | **`$35.47 (2.72%)`** | **`157.91`** | `3,138` |
 | *(ref)* | *ReyFX-Griffin8 v2.30* | *Build v7.84* | *`+$5,444.01`* | *`83.27%`* | *`6.23`* | *`$31.70 (0.52%)`* | *`171.74`* | *`3,139`* |
 | *(ref)* | *ReyFX-Griffin8 v2.20* | *Build v7.82* | *`+$4,692.03`* | *`70.47%`* | *`3.67`* | *`$57.46 (3.46%)`* | *`81.66`* | *`2,902`* |
-| **#3** | **ReyFX-Delta2 v4.50** *(Dual XAU + 8-Eng BTC)* | **`Build v7.90`** | **`+$5,514.59`** | **`83.48%`** | **`4.82`** | **`$43.92 (2.91%)`** | **`125.56`** | `4,098` |
+| **#4** | **ReyFX-Delta2 v4.50** *(Dual XAU + 8-Eng BTC)* | **`Build v7.92`** | **`+$5,514.59`** | **`83.48%`** | **`4.82`** | **`$43.92 (2.91%)`** | **`125.56`** | `4,098` |
 | *(ref)* | *ReyFX-Delta2 v4.40 (Dual XAU + BTC)* | *Build v7.89* | *`+$5,129.83`* | *`82.92%`* | *`5.64`* | *`$36.84 (3.67%)`* | *`139.25`* | *`2,997`* |
-| **#4** | **ReyFX-Phantom5 v3.20** | **`Build v7.85`** | **`+$5,461.35`** | **`81.51%`** | **`6.02`** | **`$26.54 (0.42%)`** | **`205.78`** | `2,893` |
+| **#5** | **ReyFX-Phantom5 v3.20** | **`Build v7.92`** | **`+$5,461.35`** | **`81.51%`** | **`6.02`** | **`$26.54 (0.42%)`** | **`205.78`** | `2,893` |
 | *(ref)* | *ReyFX-Phantom5 v3.20* | *Build v7.84* | *`+$5,350.63`* | *`81.40%`* | *`5.75`* | *`$54.04 (4.42%)`* | *`99.01`* | *`2,904`* |
 | *(ref)* | *ReyFX-Phantom5 v3.10* | *Build v7.82* | *`+$3,261.33`* | *`69.99%`* | *`3.80`* | *`$43.58 (2.96%)`* | *`74.84`* | *`1,893`* |
 | *(komp)* | *EA Kompetitor Berbayar A (8-Engine)* | *Paid Competitor* | *`+$5,138.89`* | *`74.48%`* | *`5.22`* | *`$84.90 (4.94%)`* | *`60.53`* | *`2,233`* |
-| **#5** | **ReyFX-Satoshi8 v1.10** *(8-Eng 24/7 BTC-Only)* | **`Build v7.90`** | **`+$3,302.05`** | **`87.76%`** | **`2.91`** | **`$75.97 (5.58%)`** | **`43.47`** | `6,006` |
+| **#6** | **ReyFX-Satoshi8 v1.10** *(8-Eng 24/7 BTC-Only)* | **`Build v7.92`** | **`+$3,302.05`** | **`87.76%`** | **`2.91`** | **`$75.97 (5.58%)`** | **`43.47`** | `6,006` |
 | *(ref)* | *ReyFX-Delta2 v4.30 (XAU-Only)* | *Build v7.85* | *`+$4,707.24`* | *`81.31%`* | *`5.84`* | *`$19.86 (0.36%)`* | *`237.02`* | *`2,563`* |
 | *(ref)* | *ReyFX-Delta2 v4.30* | *Build v7.84* | *`+$4,643.46`* | *`81.07%`* | *`5.69`* | *`$20.56 (0.36%)`* | *`225.85`* | *`2,573`* |
 | *(ref)* | *ReyFX-Delta2 v4.20* | *Build v7.82* | *`+$3,071.87`* | *`69.82%`* | *`3.52`* | *`$46.65 (4.66%)`* | *`65.85`* | *`1,968`* |
@@ -56,8 +57,9 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
 ## 3. Validasi `BT-2` — `Model=4` Real Ticks Asli Broker Exness (`12.415.171` Real Ticks)
 **Parameter Uji Identik:** `2026.11.01 – 2026.12.13` (`42 Hari`), Fixed `0.01` Lot, Delay `250ms`, **100% Real Recorded Broker Spread & Tick Stream**.
 
-| Expert Advisor | Net Profit `v7.84` | **Net Profit `Build v7.85`** | Lonjakan | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| Expert Advisor | Net Profit `v7.84` | **Net Profit `Build v7.92`** | Highlight | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **ReyFX-Javelin8 v1.00** | *NEW* | **`+$437.93`** | **`#1 Real Ticks`** | **`87.23%`** | **`7.85`** | `$39.42 (3.57%)` *(BalDD `1.35%`)* | **`11.11`** |
 | **ReyFX-Griffin8 v2.30** | `+$296.19` | **`+$414.54`** | **`+40.0%`** | `79.22%` | **`6.40`** | `$28.89 (2.08%)` | **`14.35`** |
 | **ReyFX-QianNuyou v3.30** | `+$284.48` | **`+$400.27`** | **`+40.7%`** | **`82.32%`** | **`4.41`** | `$34.80 (3.33%)` | **`11.50`** |
 | **ReyFX-Delta2 v4.50** | `+$319.17` *(v7.89)* / `+$225.87` | **`+$344.79`** | **`+52.6%`** | **`84.11%`** | **`5.13`** | **`$14.18 (1.09%)`** | **`24.32`** |
@@ -70,9 +72,10 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
 
 ## 4. Ringkasan Skenario Ketahanan (`BT-3`, `BT-4` Uji Modal `$100 USD`, & `BT-5` 3,5 Bulan Terbaru)
 
-| Expert Advisor (`Build v7.85`) | `BT-3`: `1m-OHLC` 22 Bulan (`0.01` Lot) | `BT-4`: Uji Modal `$100 USD` (`0.01` Lot, `Random Delay`) | `BT-5`: `3.5 Bulan Terbaru` (`0.01` Lot, `250ms`) |
+| Expert Advisor (`Build v7.92`) | `BT-3`: `1m-OHLC` 22 Bulan (`0.01` Lot) | `BT-4`: Uji Modal `$100 USD` (`0.01` Lot, `Random Delay`) | `BT-5`: `3.5 Bulan Terbaru` (`0.01` Lot, `250ms`) |
 | :--- | :---: | :---: | :---: |
 | **ReyFX-QianNuyou v3.30** | **`+$6,175.91`** (`WR 84.64%`, `PF 6.20`) | **`+$878.38`** (`+878% ROI`, `WR 71.54%`) | **`+$1,502.94`** (`WR 85.55%`, `PF 6.94`) |
+| **ReyFX-Javelin8 v1.00** | **`+$5,234.18`** (`WR 85.78%`, `PF 7.26`) | **`+$953.63`** (`+954% ROI`, `PF 3.95`) | **`+$1,428.87`** (`WR 89.31%`, **`PF 11.03`**) |
 | **ReyFX-Griffin8 v2.30** | **`+$4,707.10`** (`WR 84.14%`, `PF 5.73`) | **`+$974.27`** (`+974% ROI`, `PF 4.51`) | **`+$1,450.11`** (`WR 85.43%`, **`PF 9.36`**) |
 | **ReyFX-Phantom5 v3.20** | **`+$4,469.48`** (`WR 81.84%`, `PF 5.25`) | **`+$676.33`** (`+676% ROI`, `EqDD 16.36%`) | **`+$1,165.00`** (`WR 83.18%`, `PF 6.16`) |
 | **ReyFX-Delta2 v4.50** | **`+$4,726.36`** (`WR 83.89%`, `PF 4.41`) | **`+$2,532.52`** (`+2,533% ROI`, `PF 7.35`, `EqDD 13.36%`) | **`+$1,202.74`** (`WR 84.09%`, `PF 6.04`) |
@@ -80,7 +83,7 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
 
 ---
 
-## 5. Galeri Grafik Resmi MT5 Strategy Tester (`Build v7.85`)
+## 5. Galeri Grafik Resmi MT5 Strategy Tester (`Build v7.92`)
 
 ### A. ReyFX-QianNuyou v3.30 (`+$7,390.20` • `WR 84.19%` • `EqDD 0.44%` • `RF 209.12`)
 <p align="center">
@@ -90,7 +93,15 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
   <img src="charts/QianNuyou_V33_M0-hst.png" alt="QianNuyou Distribution" width="405" />
 </p>
 
-### B. ReyFX-Griffin8 v2.30 (`+$5,601.00` M0 • `+$414.54` Real Ticks `PF 6.40` • `WR 83.01%`)
+### B. ReyFX-Javelin8 v1.00 (`+$6,286.12` M0 `PF 8.26` • `#1 Real Ticks +$437.93` `WR 87.23%` • `3.5m PF 11.03`)
+<p align="center">
+  <img src="charts/Javelin8_V10_M0.png" alt="Javelin8 v1.00 M0 Equity Curve" width="820" />
+  <br />
+  <img src="charts/Javelin8_V10_M0-mfemae.png" alt="Javelin8 MFE MAE" width="405" />
+  <img src="charts/Javelin8_V10_M0-hst.png" alt="Javelin8 Distribution" width="405" />
+</p>
+
+### C. ReyFX-Griffin8 v2.30 (`+$5,601.00` M0 • `+$414.54` Real Ticks `PF 6.40` • `WR 83.01%`)
 <p align="center">
   <img src="charts/Griffin8_V23_M0.png" alt="Griffin8 v2.30 M0 Equity Curve" width="820" />
   <br />
@@ -98,7 +109,7 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
   <img src="charts/Griffin8_V23_M0-hst.png" alt="Griffin8 Distribution" width="405" />
 </p>
 
-### C. ReyFX-Phantom5 v3.20 (`+$5,461.35` • `WR 81.51%` • `EqDD 0.42%` • `RF 205.78`)
+### D. ReyFX-Phantom5 v3.20 (`+$5,461.35` • `WR 81.51%` • `EqDD 0.42%` • `RF 205.78`)
 <p align="center">
   <img src="charts/Phantom5_V32_M0.png" alt="Phantom5 v3.20 M0 Equity Curve" width="820" />
   <br />
@@ -106,15 +117,15 @@ Pada **`Build v7.85`**, keempat EA Gold dilengkapi modul **`Auto-Detect Multi-Br
   <img src="charts/Phantom5_V32_M0-hst.png" alt="Phantom5 Distribution" width="405" />
 </p>
 
-### D. ReyFX-Delta2 v4.50 (`+$5,514.59` • `WR 82.92%` • `Weekend BTC WR 91.82%` • `XAU EqDD $19.86 / 0.36%`)
+### E. ReyFX-Delta2 v4.50 (`+$5,514.59` • `WR 83.48%` • `Weekend BTC WR 91.82%` • `XAU EqDD $19.86 / 0.36%`)
 <p align="center">
-  <img src="charts/Delta2_V45_M0.png" alt="Delta2 v4.40 M0 Equity Curve" width="820" />
+  <img src="charts/Delta2_V45_M0.png" alt="Delta2 v4.50 M0 Equity Curve" width="820" />
   <br />
   <img src="charts/Delta2_V45_M0-mfemae.png" alt="Delta2 MFE MAE" width="405" />
   <img src="charts/Delta2_V45_M0-hst.png" alt="Delta2 Distribution" width="405" />
 </p>
 
-### E. ReyFX-Satoshi8 v1.10 (`+$3,302.05` @ 0.01 / `+$3,735` @ 0.02 • `WR 90.49%–95.25%` • `PF up to 6.52`)
+### F. ReyFX-Satoshi8 v1.10 (`+$3,302.05` @ 0.01 • `WR 87.76%–90.19%` • `Real Ticks PF 4.65`)
 <p align="center">
   <img src="charts/Satoshi8_V11_M0.png" alt="Satoshi8 v1.00 M0 Equity Curve" width="820" />
   <br />

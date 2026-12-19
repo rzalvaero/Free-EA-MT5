@@ -1,0 +1,7 @@
+; ReyFX-Javelin8 v1.00 (Build v7.92) — Akun Standard ($1,000+) Fixed 0.01 Lot
+InpSizingMode=0
+InpFixedLot=0.01
+InpRiskPercent=2.50
+InpMaxDailyLossPct=25.0
+InpUseNewsFilter=true
+InpShowDashboard=true
