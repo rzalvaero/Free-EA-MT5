@@ -13,7 +13,7 @@
 
 <br />
 
-<img src="og-preview.png" alt="FREE EA MT5 Build v7.85 Preview" width="840" />
+<img src="og-preview.png" alt="FREE EA MT5 Build v7.93 Preview" width="840" />
 
 </div>
 
