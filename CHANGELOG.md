@@ -6,16 +6,16 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 > **Catatan:** Arsip file `.ex5` per rilis juga ditandai menggunakan **Git Tag** (`v7.83`, dst.) sehingga versi lama tidak pernah terhapus dari riwayat repositori.
 
 
-> **`Build v7.93` (21 Des 2026) — Botanical Rebrand:** ke-6 EA berganti nama ke tema Botanical / Floral dengan **HUD Deep Forest · Sage · Champagne Gold** dan banner bunga baru. **Logika trading, magic number, SL/TP, BEP, trailing & filter sesi TIDAK berubah** — uji paritas Strategy Tester `MT5_Akun5` (1–15 Okt 2026, Model 1) menghasilkan angka identik dengan `Build v7.92`. License Key & lisensi lama tetap berlaku (alias dua arah di server `mt5.web.id` dan di `ReyFXLicense.mqh`).
+> **`Build v7.93` (21 Des 2026) — Botanical Rebrand:** ke-6 EA berganti nama ke tema Botanical / Floral dengan **nama sub-engine HUD bertema bunga** dan banner baru (HUD Obsidian Bento tetap). **Logika trading, magic number, SL/TP, BEP, trailing & filter sesi TIDAK berubah** — uji paritas Strategy Tester `MT5_Akun5` (1–15 Okt 2026, Model 1) menghasilkan angka identik dengan `Build v7.92`. License Key & lisensi lama tetap berlaku (alias dua arah di server `mt5.web.id` dan di `ReyFXLicense.mqh`).
 >
 > | Nama Lama | Nama Baru | Magic (tetap) |
 > | :--- | :--- | :--- |
 > | `ReyFX-QianNuyou` | **`ReyFX-QueenLily`** | `990601..990608` |
-> | `ReyFX-Javelin8` | **`ReyFX-Jasmine8`** | `990801..990808` |
-> | `ReyFX-Griffin8` | **`ReyFX-Gardenia8`** | `990201..990208` |
-> | `ReyFX-Phantom5` | **`ReyFX-Peony5`** | `990101..990105` |
-> | `ReyFX-Delta2` | **`ReyFX-Dahlia2`** | `211201..211205` + `111201..111208` |
-> | `ReyFX-Satoshi8` | **`ReyFX-Saffron8`** | `778901..778908` |
+> | `ReyFX-Javelin8` | **`ReyFX-Jasmine8`** | `990801..990808` (engine Petal..Corolla) |
+> | `ReyFX-Griffin8` | **`ReyFX-Gardenia8`** | `990201..990208` (engine Sprout..Zenith) |
+> | `ReyFX-Phantom5` | **`ReyFX-Peony5`** | `990101..990105` (engine Mist..Aurora) |
+> | `ReyFX-Delta2` | **`ReyFX-Dahlia2`** | `211201..211205` + `111201..111208` (engine Root..Seed + BTC-8Core) |
+> | `ReyFX-Satoshi8` | **`ReyFX-Saffron8`** | `778901..778908` (engine Crocus..Harvest) |
 
 
 ---

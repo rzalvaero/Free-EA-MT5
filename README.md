@@ -59,7 +59,7 @@ Free-EA-MT5/
 
 ## 📦 Katalog Binary Resmi `Build v7.93` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.93`?** Peluncuran EA Inti Ke-6 **`ReyFX-Jasmine8 v1.00`** — arsitektur **8-Engine Tactical Hybrid Gold Suite** (`4×M30 SEEKER..FALCON` + `4×H1/H4 BALLISTA..SOVEREIGN`, Magic `990801..990808`) dengan *Stage-0 Positive BEP (`$0.45 -> +$0.18`)*, *Latency-Aware Rescue*, dan *Parallel Async 3-Tier Virtual Lock*, mencetak peringkat **#1 Real Ticks (`+$437.93`, `WR 87.23%`, `PF 7.85`)** serta **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Obsidian Bento Quant HUD v3.0** (`Embedded HD 24-bit Hero Artwork` di dalam `.ex5`).
+> **Apa yang Baru di `Build v7.93`?** Peluncuran EA Inti Ke-6 **`ReyFX-Jasmine8 v1.00`** — arsitektur **8-Engine Tactical Hybrid Gold Suite** (`4×M30 PETAL..DEW` + `4×H1/H4 POLLEN..COROLLA`, Magic `990801..990808`) dengan *Stage-0 Positive BEP (`$0.45 -> +$0.18`)*, *Latency-Aware Rescue*, dan *Parallel Async 3-Tier Virtual Lock*, mencetak peringkat **#1 Real Ticks (`+$437.93`, `WR 87.23%`, `PF 7.85`)** serta **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Obsidian Bento Quant HUD v3.0** (`Embedded HD 24-bit Hero Artwork` di dalam `.ex5`).
 
 <p align="center">
   <img src="hud-bento-v791.png" alt="Obsidian Bento Quant HUD v3.0 di MetaTrader 5" width="840" />
@@ -68,11 +68,11 @@ Free-EA-MT5/
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
 | [**ReyFX-QueenLily v3.30**](https://mt5.web.id/ea/queenlily) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QueenLily.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=queenlily) |
-| [**ReyFX-Jasmine8 v1.00**](https://mt5.web.id/ea/jasmine8) | `XAUUSD / GOLD` **H1** | 8-Engine Tactical Hybrid (`SEEKER..SOVEREIGN` • `4×M30 + 4×H1/H4`) + Stage-0 BEP + Latency Rescue | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Jasmine8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=jasmine8) |
-| [**ReyFX-Gardenia8 v2.30**](https://mt5.web.id/ea/gardenia8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Gardenia8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=gardenia8) |
-| [**ReyFX-Peony5 v3.20**](https://mt5.web.id/ea/peony5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Peony5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=peony5) |
-| [**ReyFX-Dahlia2 v4.50**](https://mt5.web.id/ea/dahlia2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + 8-Engine Weekend BTC (`WR 91.82%`, `PF 4.58`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Dahlia2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=dahlia2) |
-| [**ReyFX-Saffron8 v1.10**](https://mt5.web.id/ea/saffron8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-SATOSHI..M8-GENESIS`, `WR 87.76%–90.19%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Saffron8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=saffron8) |
+| [**ReyFX-Jasmine8 v1.00**](https://mt5.web.id/ea/jasmine8) | `XAUUSD / GOLD` **H1** | 8-Engine Tactical Hybrid (`PETAL..COROLLA` • `4×M30 + 4×H1/H4`) + Stage-0 BEP + Latency Rescue | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Jasmine8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=jasmine8) |
+| [**ReyFX-Gardenia8 v2.30**](https://mt5.web.id/ea/gardenia8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`SPROUT..ZENITH`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Gardenia8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=gardenia8) |
+| [**ReyFX-Peony5 v3.20**](https://mt5.web.id/ea/peony5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`MIST..AURORA`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Peony5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=peony5) |
+| [**ReyFX-Dahlia2 v4.50**](https://mt5.web.id/ea/dahlia2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`ROOT..SEED`) + 8-Engine Weekend BTC (`WR 91.82%`, `PF 4.58`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Dahlia2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=dahlia2) |
+| [**ReyFX-Saffron8 v1.10**](https://mt5.web.id/ea/saffron8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-CROCUS..M8-HARVEST`, `WR 87.76%–90.19%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Saffron8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=saffron8) |
 
 ---
 
@@ -83,12 +83,12 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis la
 ### 1. `BT-1`: Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`)
 | EA (`Build v7.93`) | Net Profit (ROI `0.01` Lot) | Highlight Rilis | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[ReyFX-QueenLily v3.30](https://mt5.web.id/ea/queenlily)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `31240241` |
-| **[ReyFX-Jasmine8 v1.00](https://mt5.web.id/ea/jasmine8)** | **`+$6,286.12`** (`+628.61%`) | **`NEW v7.92`** | **`85.47%`** | **`8.26`** | **`$43.50 (0.63%)`** | **`144.51`** | `E643732F` |
-| **[ReyFX-Gardenia8 v2.30](https://mt5.web.id/ea/gardenia8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `115AABC5` |
-| **[ReyFX-Dahlia2 v4.50](https://mt5.web.id/ea/dahlia2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `853A7EAD` |
-| **[ReyFX-Peony5 v3.20](https://mt5.web.id/ea/peony5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `41DEFAF6` |
-| **[ReyFX-Saffron8 v1.10](https://mt5.web.id/ea/saffron8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `CC09D36E` |
+| **[ReyFX-QueenLily v3.30](https://mt5.web.id/ea/queenlily)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `CC2E26A3` |
+| **[ReyFX-Jasmine8 v1.00](https://mt5.web.id/ea/jasmine8)** | **`+$6,286.12`** (`+628.61%`) | **`NEW v7.92`** | **`85.47%`** | **`8.26`** | **`$43.50 (0.63%)`** | **`144.51`** | `55AD277C` |
+| **[ReyFX-Gardenia8 v2.30](https://mt5.web.id/ea/gardenia8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `E6B8EB76` |
+| **[ReyFX-Dahlia2 v4.50](https://mt5.web.id/ea/dahlia2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `59F0BD42` |
+| **[ReyFX-Peony5 v3.20](https://mt5.web.id/ea/peony5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `57C1A391` |
+| **[ReyFX-Saffron8 v1.10](https://mt5.web.id/ea/saffron8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `76356DE3` |
 
 ### 2. `BT-2`: Real Ticks Asli Broker Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
 | EA (`Build v7.93`) | Net Profit (ROI) | Highlight | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
