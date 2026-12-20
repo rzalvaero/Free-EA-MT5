@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="FREE EA MT5 Logo" width="108" />
 
-# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.92`)
+# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.93`)
 
 **Free Institutional MetaTrader 5 Expert Advisors for Gold (`XAUUSD`) & Bitcoin (`BTCUSD`)**
 
@@ -31,20 +31,20 @@ Agar Anda tidak bingung mencari file, repositori ini disusun ke dalam **4 folder
 
 ```text
 Free-EA-MT5/
-├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.92 Terbaru)
-│   ├── ReyFX-QianNuyou.ex5         #   • Flagship #1: 8-Engine Multi-Horizon Gold H1 (v3.30)
-│   ├── ReyFX-Javelin8.ex5          #   • Flagship #2: 8-Engine Tactical Hybrid Gold H1 (v1.00)
-│   ├── ReyFX-Griffin8.ex5          #   • Flagship #3: 8-Engine Breakout Gold H1 (v2.30)
-│   ├── ReyFX-Phantom5.ex5          #   • Flagship #4: 5-Engine Precision Gold H1 (v3.20)
-│   ├── ReyFX-Delta2.ex5            #   • Flagship #5: 5-Engine Gold H1 + 8-Engine Weekend BTC (v4.50)
-│   ├── ReyFX-Satoshi8.ex5          #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v1.10)
+├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.93 Terbaru)
+│   ├── ReyFX-QueenLily.ex5         #   • Flagship #1: 8-Engine Multi-Horizon Gold H1 (v3.30)
+│   ├── ReyFX-Jasmine8.ex5          #   • Flagship #2: 8-Engine Tactical Hybrid Gold H1 (v1.00)
+│   ├── ReyFX-Gardenia8.ex5          #   • Flagship #3: 8-Engine Breakout Gold H1 (v2.30)
+│   ├── ReyFX-Peony5.ex5          #   • Flagship #4: 5-Engine Precision Gold H1 (v3.20)
+│   ├── ReyFX-Dahlia2.ex5            #   • Flagship #5: 5-Engine Gold H1 + 8-Engine Weekend BTC (v4.50)
+│   ├── ReyFX-Saffron8.ex5          #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v1.10)
 │   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85, build7.88, build7.89)
 │
 ├── ⚙️ presets/                     # OPSIONAL: PRESET (.set) BANTUAN (EA SUDAH PLUG & PLAY TANPA .SET!)
 │   ├── *_STANDARD_001.set          #   • Opsional pengunci Fixed Lot 0.01 (Non-Compounding)
 │   └── *_CENT_RISK2P5.set          #   • Opsional Dynamic Risk 2.50% + News Filter ON
 │
-├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.92)
+├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.93)
 │   ├── README.md                   #   • Perbandingan antar-versi & vs kompetitor
 │   ├── backtest_metrics_v792.json  #   • Data metrik lengkap 30 pengujian Strategy Tester (6 EA × 5 Skenario)
 │   └── charts/                     #   • Grafik PNG kurva ekuitas, MFE/MAE, & distribusi trade
@@ -57,9 +57,9 @@ Free-EA-MT5/
 
 ---
 
-## 📦 Katalog Binary Resmi `Build v7.92` (`.ex5`)
+## 📦 Katalog Binary Resmi `Build v7.93` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.92`?** Peluncuran EA Inti Ke-6 **`ReyFX-Javelin8 v1.00`** — arsitektur **8-Engine Tactical Hybrid Gold Suite** (`4×M30 SEEKER..FALCON` + `4×H1/H4 BALLISTA..SOVEREIGN`, Magic `990801..990808`) dengan *Stage-0 Positive BEP (`$0.45 -> +$0.18`)*, *Latency-Aware Rescue*, dan *Parallel Async 3-Tier Virtual Lock*, mencetak peringkat **#1 Real Ticks (`+$437.93`, `WR 87.23%`, `PF 7.85`)** serta **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Obsidian Bento Quant HUD v3.0** (`Embedded HD 24-bit Hero Artwork` di dalam `.ex5`).
+> **Apa yang Baru di `Build v7.93`?** Peluncuran EA Inti Ke-6 **`ReyFX-Jasmine8 v1.00`** — arsitektur **8-Engine Tactical Hybrid Gold Suite** (`4×M30 SEEKER..FALCON` + `4×H1/H4 BALLISTA..SOVEREIGN`, Magic `990801..990808`) dengan *Stage-0 Positive BEP (`$0.45 -> +$0.18`)*, *Latency-Aware Rescue*, dan *Parallel Async 3-Tier Virtual Lock*, mencetak peringkat **#1 Real Ticks (`+$437.93`, `WR 87.23%`, `PF 7.85`)** serta **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Obsidian Bento Quant HUD v3.0** (`Embedded HD 24-bit Hero Artwork` di dalam `.ex5`).
 
 <p align="center">
   <img src="hud-bento-v791.png" alt="Obsidian Bento Quant HUD v3.0 di MetaTrader 5" width="840" />
@@ -67,49 +67,49 @@ Free-EA-MT5/
 
 | Expert Advisor | Pair & Timeframe | Arsitektur Engine & Proteksi (Plug & Play Default Tanpa `.set`) | Download & Changelog |
 | :--- | :---: | :--- | :---: |
-| [**ReyFX-QianNuyou v3.30**](https://mt5.web.id/ea/qiannuyou) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QianNuyou.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=qiannuyou) |
-| [**ReyFX-Javelin8 v1.00**](https://mt5.web.id/ea/javelin8) | `XAUUSD / GOLD` **H1** | 8-Engine Tactical Hybrid (`SEEKER..SOVEREIGN` • `4×M30 + 4×H1/H4`) + Stage-0 BEP + Latency Rescue | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Javelin8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=javelin8) |
-| [**ReyFX-Griffin8 v2.30**](https://mt5.web.id/ea/griffin8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Griffin8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=griffin8) |
-| [**ReyFX-Phantom5 v3.20**](https://mt5.web.id/ea/phantom5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Phantom5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=phantom5) |
-| [**ReyFX-Delta2 v4.50**](https://mt5.web.id/ea/delta2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + 8-Engine Weekend BTC (`WR 91.82%`, `PF 4.58`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Delta2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=delta2) |
-| [**ReyFX-Satoshi8 v1.10**](https://mt5.web.id/ea/satoshi8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-SATOSHI..M8-GENESIS`, `WR 87.76%–90.19%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Satoshi8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=satoshi8) |
+| [**ReyFX-QueenLily v3.30**](https://mt5.web.id/ea/queenlily) | `XAUUSD / GOLD` **H1** | 8-Engine Multi-Horizon (`M1-Furnia..M8-Alya`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-QueenLily.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=queenlily) |
+| [**ReyFX-Jasmine8 v1.00**](https://mt5.web.id/ea/jasmine8) | `XAUUSD / GOLD` **H1** | 8-Engine Tactical Hybrid (`SEEKER..SOVEREIGN` • `4×M30 + 4×H1/H4`) + Stage-0 BEP + Latency Rescue | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Jasmine8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=jasmine8) |
+| [**ReyFX-Gardenia8 v2.30**](https://mt5.web.id/ea/gardenia8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`TALON..CROWN`) + Stage-0 BEP + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Gardenia8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=gardenia8) |
+| [**ReyFX-Peony5 v3.20**](https://mt5.web.id/ea/peony5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`WRAITH..MIRAGE`) + Loss-Zone Guard + Auto-Session | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Peony5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=peony5) |
+| [**ReyFX-Dahlia2 v4.50**](https://mt5.web.id/ea/dahlia2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`VECTOR..NEXUS`) + 8-Engine Weekend BTC (`WR 91.82%`, `PF 4.58`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Dahlia2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=dahlia2) |
+| [**ReyFX-Saffron8 v1.10**](https://mt5.web.id/ea/saffron8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-SATOSHI..M8-GENESIS`, `WR 87.76%–90.19%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Saffron8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=saffron8) |
 
 ---
 
-## 📊 Bukti Backtest Terbaru `Build v7.92` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
+## 📊 Bukti Backtest Terbaru `Build v7.93` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
 
 Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan perbandingan terhadap rilis lama (`v7.82`, `v7.84`, `v7.85`) maupun EA kompetitor dapat dilihat di **[`backtest/README.md`](backtest/README.md)** serta simulator interaktif **[mt5.web.id/backtest](https://mt5.web.id/backtest)**. Hasil pengujian historis bervariasi menurut spread, likuiditas, dan eksekusi tiap broker.
 
 ### 1. `BT-1`: Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`)
-| EA (`Build v7.92`) | Net Profit (ROI `0.01` Lot) | Highlight Rilis | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
+| EA (`Build v7.93`) | Net Profit (ROI `0.01` Lot) | Highlight Rilis | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **[ReyFX-QianNuyou v3.30](https://mt5.web.id/ea/qiannuyou)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `1297D656` |
-| **[ReyFX-Javelin8 v1.00](https://mt5.web.id/ea/javelin8)** | **`+$6,286.12`** (`+628.61%`) | **`NEW v7.92`** | **`85.47%`** | **`8.26`** | **`$43.50 (0.63%)`** | **`144.51`** | `DBB28CD1` |
-| **[ReyFX-Griffin8 v2.30](https://mt5.web.id/ea/griffin8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `E08605F7` |
-| **[ReyFX-Delta2 v4.50](https://mt5.web.id/ea/delta2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `A31C8C4E` |
-| **[ReyFX-Phantom5 v3.20](https://mt5.web.id/ea/phantom5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `7B8AA698` |
-| **[ReyFX-Satoshi8 v1.10](https://mt5.web.id/ea/satoshi8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `29ED254A` |
+| **[ReyFX-QueenLily v3.30](https://mt5.web.id/ea/queenlily)** | **`+$7,390.20`** (`+739.02%`) | `+$39.84` ↑ | **`84.19%`** | **`6.96`** | **`$35.34 (0.44%)`** ↓ | **`209.12`** ↑ | `31240241` |
+| **[ReyFX-Jasmine8 v1.00](https://mt5.web.id/ea/jasmine8)** | **`+$6,286.12`** (`+628.61%`) | **`NEW v7.92`** | **`85.47%`** | **`8.26`** | **`$43.50 (0.63%)`** | **`144.51`** | `E643732F` |
+| **[ReyFX-Gardenia8 v2.30](https://mt5.web.id/ea/gardenia8)** | **`+$5,601.00`** (`+560.10%`) | `+$156.99` ↑ | **`83.01%`** | **`6.32`** ↑ | `$35.47 (2.72%)` | `157.91` | `115AABC5` |
+| **[ReyFX-Dahlia2 v4.50](https://mt5.web.id/ea/dahlia2)** | **`+$5,514.59`** (`+551.46%`) | **`+$384.76` ↑** *(vs v4.40)* | **`83.48%`** ↑ | **`4.82`** | **`$43.92 (2.91%)`** ↓ *(XAU: `0.36%`)* | `125.56` *(XAU: `237.02`)* | `853A7EAD` |
+| **[ReyFX-Peony5 v3.20](https://mt5.web.id/ea/peony5)** | **`+$5,461.35`** (`+546.14%`) | `+$110.72` ↑ | **`81.51%`** ↑ | **`6.02`** ↑ | **`$26.54 (0.42%)`** ↓↓ | **`205.78`** ↑↑ | `41DEFAF6` |
+| **[ReyFX-Saffron8 v1.10](https://mt5.web.id/ea/saffron8)** | **`+$3,302.05`** (`+330.21%`) *(Stress $100: `+$906.87`)* | **`+117.0%` ↑** *(vs v1.00)* | **`87.76%`** *(M4: `90.19%`)* | **`2.91`** *(M4: `4.65`)* | **`$75.97 (5.58%)`** ↓↓ | **`43.47`** ↑↑ | `CC09D36E` |
 
 ### 2. `BT-2`: Real Ticks Asli Broker Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
-| EA (`Build v7.92`) | Net Profit (ROI) | Highlight | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| EA (`Build v7.93`) | Net Profit (ROI) | Highlight | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **ReyFX-Javelin8 v1.00** | **`+$437.93`** (`+43.79%`) | **`#1 Real Ticks (Sharpe 200.5)`** | **`87.23%`** | **`7.85`** | `$39.42 (3.57%)` *(BalDD `1.35%`)* | **`11.11`** |
-| **ReyFX-Griffin8 v2.30** | **`+$414.54`** (`+41.45%`) | **`+40.0%` ↑** | `79.22%` | **`6.40`** | `$28.89 (2.08%)` | **`14.35`** |
-| **ReyFX-QianNuyou v3.30** | **`+$400.27`** (`+40.03%`) | **`+40.7%` ↑** | **`82.32%`** | **`4.41`** | `$34.80 (3.33%)` | **`11.50`** |
-| **ReyFX-Delta2 v4.50** | **`+$344.79`** (`+34.48%`) | **`+52.6%` ↑** *(vs v7.84)* | **`84.11%`** | **`5.13`** | **`$14.18 (1.09%)`** ↓↓ | **`24.32`** ↑↑ |
-| **ReyFX-Phantom5 v3.20** | **`+$277.70`** (`+27.77%`) | **`+35.3%` ↑** | **`79.34%`** | `3.60` | `$23.19 (2.31%)` | **`11.97`** |
-| **ReyFX-Satoshi8 v1.10** *(BTC Real Ticks)* | **`+$204.96`** (`+20.50%`) | **`+149.5%` ↑ (`Sharpe 147.8`)** | **`90.19%`** ↑ | **`4.65`** ↑↑ | **`$27.44 (2.29%)`** | **`7.47`** ↑ |
+| **ReyFX-Jasmine8 v1.00** | **`+$437.93`** (`+43.79%`) | **`#1 Real Ticks (Sharpe 200.5)`** | **`87.23%`** | **`7.85`** | `$39.42 (3.57%)` *(BalDD `1.35%`)* | **`11.11`** |
+| **ReyFX-Gardenia8 v2.30** | **`+$414.54`** (`+41.45%`) | **`+40.0%` ↑** | `79.22%` | **`6.40`** | `$28.89 (2.08%)` | **`14.35`** |
+| **ReyFX-QueenLily v3.30** | **`+$400.27`** (`+40.03%`) | **`+40.7%` ↑** | **`82.32%`** | **`4.41`** | `$34.80 (3.33%)` | **`11.50`** |
+| **ReyFX-Dahlia2 v4.50** | **`+$344.79`** (`+34.48%`) | **`+52.6%` ↑** *(vs v7.84)* | **`84.11%`** | **`5.13`** | **`$14.18 (1.09%)`** ↓↓ | **`24.32`** ↑↑ |
+| **ReyFX-Peony5 v3.20** | **`+$277.70`** (`+27.77%`) | **`+35.3%` ↑** | **`79.34%`** | `3.60` | `$23.19 (2.31%)` | **`11.97`** |
+| **ReyFX-Saffron8 v1.10** *(BTC Real Ticks)* | **`+$204.96`** (`+20.50%`) | **`+149.5%` ↑ (`Sharpe 147.8`)** | **`90.19%`** ↑ | **`4.65`** ↑↑ | **`$27.44 (2.29%)`** | **`7.47`** ↑ |
 
-### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.92`)
+### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.93`)
 <p align="center">
-  <img src="backtest/charts/QianNuyou_V33_M0.png" alt="ReyFX-QianNuyou v3.30 Equity Curve" width="415" />
-  <img src="backtest/charts/Javelin8_V10_M0.png" alt="ReyFX-Javelin8 v1.00 Equity Curve" width="415" />
+  <img src="backtest/charts/QueenLily_V33_M0.png" alt="ReyFX-QueenLily v3.30 Equity Curve" width="415" />
+  <img src="backtest/charts/Jasmine8_V10_M0.png" alt="ReyFX-Jasmine8 v1.00 Equity Curve" width="415" />
   <br />
-  <img src="backtest/charts/Griffin8_V23_M0.png" alt="ReyFX-Griffin8 v2.30 Equity Curve" width="415" />
-  <img src="backtest/charts/Phantom5_V32_M0.png" alt="ReyFX-Phantom5 v3.20 Equity Curve" width="415" />
+  <img src="backtest/charts/Gardenia8_V23_M0.png" alt="ReyFX-Gardenia8 v2.30 Equity Curve" width="415" />
+  <img src="backtest/charts/Peony5_V32_M0.png" alt="ReyFX-Peony5 v3.20 Equity Curve" width="415" />
   <br />
-  <img src="backtest/charts/Delta2_V45_M0.png" alt="ReyFX-Delta2 v4.50 Equity Curve" width="415" />
-  <img src="backtest/charts/Satoshi8_V11_M0.png" alt="ReyFX-Satoshi8 v1.10 Equity Curve" width="415" />
+  <img src="backtest/charts/Dahlia2_V45_M0.png" alt="ReyFX-Dahlia2 v4.50 Equity Curve" width="415" />
+  <img src="backtest/charts/Saffron8_V11_M0.png" alt="ReyFX-Saffron8 v1.10 Equity Curve" width="415" />
 </p>
 
 ---

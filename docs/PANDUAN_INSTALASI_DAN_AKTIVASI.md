@@ -1,21 +1,21 @@
-# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.92`)
+# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.93`)
 
 Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalankan Expert Advisor **FREE EA MT5 (`mt5.web.id` by ReyFX)** di **Akun Standard maupun Akun Cent** dalam waktu kurang dari 3 menit.
 
 ---
 
 ## 1. Pahami Struktur Folder Repositori Ini
-- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.92` — **6 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
+- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.93` — **6 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
 - **[`presets/`](../presets/)** → *(Opsional)* Preset bantuan `.set` jika ingin mengunci `Fixed Lot 0.01` statis atau mengaktifkan `News Filter` dalam 1 klik.
 - **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester 5-skenario resmi (`156M+` ticks Gold & `178M+` ticks Bitcoin).
-- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.92`.
+- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.93`.
 
 ---
 
 ## 2. Langkah Pemasangan di MetaTrader 5 (PC / Laptop / VPS)
 
 ### Langkah A — Masukkan File `.ex5` ke MT5
-1. Unduh EA pilihan Anda dari folder **[`ea/`](../ea/)** (`ReyFX-QianNuyou.ex5`, `ReyFX-Javelin8.ex5`, `ReyFX-Griffin8.ex5`, `ReyFX-Phantom5.ex5`, `ReyFX-Delta2.ex5`, atau `ReyFX-Satoshi8.ex5`).
+1. Unduh EA pilihan Anda dari folder **[`ea/`](../ea/)** (`ReyFX-QueenLily.ex5`, `ReyFX-Jasmine8.ex5`, `ReyFX-Gardenia8.ex5`, `ReyFX-Peony5.ex5`, `ReyFX-Dahlia2.ex5`, atau `ReyFX-Saffron8.ex5`).
 2. Buka aplikasi **MetaTrader 5** → klik menu **File** (pojok kiri atas) → klik **Open Data Folder**.
 3. Masuk ke folder **`MQL5`** → **`Experts`**, lalu tempel (*Paste*) file `.ex5` di sana.
 4. Kembali ke MT5, buka panel **Navigator (`Ctrl+N`)**, klik kanan pada **Expert Advisors** → pilih **Refresh**.
@@ -40,6 +40,6 @@ Untuk **Akun Real (Akun Standard maupun Akun Cent mulai `$100 USD`)**:
 5. Klik **OK**. *(Verifikasi lisensi hanya berjalan **1 kali** saat `OnInit()`, sehingga beban CPU saat trading `OnTick()` adalah **`0ms`**).*
 
 ### Langkah C — Tarik EA ke Chart `H1`
-1. Buka chart Emas (`XAUUSD`, `XAUUSD.c`, `XAUUSDm`, `XAUUSD.s`, `GOLD`) atau Bitcoin (`BTCUSD`, `BTCUSDm`, `BTCUSD.s`, `BTCUSDT` untuk `ReyFX-Satoshi8`) — EA dilengkapi **Auto-Detect Symbol, Digit (`2`/`3`/`4`), Mata Uang (`USD`/`USC`/`IDC`), & Virtual GTC Expiry**.
+1. Buka chart Emas (`XAUUSD`, `XAUUSD.c`, `XAUUSDm`, `XAUUSD.s`, `GOLD`) atau Bitcoin (`BTCUSD`, `BTCUSDm`, `BTCUSD.s`, `BTCUSDT` untuk `ReyFX-Saffron8`) — EA dilengkapi **Auto-Detect Symbol, Digit (`2`/`3`/`4`), Mata Uang (`USD`/`USC`/`IDC`), & Virtual GTC Expiry**.
 2. **Wajib ubah Timeframe chart ke `H1` (1 Hour)**. **Tidak perlu load file `.set`** karena pengaturan default (`Dynamic Risk 2.50%`) sudah otomatis membuka `0.01 lot` pada Akun Standard `$100 USD` maupun menyesuaikan lot otomatis pada Akun Cent `$100`.
 3. Pastikan tombol **Algo Trading** berwarna **Hijau**, tarik EA ke chart `H1`, dan klik **OK** — panel **Obsidian Bento Quant HUD v3.0** akan langsung tampil lengkap dengan status per-engine real-time!
