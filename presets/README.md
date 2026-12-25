@@ -1,7 +1,7 @@
-# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.94`
+# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.95`
 
 > ✅ **PENTING — TIDAK WAJIB DOWNLOAD `.SET`!**
-> Seluruh 7 EA pada **Build `v7.94`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
+> Seluruh 7 EA pada **Build `v7.95`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
 > - Parameter strategi internal sudah dikunci pada konfigurasi baseline rilisnya.
 > - Pada ke-5 EA Gold (`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`, `Dahlia2`), mode default **`Dynamic Risk 2.50%`** menyesuaikan ukuran lot terhadap ekuitas pada **Akun Standard** maupun **Akun Cent** (dengan fallback konservatif `0.02 lot`).
 > - Pada **`ReyFX-Orchid8 v1.20`**, mode default adalah **`Dynamic Risk 1.00%` per engine** (hingga 8 posisi bisa terbuka bersamaan).

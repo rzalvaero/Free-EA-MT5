@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://robot.mt5.web.id/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://robot.mt5.web.id/og-preview.png</image:loc>
-      <image:title>FREE EA MT5 Open Binary Release Hub (Build v7.94)</image:title>
+      <image:title>FREE EA MT5 Open Binary Release Hub (Build v7.95)</image:title>
     </image:image>
   </url>
 </urlset>

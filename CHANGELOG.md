@@ -6,9 +6,30 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 > **Catatan:** Arsip file `.ex5` per rilis juga ditandai menggunakan **Git Tag** (`v7.83`, dst.) sehingga versi lama tidak pernah terhapus dari riwayat repositori.
 
 
+> **`Build v7.95` (26 Des 2026) — 5 EA Emas Naik Versi & Semua Angka Backtest Diukur Ulang:**
+>
+> - 📈 **`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`, `Dahlia2`** (bagian emas): pengunci profit disetel ulang, dan EA berhenti memasang order baru saat emas hampir tidak bergerak. Panel menampilkan `CALM MARKET` selama jeda ini.
+> - 🔁 Perintah ke broker diantrekan: satu perintah per posisi dalam satu waktu, supaya tidak saling mendahului saat koneksi lambat.
+> - 🏷️ `Jasmine8`, `Gardenia8`, `Peony5`, `Dahlia2`: nama engine di panel chart sekarang sama dengan nama di web (sebelumnya masih nama lama).
+> - 🧪 Syarat rilis: profit **dan** win rate harus di atas versi sebelumnya di lima tahap uji (`BT-1` s/d `BT-5`). Lot `0.01`, modal `$1,000`; `BT-4` memakai modal `$100` dan jeda eksekusi acak, jadi nilainya rata-rata beberapa kali uji.
+>
+> | EA | Versi | 22 bulan | Win rate | Real ticks 42 hari | Win rate | Tahun 2024 |
+> | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+> | **`QueenLily`** | `v3.30` → **`v3.40`** | `+$5,891.93` → **`+$6,227.52`** | `84.13%` → **`88.22%`** | `+$364.37` → **`+$368.82`** | `85.37%` → **`87.11%`** | `+$8.02` |
+> | **`Jasmine8`** | `v1.00` → **`v1.10`** | `+$5,036.70` → **`+$5,321.13`** | `84.95%` → **`87.55%`** | `+$364.80` → **`+$406.92`** | `86.70%` → **`87.61%`** | `-$13.02` |
+> | **`Gardenia8`** | `v2.30` → **`v2.40`** | `+$4,490.26` → **`+$4,683.35`** | `83.11%` → **`85.92%`** | `+$336.45` → **`+$359.88`** | `78.92%` → **`83.24%`** | `-$29.10` |
+> | **`Peony5`** | `v3.20` → **`v3.30`** | `+$4,416.15` → **`+$4,526.98`** | `81.98%` → **`85.47%`** | `+$227.14` → **`+$236.67`** | `80.48%` → **`81.43%`** | `+$30.48` |
+> | **`Dahlia2`** | `v4.50` → **`v4.60`** | `+$3,752.23` → **`+$4,710.23`** | `81.46%` → **`86.14%`** | `+$241.13` → **`+$304.61`** | `84.71%` → **`85.44%`** | `-$93.69` |
+>
+> - 🔎 **Angka lama dikoreksi:** angka backtest yang dulu tertulis berasal dari versi uji yang lebih lama. Sekarang semua angka diukur ulang dari file `.ex5` yang benar-benar dibagikan. Angka `Saffron8` tetap sama setelah diukur ulang.
+> - ✅ Level entry, SL/TP, lot, magic number, input `F7`, dan lisensi tidak berubah. `Orchid8` dan `Saffron8` tidak berubah.
+> - ⚠️ **Unduh ulang `.ex5` lalu pasang ulang EA di chart.** Binary `Build v7.94` tersimpan di [`ea/archive/`](ea/archive/). Hasil backtest bukan jaminan hasil di akun asli.
+
+---
+
 > **`Build v7.94` (25 Des 2026) — EA Emas Baru `ReyFX-Orchid8 v1.20` & Perbaikan Batas Rugi Harian:**
 >
-> - 🆕 **`ReyFX-Orchid8 v1.20`** (Magic `990901..990908`): 8-Engine Early-Entry Gold H1. Order dipasang `0.03–0.065%` sebelum level breakout, tidak ada order baru saat ATR H1 emas di bawah `$7`, SL `$1.50–$3.50`, TP `$12`, risiko bawaan `1%` per engine. Backtest `0.01` lot: 22 bulan `+$4,809.34` (`WR 87.51%`, `PF 7.98`), real ticks 42 hari `+$424.90` (`WR 92.99%`), real ticks 2025 `+$467.39`. **Kelemahan:** real ticks 2024 `-$29.15`. Coba di akun demo dulu.
+> - 🆕 **`ReyFX-Orchid8 v1.20`** (Magic `990901..990908`): 8-Engine Early-Entry Gold H1. Order dipasang sedikit sebelum level breakout, tidak ada order baru saat emas hampir tidak bergerak, SL dan TP di setiap posisi, risiko bawaan `1%` per engine. Backtest `0.01` lot: 22 bulan `+$4,809.34` (`WR 87.51%`, `PF 7.98`), real ticks 42 hari `+$424.90` (`WR 92.99%`), real ticks 2025 `+$467.39`. **Kelemahan:** real ticks 2024 `-$29.15`. Coba di akun demo dulu.
 > - 🛠️ **`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`:** modal yang sesaat terbaca `0` (misalnya koneksi putus) dan penarikan dana `≥25%` tidak lagi dianggap rugi harian. Dulu kejadian ini bisa menutup semua posisi dan menghentikan EA seharian. `Jasmine8` juga melanjutkan batas rugi hari itu setelah dimuat ulang.
 > - 🛠️ **`Dahlia2`, `Saffron8`:** order pending tidak lagi terhapus dan rugi hari itu tetap terhitung bila EA menyala sebelum MT5 terhubung.
 > - ✅ Strategi, SL/TP, lot, magic number, dan nomor versi 6 EA tersebut **tidak berubah**: 17 backtest pembanding menghasilkan angka yang sama persis dengan `Build v7.93`.
@@ -30,16 +51,16 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.94`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.95`)
 
-| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.94`) | Status |
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.95`) | Status |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-QueenLily** | `v3.30` | [`ea/ReyFX-QueenLily.ex5`](ea/ReyFX-QueenLily.ex5) (`87F6ECBC`) | ✅ Aktif |
-| **ReyFX-Orchid8** | `v1.20` | [`ea/ReyFX-Orchid8.ex5`](ea/ReyFX-Orchid8.ex5) (`99EDF376`) | 🆕 Aktif |
-| **ReyFX-Jasmine8** | `v1.00` | [`ea/ReyFX-Jasmine8.ex5`](ea/ReyFX-Jasmine8.ex5) (`266D33D6`) | ✅ Aktif |
-| **ReyFX-Gardenia8** | `v2.30` | [`ea/ReyFX-Gardenia8.ex5`](ea/ReyFX-Gardenia8.ex5) (`3B4AA73D`) | ✅ Aktif |
-| **ReyFX-Peony5** | `v3.20` | [`ea/ReyFX-Peony5.ex5`](ea/ReyFX-Peony5.ex5) (`527560A1`) | ✅ Aktif |
-| **ReyFX-Dahlia2** | `v4.50` | [`ea/ReyFX-Dahlia2.ex5`](ea/ReyFX-Dahlia2.ex5) (`A3594ADF`) | ✅ Aktif |
+| **ReyFX-QueenLily** | `v3.40` | [`ea/ReyFX-QueenLily.ex5`](ea/ReyFX-QueenLily.ex5) (`74A1D8D8`) | 📈 Naik versi |
+| **ReyFX-Orchid8** | `v1.20` | [`ea/ReyFX-Orchid8.ex5`](ea/ReyFX-Orchid8.ex5) (`99EDF376`) | ✅ Aktif |
+| **ReyFX-Jasmine8** | `v1.10` | [`ea/ReyFX-Jasmine8.ex5`](ea/ReyFX-Jasmine8.ex5) (`BEE73CE0`) | 📈 Naik versi |
+| **ReyFX-Gardenia8** | `v2.40` | [`ea/ReyFX-Gardenia8.ex5`](ea/ReyFX-Gardenia8.ex5) (`01DC52B4`) | 📈 Naik versi |
+| **ReyFX-Peony5** | `v3.30` | [`ea/ReyFX-Peony5.ex5`](ea/ReyFX-Peony5.ex5) (`B2173C50`) | 📈 Naik versi |
+| **ReyFX-Dahlia2** | `v4.60` | [`ea/ReyFX-Dahlia2.ex5`](ea/ReyFX-Dahlia2.ex5) (`BD8FB74C`) | 📈 Naik versi |
 | **ReyFX-Saffron8** | `v1.10` | [`ea/ReyFX-Saffron8.ex5`](ea/ReyFX-Saffron8.ex5) (`4738279A`) | ✅ Aktif |
 
 ---
