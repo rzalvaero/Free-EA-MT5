@@ -2,7 +2,7 @@
 
 <img src="logo.png" alt="FREE EA MT5 Logo" width="108" />
 
-# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.95`)
+# FREE EA MT5 — `mt5.web.id` by ReyFX (`Build v7.96`)
 
 **Free Institutional MetaTrader 5 Expert Advisors for Gold (`XAUUSD`) & Bitcoin (`BTCUSD`)**
 
@@ -13,7 +13,7 @@
 
 <br />
 
-<img src="og-preview.png" alt="FREE EA MT5 Build v7.95 Preview" width="840" />
+<img src="og-preview.png" alt="FREE EA MT5 Build v7.96 Preview" width="840" />
 
 </div>
 
@@ -31,36 +31,36 @@ Agar Anda tidak bingung mencari file, repositori ini disusun ke dalam **4 folder
 
 ```text
 Free-EA-MT5/
-├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.95 Terbaru)
+├── 📦 ea/                          # UNDUH FILE ROBOT (.ex5) DI SINI (Build v7.96 Terbaru)
 │   ├── ReyFX-QueenLily.ex5         #   • Flagship #1: 8-Engine Multi-Horizon Gold H1 (v3.30)
 │   ├── ReyFX-Orchid8.ex5           #   • 8-Engine Early-Entry Gold H1 (v1.20)
 │   ├── ReyFX-Jasmine8.ex5          #   • Flagship #2: 8-Engine Tactical Hybrid Gold H1 (v1.00)
 │   ├── ReyFX-Gardenia8.ex5          #   • Flagship #3: 8-Engine Breakout Gold H1 (v2.30)
 │   ├── ReyFX-Peony5.ex5          #   • Flagship #4: 5-Engine Precision Gold H1 (v3.20)
 │   ├── ReyFX-Dahlia2.ex5            #   • Flagship #5: 5-Engine Gold H1 + 8-Engine Weekend BTC (v4.50)
-│   ├── ReyFX-Saffron8.ex5          #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v1.10)
-│   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85, build7.88, build7.89, build7.93, build7.94)
+│   ├── ReyFX-Saffron8.ex5          #   • Crypto 24/7: 8-Engine Multi-Macro Bitcoin H1 (v1.20)
+│   └── archive/                    #   • Arsip transparan versi lama (build7.83, build7.84, build7.85, build7.88, build7.89, build7.93, build7.94, build7.95)
 │
 ├── ⚙️ presets/                     # OPSIONAL: PRESET (.set) BANTUAN (EA SUDAH PLUG & PLAY TANPA .SET!)
 │   ├── *_STANDARD_001.set          #   • Opsional pengunci Fixed Lot 0.01 (Non-Compounding)
 │   └── *_CENT_RISK2P5.set          #   • Opsional Dynamic Risk 2.50% + News Filter ON
 │
-├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.95)
+├── 📊 backtest/                    # BUKTI GRAFIK & LAPORAN 5-SKENARIO STRATEGY TESTER (Build v7.96)
 │   ├── README.md                   #   • Perbandingan antar-versi & vs kompetitor
-│   ├── backtest_metrics_v795.json  #   • Data metrik Strategy Tester 7 EA (BT-1 & Real Ticks)
+│   ├── backtest_metrics_v796.json  #   • Data metrik Strategy Tester 7 EA (BT-1 & Real Ticks)
 │   └── charts/                     #   • Grafik PNG kurva ekuitas, MFE/MAE, & distribusi trade
 │
 ├── 📖 docs/                        # PANDUAN PEMASANGAN & AKTIVASI PEMULA (3 MENIT)
 │   └── PANDUAN_INSTALASI_DAN_AKTIVASI.md
 │
-└── 📜 CHANGELOG.md                 # RIWAYAT LENGKAP PEMBARUAN DARI VERSI AWAL HINGGA v7.95
+└── 📜 CHANGELOG.md                 # RIWAYAT LENGKAP PEMBARUAN DARI VERSI AWAL HINGGA v7.96
 ```
 
 ---
 
-## 📦 Katalog Binary Resmi `Build v7.95` (`.ex5`)
+## 📦 Katalog Binary Resmi `Build v7.96` (`.ex5`)
 
-> **Apa yang Baru di `Build v7.95`?** Lima EA emas naik versi: **`QueenLily v3.40`**, **`Jasmine8 v1.10`**, **`Gardenia8 v2.40`**, **`Peony5 v3.30`**, dan **`Dahlia2 v4.60`**. Pengunci profit disetel ulang, dan EA berhenti memasang order baru saat pasar emas terlalu sepi. Kelimanya mengungguli versi sebelumnya di lima tahap uji resmi, baik profit maupun win rate. Semua angka backtest di halaman ini juga **diukur ulang dari file `.ex5` yang sekarang dibagikan**, jadi beberapa angka lebih rendah dari yang dulu tertulis. Unduh ulang `.ex5` lalu pasang ulang EA di chart.
+> **Apa yang Baru di `Build v7.96`?** **`Saffron8 v1.20`** (Bitcoin 24/7) mendapat pengunci profit baru dan mengungguli v1.10 di lima tahap uji resmi: 22 bulan `+$3,528.00` (`WR 90.18%`), real ticks 42 hari `+$239.03` (`WR 90.26%`). Sebelumnya di `Build v7.95`, lima EA emas naik versi: **`QueenLily v3.40`**, **`Jasmine8 v1.10`**, **`Gardenia8 v2.40`**, **`Peony5 v3.30`**, dan **`Dahlia2 v4.60`**. Pengunci profit disetel ulang, dan EA berhenti memasang order baru saat pasar emas terlalu sepi. Kelimanya mengungguli versi sebelumnya di lima tahap uji resmi, baik profit maupun win rate. Semua angka backtest di halaman ini juga **diukur ulang dari file `.ex5` yang sekarang dibagikan**, jadi beberapa angka lebih rendah dari yang dulu tertulis. Unduh ulang `.ex5` lalu pasang ulang EA di chart.
 
 <p align="center">
   <img src="hud-bento-v791.png" alt="Obsidian Bento Quant HUD v3.0 di MetaTrader 5" width="840" />
@@ -74,16 +74,16 @@ Free-EA-MT5/
 | [**ReyFX-Gardenia8 v2.40**](https://mt5.web.id/ea/gardenia8) | `XAUUSD / GOLD` **H1** | 8-Engine Breakout (`SPROUT..ZENITH`) + pengunci profit bertahap + jeda pasar sepi | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Gardenia8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=gardenia8) |
 | [**ReyFX-Peony5 v3.30**](https://mt5.web.id/ea/peony5) | `XAUUSD / GOLD` **H1** | 5-Engine Precision (`MIST..AURORA`) + pengunci profit bertahap + jeda pasar sepi | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Peony5.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=peony5) |
 | [**ReyFX-Dahlia2 v4.60**](https://mt5.web.id/ea/dahlia2) | `XAUUSD` **H1** + `BTC` | 5-Engine Gold (`ROOT..SEED`) + 8-Engine Weekend BTC + jeda pasar sepi (emas) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Dahlia2.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=dahlia2) |
-| [**ReyFX-Saffron8 v1.10**](https://mt5.web.id/ea/saffron8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-CROCUS..M8-HARVEST`, `WR 87.76%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Saffron8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=saffron8) |
+| [**ReyFX-Saffron8 v1.20**](https://mt5.web.id/ea/saffron8) | `BTCUSD` **H1** (24/7) | 8-Engine 24/7 Multi-Macro Bitcoin (`M1-CROCUS..M8-HARVEST`, `WR 90.18%`) | [`.ex5`](https://github.com/rzalvaero/Free-EA-MT5/raw/main/ea/ReyFX-Saffron8.ex5) · [`Changelog`](https://mt5.web.id/changelog?ea=saffron8) |
 
 ---
 
-## 📊 Bukti Backtest Terbaru `Build v7.95` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
+## 📊 Bukti Backtest Terbaru `Build v7.96` (`156M+` Ticks Gold & `178M+` Ticks Bitcoin)
 
 Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan uji tahun 2024–2025 dapat dilihat di **[`backtest/README.md`](backtest/README.md)** serta simulator interaktif **[mt5.web.id/backtest](https://mt5.web.id/backtest)**. Hasil pengujian historis bervariasi menurut spread, likuiditas, dan eksekusi tiap broker.
 
 ### 1. `BT-1`: Out-of-Sample 22 Bulan (`2025.01.01 – 2026.10.31`, `Model=0` Every Tick, Deposit `$1,000`, Fixed `0.01` Lot, Delay `250ms`)
-| EA (`Build v7.95`) | Net Profit (ROI `0.01` Lot) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
+| EA (`Build v7.96`) | Net Profit (ROI `0.01` Lot) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor | SHA256 |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **[ReyFX-QueenLily v3.40](https://mt5.web.id/ea/queenlily)** | **`+$6,227.52`** (`+622.8%`) | **`88.22%`** | `9.82` | `$40.06 (1.02%)` | `155.45` | `74A1D8D8` |
 | **[ReyFX-Jasmine8 v1.10](https://mt5.web.id/ea/jasmine8)** | **`+$5,321.13`** (`+532.1%`) | **`87.55%`** | `10.50` | `$44.80 (2.86%)` | `118.78` | `BEE73CE0` |
@@ -91,20 +91,20 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan uji tahun 2024–2025 dapat di
 | **[ReyFX-Dahlia2 v4.60](https://mt5.web.id/ea/dahlia2)** | **`+$4,710.23`** (`+471.0%`) | **`86.14%`** | `5.52` | `$49.32 (3.36%)` | `95.50` | `BD8FB74C` |
 | **[ReyFX-Gardenia8 v2.40](https://mt5.web.id/ea/gardenia8)** | **`+$4,683.35`** (`+468.3%`) | **`85.92%`** | `8.28` | `$28.63 (2.18%)` | `163.58` | `01DC52B4` |
 | **[ReyFX-Peony5 v3.30](https://mt5.web.id/ea/peony5)** | **`+$4,526.98`** (`+452.7%`) | **`85.47%`** | `7.89` | `$26.95 (1.81%)` | `167.98` | `B2173C50` |
-| **[ReyFX-Saffron8 v1.10](https://mt5.web.id/ea/saffron8)** | **`+$3,301.88`** (`+330.2%`) | **`87.76%`** | `2.91` | `$75.97 (5.58%)` | `43.46` | `4738279A` |
+| **[ReyFX-Saffron8 v1.20](https://mt5.web.id/ea/saffron8)** | **`+$3,528.00`** (`+352.8%`) | **`90.18%`** | `3.49` | `$66.16 (3.47%)` | `53.33` | `AFD03183` |
 
 ### 2. `BT-2`: Real Ticks Asli Broker Exness — 42 Hari (`2026.11.01 – 2026.12.13`, `Model=4`)
-| EA (`Build v7.95`) | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
+| EA (`Build v7.96`) | Net Profit (ROI) | Win Rate | Profit Factor | Max Equity DD | Recovery Factor |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **ReyFX-Orchid8 v1.20** | **`+$424.90`** (`+42.5%`) | **`92.99%`** | `13.21` | `$23.71 (1.70%)` | `17.92` |
 | **ReyFX-Jasmine8 v1.10** | **`+$406.92`** (`+40.7%`) | **`87.61%`** | `9.26` | `$29.60 (2.70%)` | `13.75` |
 | **ReyFX-QueenLily v3.40** | **`+$368.82`** (`+36.9%`) | **`87.11%`** | `7.13` | `$15.78 (1.39%)` | `23.37` |
 | **ReyFX-Gardenia8 v2.40** | **`+$359.88`** (`+36.0%`) | **`83.24%`** | `6.87` | `$22.84 (1.82%)` | `15.76` |
 | **ReyFX-Dahlia2 v4.60** | **`+$304.61`** (`+30.5%`) | **`85.44%`** | `5.53` | `$14.62 (1.18%)` | `20.84` |
+| **ReyFX-Saffron8 v1.20** | **`+$239.03`** (`+23.9%`) | **`90.26%`** | `5.17` | `$27.48 (2.23%)` | `8.70` |
 | **ReyFX-Peony5 v3.30** | **`+$236.67`** (`+23.7%`) | **`81.43%`** | `4.10` | `$13.83 (1.19%)` | `17.11` |
-| **ReyFX-Saffron8 v1.10** | **`+$204.29`** (`+20.4%`) | **`89.92%`** | `4.55` | `$28.77 (2.40%)` | `7.10` |
 
-### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.95`)
+### 3. Kurva Ekuitas 22 Bulan (`Model=0` Every Tick — `Build v7.96`)
 <p align="center">
   <img src="backtest/charts/QueenLily_V34_M0.png" alt="ReyFX-QueenLily v3.40 Equity Curve" width="415" />
   <img src="backtest/charts/Jasmine8_V11_M0.png" alt="ReyFX-Jasmine8 v1.10 Equity Curve" width="415" />
@@ -113,7 +113,7 @@ Detail lengkap 5 skenario (`BT-1` s/d `BT-5`) dan uji tahun 2024–2025 dapat di
   <img src="backtest/charts/Peony5_V33_M0.png" alt="ReyFX-Peony5 v3.30 Equity Curve" width="415" />
   <br />
   <img src="backtest/charts/Dahlia2_V46_M0.png" alt="ReyFX-Dahlia2 v4.60 Equity Curve" width="415" />
-  <img src="backtest/charts/Saffron8_V11R_M0.png" alt="ReyFX-Saffron8 v1.10 Equity Curve" width="415" />
+  <img src="backtest/charts/Saffron8_V12_M0.png" alt="ReyFX-Saffron8 v1.20 Equity Curve" width="415" />
   <br />
   <img src="backtest/charts/Orchid8_V12_M0.png" alt="ReyFX-Orchid8 v1.20 Equity Curve" width="415" />
 </p>

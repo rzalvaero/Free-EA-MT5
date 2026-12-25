@@ -1,4 +1,4 @@
-; ReyFX-Saffron8 v1.10 (Build v7.90) — Akun Cent / Dynamic Risk 2.5% Cluster-Normalized (Fallback 0.02 Lot)
+; ReyFX-Saffron8 v1.20 (Build v7.96) — Akun Cent / Dynamic Risk 2.5% Cluster-Normalized (Fallback 0.02 Lot)
 InpSizingMode=1
 InpFixedLot=0.02
 InpRiskPercent=2.50

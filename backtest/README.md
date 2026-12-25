@@ -1,4 +1,4 @@
-# 📊 Laporan Backtest — FREE EA MT5 (`Build v7.95`)
+# 📊 Laporan Backtest — FREE EA MT5 (`Build v7.96`)
 
 Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang sekarang dibagikan** di folder [`ea/`](../ea/). Pengujian memakai MetaTrader 5 Strategy Tester dengan data Exness (`XAUUSDm` dan `BTCUSDm`, chart `H1`, leverage `1:3000`).
 
@@ -22,7 +22,7 @@ Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang
 | **Gardenia8 v2.40** | `+$4,683.35` • WR `85.9%` | `+$359.88` • WR `83.2%` | `+$4,851.72` • WR `86.4%` | `+$850` • WR `75.5%` | `+$1,301.33` • WR `87.8%` |
 | **Peony5 v3.30** | `+$4,526.98` • WR `85.5%` | `+$236.67` • WR `81.4%` | `+$4,433.51` • WR `85.9%` | `+$614` • WR `74.9%` | `+$1,022.80` • WR `86.4%` |
 | **Dahlia2 v4.60** | `+$4,710.23` • WR `86.1%` | `+$304.61` • WR `85.4%` | `+$4,912.29` • WR `86.6%` | `+$687` • WR `78.7%` | `+$1,058.57` • WR `86.9%` |
-| **Saffron8 v1.10** | `+$3,301.88` • WR `87.8%` | `+$204.29` • WR `89.9%` | `+$3,632.26` • WR `88.2%` | `+$590` • WR `86.0%` | `+$673.14` • WR `88.6%` |
+| **Saffron8 v1.20** | `+$3,528.00` • WR `90.2%` | `+$239.03` • WR `90.3%` | `+$3,791.57` • WR `90.7%` | `+$735` • WR `87.4%` | `+$899.99` • WR `90.3%` |
 
 ## 2. Rincian `BT-1` (22 bulan)
 
@@ -34,7 +34,7 @@ Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang
 | **Gardenia8 v2.40** | `+$4,683.35` | `85.92%` | `8.28` | `$28.63 (2.18%)` | `163.58` | `2,273` |
 | **Peony5 v3.30** | `+$4,526.98` | `85.47%` | `7.89` | `$26.95 (1.81%)` | `167.98` | `2,236` |
 | **Dahlia2 v4.60** | `+$4,710.23` | `86.14%` | `5.52` | `$49.32 (3.36%)` | `95.50` | `3,464` |
-| **Saffron8 v1.10** | `+$3,301.88` | `87.76%` | `2.91` | `$75.97 (5.58%)` | `43.46` | `6,006` |
+| **Saffron8 v1.20** | `+$3,528.00` | `90.18%` | `3.49` | `$66.16 (3.47%)` | `53.33` | `6,051` |
 
 ## 3. Uji tahun lain dengan Real Ticks (lot `0.01`, modal `$1,000`)
 
@@ -48,6 +48,7 @@ Tahun 2024 emas jauh lebih tenang daripada 2025–2026. Uji ini menunjukkan sisi
 | **Gardenia8 v2.40** | `+$217.24` • WR `79.8%` • DD `5.6%` | `-$29.10` • WR `77.8%` • DD `5.7%` |
 | **Peony5 v3.30** | `+$188.51` • WR `80.5%` • DD `2.3%` | `+$30.48` • WR `81.2%` • DD `2.4%` |
 | **Dahlia2 v4.60** | `+$254.72` • WR `79.5%` • DD `10.1%` | `-$93.69` • WR `72.5%` • DD `12.3%` |
+| **Saffron8 v1.20** (Bitcoin) | `+$501.89` • WR `85.1%` • DD `20.2%` | `+$146.14` • WR `76.4%` • DD `12.6%` |
 
 ## 4. Grafik Strategy Tester (`BT-1`)
 
@@ -99,12 +100,12 @@ Tahun 2024 emas jauh lebih tenang daripada 2025–2026. Uji ini menunjukkan sisi
   <img src="charts/Dahlia2_V46_M0-hst.png" alt="Distribusi Dahlia2" width="405" />
 </p>
 
-### Saffron8 v1.10
+### Saffron8 v1.20
 <p align="center">
-  <img src="charts/Saffron8_V11R_M0.png" alt="Kurva balance Saffron8 v1.10" width="820" />
+  <img src="charts/Saffron8_V12_M0.png" alt="Kurva balance Saffron8 v1.20" width="820" />
   <br />
-  <img src="charts/Saffron8_V11R_M0-mfemae.png" alt="MFE MAE Saffron8" width="405" />
-  <img src="charts/Saffron8_V11R_M0-hst.png" alt="Distribusi Saffron8" width="405" />
+  <img src="charts/Saffron8_V12_M0-mfemae.png" alt="MFE MAE Saffron8" width="405" />
+  <img src="charts/Saffron8_V12_M0-hst.png" alt="Distribusi Saffron8" width="405" />
 </p>
 
-Data mentah: [`backtest_metrics_v795.json`](backtest_metrics_v795.json). Simulator risiko: [mt5.web.id/backtest](https://mt5.web.id/backtest).
+Data mentah: [`backtest_metrics_v796.json`](backtest_metrics_v796.json). Simulator risiko: [mt5.web.id/backtest](https://mt5.web.id/backtest).

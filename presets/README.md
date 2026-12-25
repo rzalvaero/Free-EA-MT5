@@ -1,11 +1,11 @@
-# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.95`
+# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.96`
 
 > ✅ **PENTING — TIDAK WAJIB DOWNLOAD `.SET`!**
-> Seluruh 7 EA pada **Build `v7.95`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
+> Seluruh 7 EA pada **Build `v7.96`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
 > - Parameter strategi internal sudah dikunci pada konfigurasi baseline rilisnya.
 > - Pada ke-5 EA Gold (`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`, `Dahlia2`), mode default **`Dynamic Risk 2.50%`** menyesuaikan ukuran lot terhadap ekuitas pada **Akun Standard** maupun **Akun Cent** (dengan fallback konservatif `0.02 lot`).
 > - Pada **`ReyFX-Orchid8 v1.20`**, mode default adalah **`Dynamic Risk 1.00%` per engine** (hingga 8 posisi bisa terbuka bersamaan).
-> - Pada **`ReyFX-Saffron8 v1.10`**, mode default adalah *Cluster-Normalized Dynamic Risk `2.50%`* dengan fallback konservatif `0.02 lot` (tersedia juga `ReyFX-Saffron8_BEST.set` untuk `Fixed Lot 0.02` dan `STANDARD_001` untuk `Fixed Lot 0.01`).
+> - Pada **`ReyFX-Saffron8 v1.20`**, mode default adalah *Cluster-Normalized Dynamic Risk `2.50%`* dengan fallback konservatif `0.02 lot` (tersedia juga `ReyFX-Saffron8_BEST.set` untuk `Fixed Lot 0.02` dan `STANDARD_001` untuk `Fixed Lot 0.01`).
 
 File `.set` di folder ini bersifat opsional sebagai jalan pintas 1 klik di menu **Load (`F7`)** apabila Anda ingin mengunci `Fixed Lot 0.01` statis (tanpa compounding) atau mengaktifkan `News Filter = ON`:
 

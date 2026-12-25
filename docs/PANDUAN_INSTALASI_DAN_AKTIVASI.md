@@ -1,14 +1,14 @@
-# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.95`)
+# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.96`)
 
 Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalankan Expert Advisor **FREE EA MT5 (`mt5.web.id` by ReyFX)** di **Akun Standard maupun Akun Cent** dalam waktu kurang dari 3 menit.
 
 ---
 
 ## 1. Pahami Struktur Folder Repositori Ini
-- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.95` — **7 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
+- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.96` — **7 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
 - **[`presets/`](../presets/)** → *(Opsional)* Preset bantuan `.set` jika ingin mengunci `Fixed Lot 0.01` statis atau mengaktifkan `News Filter` dalam 1 klik.
 - **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester 5-skenario resmi (`156M+` ticks Gold & `178M+` ticks Bitcoin).
-- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.95`.
+- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.96`.
 
 ---
 
