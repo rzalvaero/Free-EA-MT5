@@ -1,9 +1,10 @@
-# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.93`
+# ⚙️ Direktori Preset Opsional (`.set`) — Build `v7.94`
 
 > ✅ **PENTING — TIDAK WAJIB DOWNLOAD `.SET`!**
-> Seluruh 6 EA pada **Build `v7.93`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
+> Seluruh 7 EA pada **Build `v7.94`** sudah dikonfigurasi **Plug & Play Default sejak awal**. Jika Anda langsung menarik file `.ex5` ke chart **`H1`** dan klik **OK** *tanpa file `.set`*:
 > - Parameter strategi internal sudah dikunci pada konfigurasi baseline rilisnya.
 > - Pada ke-5 EA Gold (`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`, `Dahlia2`), mode default **`Dynamic Risk 2.50%`** menyesuaikan ukuran lot terhadap ekuitas pada **Akun Standard** maupun **Akun Cent** (dengan fallback konservatif `0.02 lot`).
+> - Pada **`ReyFX-Orchid8 v1.20`**, mode default adalah **`Dynamic Risk 1.00%` per engine** (hingga 8 posisi bisa terbuka bersamaan).
 > - Pada **`ReyFX-Saffron8 v1.10`**, mode default adalah *Cluster-Normalized Dynamic Risk `2.50%`* dengan fallback konservatif `0.02 lot` (tersedia juga `ReyFX-Saffron8_BEST.set` untuk `Fixed Lot 0.02` dan `STANDARD_001` untuk `Fixed Lot 0.01`).
 
 File `.set` di folder ini bersifat opsional sebagai jalan pintas 1 klik di menu **Load (`F7`)** apabila Anda ingin mengunci `Fixed Lot 0.01` statis (tanpa compounding) atau mengaktifkan `News Filter = ON`:
@@ -13,6 +14,7 @@ File `.set` di folder ini bersifat opsional sebagai jalan pintas 1 klik di menu 
 ## 1. Profil A — Akun Standard (`Modal Mulai $100+ USD` • Fixed Lot `0.01`) & Strategy Tester
 Mengunci **Fixed Lot `0.01`** tetap untuk penggunaan konservatif mulai `$100+ USD` maupun pengujian Apple-to-Apple Strategy Tester:
 - [`ReyFX-QueenLily_STANDARD_001.set`](ReyFX-QueenLily_STANDARD_001.set)
+- [`ReyFX-Orchid8_STANDARD_001.set`](ReyFX-Orchid8_STANDARD_001.set)
 - [`ReyFX-Jasmine8_STANDARD_001.set`](ReyFX-Jasmine8_STANDARD_001.set)
 - [`ReyFX-Gardenia8_STANDARD_001.set`](ReyFX-Gardenia8_STANDARD_001.set)
 - [`ReyFX-Peony5_STANDARD_001.set`](ReyFX-Peony5_STANDARD_001.set)
@@ -22,6 +24,7 @@ Mengunci **Fixed Lot `0.01`** tetap untuk penggunaan konservatif mulai `$100+ US
 ## 2. Profil B — Akun Cent (`Modal Mulai $100+` / `10,000 USC` • Dynamic Compounding) & Default BTC `0.02`
 Menggunakan **Dynamic Risk `2.50%` per trade** (compounding mengikuti pertumbuhan saldo, dengan fallback konservatif `0.02` lot dan `News Filter = ON`):
 - [`ReyFX-QueenLily_CENT_RISK2P5.set`](ReyFX-QueenLily_CENT_RISK2P5.set)
+- [`ReyFX-Orchid8_CENT_RISK1P0.set`](ReyFX-Orchid8_CENT_RISK1P0.set) *(risk `1.00%` per engine)*
 - [`ReyFX-Jasmine8_CENT_RISK2P5.set`](ReyFX-Jasmine8_CENT_RISK2P5.set)
 - [`ReyFX-Gardenia8_CENT_RISK2P5.set`](ReyFX-Gardenia8_CENT_RISK2P5.set)
 - [`ReyFX-Peony5_CENT_RISK2P5.set`](ReyFX-Peony5_CENT_RISK2P5.set)

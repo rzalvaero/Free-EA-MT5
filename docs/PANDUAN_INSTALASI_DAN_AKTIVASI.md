@@ -1,21 +1,21 @@
-# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.93`)
+# 📖 Panduan Cepat Instalasi, Multi-Broker, Pindah IB & Aktivasi Lisensi (`Build v7.94`)
 
 Panduan ini dirancang agar pengguna baru sekalipun dapat memasang dan menjalankan Expert Advisor **FREE EA MT5 (`mt5.web.id` by ReyFX)** di **Akun Standard maupun Akun Cent** dalam waktu kurang dari 3 menit.
 
 ---
 
 ## 1. Pahami Struktur Folder Repositori Ini
-- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.93` — **6 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
+- **[`ea/`](../ea/)** → Tempat mengunduh file robot **`.ex5`** terbaru (`Build v7.94` — **7 EA Champion + Obsidian Bento Quant HUD v3.0**, sudah **Plug & Play Default tanpa perlu `.set`!**).
 - **[`presets/`](../presets/)** → *(Opsional)* Preset bantuan `.set` jika ingin mengunci `Fixed Lot 0.01` statis atau mengaktifkan `News Filter` dalam 1 klik.
 - **[`backtest/`](../backtest/)** → Bukti grafik kurva ekuitas & tabel perbandingan hasil uji Strategy Tester 5-skenario resmi (`156M+` ticks Gold & `178M+` ticks Bitcoin).
-- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.93`.
+- **[`CHANGELOG.md`](../CHANGELOG.md)** & **[mt5.web.id/changelog](https://mt5.web.id/changelog)** → Timeline riwayat pembaruan tiap EA dari versi awal hingga `Build v7.94`.
 
 ---
 
 ## 2. Langkah Pemasangan di MetaTrader 5 (PC / Laptop / VPS)
 
 ### Langkah A — Masukkan File `.ex5` ke MT5
-1. Unduh EA pilihan Anda dari folder **[`ea/`](../ea/)** (`ReyFX-QueenLily.ex5`, `ReyFX-Jasmine8.ex5`, `ReyFX-Gardenia8.ex5`, `ReyFX-Peony5.ex5`, `ReyFX-Dahlia2.ex5`, atau `ReyFX-Saffron8.ex5`).
+1. Unduh EA pilihan Anda dari folder **[`ea/`](../ea/)** (`ReyFX-QueenLily.ex5`, `ReyFX-Orchid8.ex5`, `ReyFX-Jasmine8.ex5`, `ReyFX-Gardenia8.ex5`, `ReyFX-Peony5.ex5`, `ReyFX-Dahlia2.ex5`, atau `ReyFX-Saffron8.ex5`).
 2. Buka aplikasi **MetaTrader 5** → klik menu **File** (pojok kiri atas) → klik **Open Data Folder**.
 3. Masuk ke folder **`MQL5`** → **`Experts`**, lalu tempel (*Paste*) file `.ex5` di sana.
 4. Kembali ke MT5, buka panel **Navigator (`Ctrl+N`)**, klik kanan pada **Expert Advisors** → pilih **Refresh**.

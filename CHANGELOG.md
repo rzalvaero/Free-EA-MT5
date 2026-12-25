@@ -6,6 +6,16 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 > **Catatan:** Arsip file `.ex5` per rilis juga ditandai menggunakan **Git Tag** (`v7.83`, dst.) sehingga versi lama tidak pernah terhapus dari riwayat repositori.
 
 
+> **`Build v7.94` (25 Des 2026) — EA Emas Baru `ReyFX-Orchid8 v1.20` & Perbaikan Batas Rugi Harian:**
+>
+> - 🆕 **`ReyFX-Orchid8 v1.20`** (Magic `990901..990908`): 8-Engine Early-Entry Gold H1. Order dipasang `0.03–0.065%` sebelum level breakout, tidak ada order baru saat ATR H1 emas di bawah `$7`, SL `$1.50–$3.50`, TP `$12`, risiko bawaan `1%` per engine. Backtest `0.01` lot: 22 bulan `+$4,809.34` (`WR 87.51%`, `PF 7.98`), real ticks 42 hari `+$424.90` (`WR 92.99%`), real ticks 2025 `+$467.39`. **Kelemahan:** real ticks 2024 `-$29.15`. Coba di akun demo dulu.
+> - 🛠️ **`QueenLily`, `Jasmine8`, `Gardenia8`, `Peony5`:** modal yang sesaat terbaca `0` (misalnya koneksi putus) dan penarikan dana `≥25%` tidak lagi dianggap rugi harian. Dulu kejadian ini bisa menutup semua posisi dan menghentikan EA seharian. `Jasmine8` juga melanjutkan batas rugi hari itu setelah dimuat ulang.
+> - 🛠️ **`Dahlia2`, `Saffron8`:** order pending tidak lagi terhapus dan rugi hari itu tetap terhitung bila EA menyala sebelum MT5 terhubung.
+> - ✅ Strategi, SL/TP, lot, magic number, dan nomor versi 6 EA tersebut **tidak berubah**: 17 backtest pembanding menghasilkan angka yang sama persis dengan `Build v7.93`.
+> - ⚠️ **Unduh ulang `.ex5` lalu pasang ulang EA di chart**, karena EA yang sudah menempel masih memakai versi lama. Binary `Build v7.93` tersimpan di [`ea/archive/`](ea/archive/).
+
+---
+
 > **`Build v7.93` (21 Des 2026) — Botanical Rebrand:** ke-6 EA berganti nama ke tema Botanical / Floral dengan **nama sub-engine HUD bertema bunga** dan banner baru (HUD Obsidian Bento tetap). **Logika trading, magic number, SL/TP, BEP, trailing & filter sesi TIDAK berubah** — uji paritas Strategy Tester `MT5_Akun5` (1–15 Okt 2026, Model 1) menghasilkan angka identik dengan `Build v7.92`. License Key & lisensi lama tetap berlaku (alias dua arah di server `mt5.web.id` dan di `ReyFXLicense.mqh`).
 >
 > | Nama Lama | Nama Baru | Magic (tetap) |
@@ -20,18 +30,17 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.92`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.94`)
 
-> **`Build v7.92` (19 Des 2026) — Rilis EA Inti Ke-6 `ReyFX-Javelin8 v1.00` & Obsidian Bento Quant HUD v3.0:** Menambahkan **`ReyFX-Javelin8 v1.00`** (*8-Engine Tactical Hybrid Gold Suite*: `4×M30 SEEKER..FALCON` + `4×H1/H4 BALLISTA..SOVEREIGN`, Magic `990801..990808`) yang mencetak peringkat **#1 Real Ticks Exness (`+$437.93`, `WR 87.23%`, `PF 7.85`)** dan **OOS 22 Bulan `+$6,286.12` (`WR 85.47%`, `PF 8.26`, `EqDD 0.63%`)**, lengkap dengan **Embedded HD 24-bit Hero Artwork** (`#resource`), **2-Column Per-Engine Bento Matrix**, indikator ping VPS (`ms`), *countdown* lisensi, dan `0ms` overhead Strategy Tester.
-
-| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.92`) | Status |
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.94`) | Status |
 | :--- | :---: | :--- | :---: |
-| **ReyFX-QianNuyou** | `v3.30` | [`ea/ReyFX-QianNuyou.ex5`](ea/ReyFX-QianNuyou.ex5) (`1297D656`) | ✅ Aktif |
-| **ReyFX-Javelin8** | `v1.00` | [`ea/ReyFX-Javelin8.ex5`](ea/ReyFX-Javelin8.ex5) (`DBB28CD1`) | 🆕 Aktif |
-| **ReyFX-Griffin8** | `v2.30` | [`ea/ReyFX-Griffin8.ex5`](ea/ReyFX-Griffin8.ex5) (`E08605F7`) | ✅ Aktif |
-| **ReyFX-Phantom5** | `v3.20` | [`ea/ReyFX-Phantom5.ex5`](ea/ReyFX-Phantom5.ex5) (`7B8AA698`) | ✅ Aktif |
-| **ReyFX-Delta2** | `v4.50` | [`ea/ReyFX-Delta2.ex5`](ea/ReyFX-Delta2.ex5) (`A31C8C4E`) | ✅ Aktif |
-| **ReyFX-Satoshi8** | `v1.10` | [`ea/ReyFX-Satoshi8.ex5`](ea/ReyFX-Satoshi8.ex5) (`29ED254A`) | ✅ Aktif |
+| **ReyFX-QueenLily** | `v3.30` | [`ea/ReyFX-QueenLily.ex5`](ea/ReyFX-QueenLily.ex5) (`87F6ECBC`) | ✅ Aktif |
+| **ReyFX-Orchid8** | `v1.20` | [`ea/ReyFX-Orchid8.ex5`](ea/ReyFX-Orchid8.ex5) (`99EDF376`) | 🆕 Aktif |
+| **ReyFX-Jasmine8** | `v1.00` | [`ea/ReyFX-Jasmine8.ex5`](ea/ReyFX-Jasmine8.ex5) (`266D33D6`) | ✅ Aktif |
+| **ReyFX-Gardenia8** | `v2.30` | [`ea/ReyFX-Gardenia8.ex5`](ea/ReyFX-Gardenia8.ex5) (`3B4AA73D`) | ✅ Aktif |
+| **ReyFX-Peony5** | `v3.20` | [`ea/ReyFX-Peony5.ex5`](ea/ReyFX-Peony5.ex5) (`527560A1`) | ✅ Aktif |
+| **ReyFX-Dahlia2** | `v4.50` | [`ea/ReyFX-Dahlia2.ex5`](ea/ReyFX-Dahlia2.ex5) (`A3594ADF`) | ✅ Aktif |
+| **ReyFX-Saffron8** | `v1.10` | [`ea/ReyFX-Saffron8.ex5`](ea/ReyFX-Saffron8.ex5) (`4738279A`) | ✅ Aktif |
 
 ---
 

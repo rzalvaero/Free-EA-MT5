@@ -1,0 +1,7 @@
+; ReyFX-Orchid8 v1.20 — Akun Cent, Risk 1% per engine
+InpSizingMode=1
+InpFixedLot=0.02
+InpRiskPercent=1.00
+InpMaxDailyLossPct=25.0
+InpUseNewsFilter=true
+InpShowDashboard=true
