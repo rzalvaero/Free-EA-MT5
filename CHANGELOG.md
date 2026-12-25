@@ -6,6 +6,26 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 > **Catatan:** Arsip file `.ex5` per rilis juga ditandai menggunakan **Git Tag** (`v7.83`, dst.) sehingga versi lama tidak pernah terhapus dari riwayat repositori.
 
 
+> **`Build v7.97` (26 Des 2026) — Dahlia2 v4.70, Bitcoin Akhir Pekan:**
+>
+> - 🌗 **`ReyFX-Dahlia2 v4.70`**: bagian Bitcoin Sabtu–Minggu memakai pengunci profit yang sama dengan `Saffron8 v1.20`. Bagian emas tidak berubah.
+> - 🧪 Syarat rilis: profit **dan** win rate di atas `v4.60` di lima tahap uji. Lot `0.01`; `BT-4` memakai modal `$100` dan jeda acak, dirata-rata 6 kali uji.
+>
+> | Uji | `v4.60` | **`v4.70`** |
+> | :--- | :---: | :---: |
+> | `BT-1` 22 bulan | `+$4,710.23` • WR `86.14%` | **`+$4,869.25`** • WR **`87.30%`** |
+> | `BT-2` real ticks 42 hari | `+$304.61` • WR `85.44%` | **`+$416.75`** • WR **`87.36%`** |
+> | `BT-3` 1 menit OHLC | `+$4,912.29` • WR `86.63%` | **`+$5,050.91`** • WR **`87.62%`** |
+> | `BT-4` modal $100 | `+$687.27` • WR `78.72%` | **`+$802.70`** • WR **`80.43%`** |
+> | `BT-5` 3,5 bulan terakhir | `+$1,058.57` • WR `86.92%` | **`+$1,212.65`** • WR **`87.88%`** |
+> | Real ticks tahun 2025 | `+$254.72` • WR `79.45%` | **`+$299.81`** • WR **`80.96%`** |
+> | Real ticks tahun 2024 | `-$93.69` • WR `72.55%` | **`-$67.38`** • WR **`77.18%`** |
+>
+> - ✅ Magic number, input `F7`, dan lisensi tidak berubah. Enam EA lain tidak berubah.
+> - ⚠️ **Unduh ulang `.ex5` lalu pasang ulang EA di chart.** Binary `v4.60` tersimpan di [`ea/archive/`](ea/archive/). Hasil backtest bukan jaminan hasil di akun asli.
+
+---
+
 > **`Build v7.96` (26 Des 2026) — Saffron8 v1.20, EA Bitcoin 24/7:**
 >
 > - ₿ **`ReyFX-Saffron8 v1.20`**: pengunci profit disetel ulang.
@@ -71,17 +91,17 @@ Setiap rilis versi baru diarsipkan agar pengguna dapat memantau perubahan logika
 
 ---
 
-## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.96`)
+## 🧭 Ringkasan Versi Aktif Saat Ini (Build `v7.97`)
 
-| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.96`) | Status |
+| Expert Advisor | Versi Aktif | Binary Aktif (`ea/`) & SHA256 (`Build v7.97`) | Status |
 | :--- | :---: | :--- | :---: |
 | **ReyFX-QueenLily** | `v3.40` | [`ea/ReyFX-QueenLily.ex5`](ea/ReyFX-QueenLily.ex5) (`74A1D8D8`) | ✅ Aktif |
 | **ReyFX-Orchid8** | `v1.20` | [`ea/ReyFX-Orchid8.ex5`](ea/ReyFX-Orchid8.ex5) (`99EDF376`) | ✅ Aktif |
 | **ReyFX-Jasmine8** | `v1.10` | [`ea/ReyFX-Jasmine8.ex5`](ea/ReyFX-Jasmine8.ex5) (`BEE73CE0`) | ✅ Aktif |
 | **ReyFX-Gardenia8** | `v2.40` | [`ea/ReyFX-Gardenia8.ex5`](ea/ReyFX-Gardenia8.ex5) (`01DC52B4`) | ✅ Aktif |
 | **ReyFX-Peony5** | `v3.30` | [`ea/ReyFX-Peony5.ex5`](ea/ReyFX-Peony5.ex5) (`B2173C50`) | ✅ Aktif |
-| **ReyFX-Dahlia2** | `v4.60` | [`ea/ReyFX-Dahlia2.ex5`](ea/ReyFX-Dahlia2.ex5) (`BD8FB74C`) | ✅ Aktif |
-| **ReyFX-Saffron8** | `v1.20` | [`ea/ReyFX-Saffron8.ex5`](ea/ReyFX-Saffron8.ex5) (`AFD03183`) | 📈 Naik versi |
+| **ReyFX-Dahlia2** | `v4.70` | [`ea/ReyFX-Dahlia2.ex5`](ea/ReyFX-Dahlia2.ex5) (`C27662EA`) | 📈 Naik versi |
+| **ReyFX-Saffron8** | `v1.20` | [`ea/ReyFX-Saffron8.ex5`](ea/ReyFX-Saffron8.ex5) (`AFD03183`) | ✅ Aktif |
 
 ---
 

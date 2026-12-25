@@ -1,4 +1,4 @@
-# 📊 Laporan Backtest — FREE EA MT5 (`Build v7.96`)
+# 📊 Laporan Backtest — FREE EA MT5 (`Build v7.97`)
 
 Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang sekarang dibagikan** di folder [`ea/`](../ea/). Pengujian memakai MetaTrader 5 Strategy Tester dengan data Exness (`XAUUSDm` dan `BTCUSDm`, chart `H1`, leverage `1:3000`).
 
@@ -21,7 +21,7 @@ Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang
 | **Jasmine8 v1.10** | `+$5,321.13` • WR `87.5%` | `+$406.92` • WR `87.6%` | `+$5,190.33` • WR `87.9%` | `+$882` • WR `72.6%` | `+$1,380.70` • WR `92.5%` |
 | **Gardenia8 v2.40** | `+$4,683.35` • WR `85.9%` | `+$359.88` • WR `83.2%` | `+$4,851.72` • WR `86.4%` | `+$850` • WR `75.5%` | `+$1,301.33` • WR `87.8%` |
 | **Peony5 v3.30** | `+$4,526.98` • WR `85.5%` | `+$236.67` • WR `81.4%` | `+$4,433.51` • WR `85.9%` | `+$614` • WR `74.9%` | `+$1,022.80` • WR `86.4%` |
-| **Dahlia2 v4.60** | `+$4,710.23` • WR `86.1%` | `+$304.61` • WR `85.4%` | `+$4,912.29` • WR `86.6%` | `+$687` • WR `78.7%` | `+$1,058.57` • WR `86.9%` |
+| **Dahlia2 v4.70** | `+$4,869.25` • WR `87.3%` | `+$416.75` • WR `87.4%` | `+$5,050.91` • WR `87.6%` | `+$803` • WR `80.4%` | `+$1,212.65` • WR `87.9%` |
 | **Saffron8 v1.20** | `+$3,528.00` • WR `90.2%` | `+$239.03` • WR `90.3%` | `+$3,791.57` • WR `90.7%` | `+$735` • WR `87.4%` | `+$899.99` • WR `90.3%` |
 
 ## 2. Rincian `BT-1` (22 bulan)
@@ -33,7 +33,7 @@ Semua angka di halaman ini **diukur ulang pada 26 Des 2026 dari file `.ex5` yang
 | **Jasmine8 v1.10** | `+$5,321.13` | `87.55%` | `10.50` | `$44.80 (2.86%)` | `118.78` | `2,216` |
 | **Gardenia8 v2.40** | `+$4,683.35` | `85.92%` | `8.28` | `$28.63 (2.18%)` | `163.58` | `2,273` |
 | **Peony5 v3.30** | `+$4,526.98` | `85.47%` | `7.89` | `$26.95 (1.81%)` | `167.98` | `2,236` |
-| **Dahlia2 v4.60** | `+$4,710.23` | `86.14%` | `5.52` | `$49.32 (3.36%)` | `95.50` | `3,464` |
+| **Dahlia2 v4.70** | `+$4,869.25` | `87.30%` | `6.06` | `$45.51 (3.26%)` | `106.99` | `3,481` |
 | **Saffron8 v1.20** | `+$3,528.00` | `90.18%` | `3.49` | `$66.16 (3.47%)` | `53.33` | `6,051` |
 
 ## 3. Uji tahun lain dengan Real Ticks (lot `0.01`, modal `$1,000`)
@@ -47,7 +47,7 @@ Tahun 2024 emas jauh lebih tenang daripada 2025–2026. Uji ini menunjukkan sisi
 | **Jasmine8 v1.10** | `+$373.74` • WR `82.4%` • DD `3.2%` | `-$13.02` • WR `72.9%` • DD `11.8%` |
 | **Gardenia8 v2.40** | `+$217.24` • WR `79.8%` • DD `5.6%` | `-$29.10` • WR `77.8%` • DD `5.7%` |
 | **Peony5 v3.30** | `+$188.51` • WR `80.5%` • DD `2.3%` | `+$30.48` • WR `81.2%` • DD `2.4%` |
-| **Dahlia2 v4.60** | `+$254.72` • WR `79.5%` • DD `10.1%` | `-$93.69` • WR `72.5%` • DD `12.3%` |
+| **Dahlia2 v4.70** | `+$299.81` • WR `81.0%` • DD `8.0%` | `-$67.38` • WR `77.2%` • DD `8.1%` |
 | **Saffron8 v1.20** (Bitcoin) | `+$501.89` • WR `85.1%` • DD `20.2%` | `+$146.14` • WR `76.4%` • DD `12.6%` |
 
 ## 4. Grafik Strategy Tester (`BT-1`)
@@ -92,12 +92,12 @@ Tahun 2024 emas jauh lebih tenang daripada 2025–2026. Uji ini menunjukkan sisi
   <img src="charts/Peony5_V33_M0-hst.png" alt="Distribusi Peony5" width="405" />
 </p>
 
-### Dahlia2 v4.60
+### Dahlia2 v4.70
 <p align="center">
-  <img src="charts/Dahlia2_V46_M0.png" alt="Kurva balance Dahlia2 v4.60" width="820" />
+  <img src="charts/Dahlia2_V47_M0.png" alt="Kurva balance Dahlia2 v4.70" width="820" />
   <br />
-  <img src="charts/Dahlia2_V46_M0-mfemae.png" alt="MFE MAE Dahlia2" width="405" />
-  <img src="charts/Dahlia2_V46_M0-hst.png" alt="Distribusi Dahlia2" width="405" />
+  <img src="charts/Dahlia2_V47_M0-mfemae.png" alt="MFE MAE Dahlia2" width="405" />
+  <img src="charts/Dahlia2_V47_M0-hst.png" alt="Distribusi Dahlia2" width="405" />
 </p>
 
 ### Saffron8 v1.20
@@ -108,4 +108,4 @@ Tahun 2024 emas jauh lebih tenang daripada 2025–2026. Uji ini menunjukkan sisi
   <img src="charts/Saffron8_V12_M0-hst.png" alt="Distribusi Saffron8" width="405" />
 </p>
 
-Data mentah: [`backtest_metrics_v796.json`](backtest_metrics_v796.json). Simulator risiko: [mt5.web.id/backtest](https://mt5.web.id/backtest).
+Data mentah: [`backtest_metrics_v797.json`](backtest_metrics_v797.json). Simulator risiko: [mt5.web.id/backtest](https://mt5.web.id/backtest).
