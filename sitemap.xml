@@ -1,14 +1,159 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://robot.mt5.web.id/</loc>
     <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
     <image:image>
       <image:loc>https://robot.mt5.web.id/og-preview.png</image:loc>
       <image:title>FREE EA MT5 Open Binary Release Hub (Build v7.97)</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/en/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/zh/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/ja/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/ko/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/vi/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/th/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/ms/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/es/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
+  </url>
+  <url>
+    <loc>https://robot.mt5.web.id/pt/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="id" href="https://robot.mt5.web.id/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot.mt5.web.id/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://robot.mt5.web.id/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://robot.mt5.web.id/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://robot.mt5.web.id/ko/"/>
+    <xhtml:link rel="alternate" hreflang="vi" href="https://robot.mt5.web.id/vi/"/>
+    <xhtml:link rel="alternate" hreflang="th" href="https://robot.mt5.web.id/th/"/>
+    <xhtml:link rel="alternate" hreflang="ms" href="https://robot.mt5.web.id/ms/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://robot.mt5.web.id/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://robot.mt5.web.id/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot.mt5.web.id/en/"/>
   </url>
 </urlset>
